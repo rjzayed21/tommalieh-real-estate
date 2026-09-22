@@ -106,7 +106,7 @@ export const data: ArticlePageData = {
     { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
   ],
   relatedPracticeAreas: [
-    { title: "Title Issues & Title Insurance", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
   ],
 };

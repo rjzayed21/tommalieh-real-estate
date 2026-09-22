@@ -40,9 +40,10 @@ const PRACTICE_AREA_QUERIES = {
   "purchase-agreement-lawyer": "contract signing real estate agreement",
   "landlord-tenant-lawyer": "apartment rental lease keys",
   "real-estate-litigation-attorney": "courtroom gavel legal",
-  "foreclosure-defense-lawyer": "house for sale foreclosure sign",
-  "zoning-land-use-attorney": "city planning zoning blueprint",
   "short-sale-attorney": "for sale sign house distressed property",
+  "quitclaim-deed-lawyer": "signing deed document pen house",
+  "land-installment-agreement-lawyer": "handshake home contract agreement",
+  "trust-agreement-lawyer": "estate planning documents signing pen",
 };
 
 const HTML_LINE_RE = /^      html: `(.*)`,$/;

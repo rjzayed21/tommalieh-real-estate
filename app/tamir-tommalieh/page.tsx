@@ -29,7 +29,7 @@ const CREDENTIALS = [
   {
     icon: Award,
     title: "Focus Areas",
-    body: "Residential and commercial closings, purchase agreement review, landlord-tenant law, foreclosure defense, and real estate litigation.",
+    body: "Residential and commercial closings, purchase agreement review, landlord-tenant law, deeds and trust agreements, and real estate litigation.",
   },
   {
     icon: MapPin,

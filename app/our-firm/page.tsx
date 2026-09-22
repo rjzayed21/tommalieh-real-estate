@@ -60,8 +60,8 @@ export default function OurFirmPage() {
             <p className="mb-5 leading-relaxed text-charcoal-600">
               Today, Tommalieh Law represents clients throughout Cook, Will,
               and DuPage Counties in residential and commercial real estate
-              transactions, landlord-tenant matters, foreclosure defense,
-              title disputes, and real estate litigation.
+              transactions, landlord-tenant matters, title and deed
+              matters, and real estate litigation.
             </p>
           </div>
           <div>

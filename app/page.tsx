@@ -48,7 +48,7 @@ const HOME_FAQS = [
   {
     question: "Can you help if I'm already in a real estate dispute or lawsuit?",
     answer:
-      "Absolutely. In addition to transactional work, we handle real estate litigation, foreclosure defense, boundary disputes, and landlord-tenant conflicts, whether the matter is just starting or already in court.",
+      "Absolutely. In addition to transactional work, we handle real estate litigation, title disputes, boundary disputes, and landlord-tenant conflicts, whether the matter is just starting or already in court.",
   },
 ];
 

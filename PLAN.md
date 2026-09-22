@@ -75,13 +75,16 @@ Each page is 1,500–2,500 words, has a table of contents, FAQ section, internal
 | Residential Real Estate | `/orland-park/residential-real-estate-lawyer` |
 | Commercial Real Estate | `/orland-park/commercial-real-estate-attorney` |
 | Real Estate Closings | `/orland-park/real-estate-closing-attorney` |
-| Title Issues & Title Insurance | `/orland-park/title-issues-attorney` |
+| Title Search | `/orland-park/title-issues-attorney` |
 | Purchase Agreements / Contract Review | `/orland-park/purchase-agreement-lawyer` |
 | Landlord-Tenant Disputes | `/orland-park/landlord-tenant-lawyer` |
 | Real Estate Litigation | `/orland-park/real-estate-litigation-attorney` |
-| Foreclosure Defense | `/orland-park/foreclosure-defense-lawyer` |
-| Zoning & Land Use | `/orland-park/zoning-land-use-attorney` |
 | Short Sales & REO | `/orland-park/short-sale-attorney` |
+| Quitclaim Deeds | `/orland-park/quitclaim-deed-lawyer` |
+| Land Installment Agreements | `/orland-park/land-installment-agreement-lawyer` |
+| Trust Agreements | `/orland-park/trust-agreement-lawyer` |
+
+_Note: this table reflects the original Phase 1 plan. Foreclosure Defense and Zoning & Land Use were later retired as dedicated practice area pages; Title Issues & Title Insurance was renamed to Title Search._
 
 ### TIER 3 — Location Pages (15 pages)
 

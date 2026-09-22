@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-joliet",
       heading: "Real Estate Legal Services We Provide in Joliet",
-      html: `<p>Tommalieh Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Issues & Title Insurance</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/foreclosure-defense-lawyer">Foreclosure Defense</a></li><li><a href="/orland-park/zoning-land-use-attorney">Zoning & Land Use</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li></ul>`,
+      html: `<p>Tommalieh Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "commercial-and-investment-property",
@@ -31,12 +31,12 @@ export const data: ArticlePageData = {
     {
       id: "foreclosure-and-short-sale-representation",
       heading: "Foreclosure and Short Sale Representation",
-      html: `<p>Will County has historically seen a meaningful volume of foreclosure filings, and Joliet homeowners facing default need prompt legal advice about their options, from loan modification to a negotiated short sale. We represent homeowners at every stage of the foreclosure process, from responding to a complaint filed in Will County court to negotiating directly with the lender's counsel, and work directly with lenders on short sale approvals when keeping the home is no longer realistic. Our <a href="/orland-park/foreclosure-defense-lawyer">foreclosure defense</a> and <a href="/orland-park/short-sale-attorney">short sale</a> pages explain how we approach these cases.</p>`,
+      html: `<p>Will County has historically seen a meaningful volume of foreclosure filings, and Joliet homeowners facing default need prompt legal advice about their options, from loan modification to a negotiated short sale. We represent homeowners at every stage of the foreclosure process, from responding to a complaint filed in Will County court to negotiating directly with the lender's counsel, and work directly with lenders on short sale approvals when keeping the home is no longer realistic. Our <a href="/orland-park/short-sale-attorney">short sale page</a> explains how we approach these cases.</p>`,
     },
     {
       id: "landlord-tenant-and-zoning-matters",
       heading: "Landlord-Tenant and Zoning Matters",
-      html: `<p>Joliet's rental market, from single-family homes to small multi-unit buildings, generates regular landlord-tenant work, including lease disputes, evictions, and security deposit claims. Property owners looking to rezone a parcel, obtain a special use permit, or navigate a municipal zoning board hearing also rely on our <a href="/orland-park/zoning-land-use-attorney">zoning and land use</a> experience to move projects forward, particularly as Joliet continues to approve new residential and commercial development on land that previously sat outside the city's boundaries.</p>`,
+      html: `<p>Joliet's rental market, from single-family homes to small multi-unit buildings, generates regular landlord-tenant work, including lease disputes, evictions, and security deposit claims. Property owners looking to rezone a parcel, obtain a special use permit, or navigate a municipal zoning board hearing also rely on our zoning and land use experience to move projects forward, particularly as Joliet continues to approve new residential and commercial development on land that previously sat outside the city's boundaries.</p>`,
     },
     {
       id: "title-issues-and-property-disputes",
@@ -79,7 +79,7 @@ export const data: ArticlePageData = {
   relatedLocations: [],
   relatedPracticeAreas: [
     { title: "Commercial Real Estate", href: "/orland-park/commercial-real-estate-attorney" },
-    { title: "Foreclosure Defense", href: "/orland-park/foreclosure-defense-lawyer" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
     { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
   ],
 };

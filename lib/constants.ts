@@ -90,10 +90,10 @@ export const PRACTICE_AREAS: PracticeArea[] = [
   },
   {
     slug: "title-issues-attorney",
-    title: "Title Issues & Title Insurance",
-    shortTitle: "Title Issues",
+    title: "Title Search",
+    shortTitle: "Title Search",
     summary:
-      "Resolving liens, judgments, boundary defects, and other title problems that threaten a clean transfer.",
+      "Ordering and reviewing title searches to uncover liens, judgments, and boundary defects before they threaten a clean transfer.",
     icon: "ShieldCheck",
   },
   {
@@ -121,28 +121,36 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     icon: "Gavel",
   },
   {
-    slug: "foreclosure-defense-lawyer",
-    title: "Foreclosure Defense",
-    shortTitle: "Foreclosure Defense",
-    summary:
-      "Defending homeowners against foreclosure and exploring every option to save or exit a property on your terms.",
-    icon: "ShieldAlert",
-  },
-  {
-    slug: "zoning-land-use-attorney",
-    title: "Zoning & Land Use",
-    shortTitle: "Zoning & Land Use",
-    summary:
-      "Navigating zoning variances, special use permits, and municipal approvals for residential and commercial projects.",
-    icon: "Map",
-  },
-  {
     slug: "short-sale-attorney",
     title: "Short Sales & REO",
     shortTitle: "Short Sales & REO",
     summary:
       "Negotiating short sales and REO transactions with lenders to help clients exit distressed properties.",
     icon: "Tag",
+  },
+  {
+    slug: "quitclaim-deed-lawyer",
+    title: "Quitclaim Deeds",
+    shortTitle: "Quitclaim Deeds",
+    summary:
+      "Preparing and reviewing quitclaim deeds to transfer property between family members, into a trust, or to clear up a title issue.",
+    icon: "FileSignature",
+  },
+  {
+    slug: "land-installment-agreement-lawyer",
+    title: "Land Installment Agreements",
+    shortTitle: "Land Installment Agreements",
+    summary:
+      "Drafting and reviewing land installment (contract for deed) agreements that let a buyer purchase property directly from a seller over time.",
+    icon: "Handshake",
+  },
+  {
+    slug: "trust-agreement-lawyer",
+    title: "Trust Agreements",
+    shortTitle: "Trust Agreements",
+    summary:
+      "Preparing land trusts and other title-holding trust agreements to hold real estate, protect privacy, and simplify future transfers.",
+    icon: "Landmark",
   },
 ];
 
@@ -167,18 +175,20 @@ export type CaseType =
   | "Residential Closing"
   | "Commercial Real Estate"
   | "Landlord-Tenant"
-  | "Foreclosure"
-  | "Title Issues"
-  | "Zoning"
+  | "Title Search"
+  | "Quitclaim Deed"
+  | "Land Installment Agreement"
+  | "Trust Agreement"
   | "Other";
 
 export const CASE_TYPES: CaseType[] = [
   "Residential Closing",
   "Commercial Real Estate",
   "Landlord-Tenant",
-  "Foreclosure",
-  "Title Issues",
-  "Zoning",
+  "Title Search",
+  "Quitclaim Deed",
+  "Land Installment Agreement",
+  "Trust Agreement",
   "Other",
 ];
 

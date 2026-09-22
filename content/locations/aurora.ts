@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-aurora",
       heading: "Real Estate Legal Services We Provide in Aurora",
-      html: `<p>From downtown loft conversions to subdivisions on the city's outer edges, Tommalieh Law represents Aurora clients across the full range of real estate legal matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Issues & Title Insurance</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/foreclosure-defense-lawyer">Foreclosure Defense</a></li><li><a href="/orland-park/zoning-land-use-attorney">Zoning & Land Use</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li></ul>`,
+      html: `<p>From downtown loft conversions to subdivisions on the city's outer edges, Tommalieh Law represents Aurora clients across the full range of real estate legal matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "title-review-across-county-lines",
@@ -36,7 +36,7 @@ export const data: ArticlePageData = {
     {
       id: "foreclosure-and-short-sale-help",
       heading: "Foreclosure and Short Sale Assistance",
-      html: `<p>Homeowners across Aurora's various neighborhoods sometimes fall behind on mortgage payments, and the sooner an attorney gets involved, the more options are typically available, from reinstatement to loan modification to a negotiated short sale. Because a foreclosure case must be filed in the county where the property sits, we confirm the correct venue before responding to any complaint on your behalf. We represent Aurora homeowners through the foreclosure process and negotiate directly with lenders when a short sale is the better path forward. See our <a href="/orland-park/foreclosure-defense-lawyer">foreclosure defense</a> and <a href="/orland-park/short-sale-attorney">short sale</a> pages for details.</p>`,
+      html: `<p>Homeowners across Aurora's various neighborhoods sometimes fall behind on mortgage payments, and the sooner an attorney gets involved, the more options are typically available, from reinstatement to loan modification to a negotiated short sale. Because a foreclosure case must be filed in the county where the property sits, we confirm the correct venue before responding to any complaint on your behalf. We represent Aurora homeowners through the foreclosure process and negotiate directly with lenders when a short sale is the better path forward. See our <a href="/orland-park/short-sale-attorney">short sale page</a> for details.</p>`,
     },
     {
       id: "commercial-property-in-aurora",
@@ -78,8 +78,8 @@ export const data: ArticlePageData = {
   ],
   relatedLocations: [],
   relatedPracticeAreas: [
-    { title: "Title Issues & Title Insurance", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
-    { title: "Foreclosure Defense", href: "/orland-park/foreclosure-defense-lawyer" },
+    { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
   ],
 };

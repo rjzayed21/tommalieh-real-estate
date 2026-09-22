@@ -9,7 +9,7 @@ import { PRACTICE_AREAS } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Practice Areas",
   description:
-    "Explore Tommalieh Law's real estate legal services, including residential and commercial transactions, closings, landlord-tenant law, foreclosure defense, and litigation.",
+    "Explore Tommalieh Law's real estate legal services, including residential and commercial transactions, closings, landlord-tenant law, title search, deeds, trusts, and litigation.",
   path: "/practice-areas",
 });
 

@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-naperville",
       heading: "Real Estate Legal Services We Provide in Naperville",
-      html: `<p>From condo purchases near the Riverwalk to large single-family homes on wooded lots west of Route 59, Tommalieh Law represents Naperville clients across the full range of real estate matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Issues & Title Insurance</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/foreclosure-defense-lawyer">Foreclosure Defense</a></li><li><a href="/orland-park/zoning-land-use-attorney">Zoning & Land Use</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li></ul>`,
+      html: `<p>From condo purchases near the Riverwalk to large single-family homes on wooded lots west of Route 59, Tommalieh Law represents Naperville clients across the full range of real estate matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "move-up-buyers-and-sellers",
@@ -36,12 +36,12 @@ export const data: ArticlePageData = {
     {
       id: "commercial-and-investment-clients",
       heading: "Commercial and Investment Clients",
-      html: `<p>Naperville's downtown and surrounding commercial corridors also bring us business clients acquiring or leasing office, retail, and mixed-use space, along with investors purchasing rental property in a market known for strong long-term appreciation. We also represent landlords renting out single-family homes and townhomes in Naperville, an increasingly common option for owners who relocate but decide to hold onto their property rather than sell in a market where prices have historically trended upward. Our <a href="/orland-park/commercial-real-estate-attorney">commercial real estate</a>, <a href="/orland-park/landlord-tenant-lawyer">landlord-tenant</a>, and <a href="/orland-park/zoning-land-use-attorney">zoning and land use</a> pages cover this work in more detail.</p>`,
+      html: `<p>Naperville's downtown and surrounding commercial corridors also bring us business clients acquiring or leasing office, retail, and mixed-use space, along with investors purchasing rental property in a market known for strong long-term appreciation. We also represent landlords renting out single-family homes and townhomes in Naperville, an increasingly common option for owners who relocate but decide to hold onto their property rather than sell in a market where prices have historically trended upward. Our <a href="/orland-park/commercial-real-estate-attorney">commercial real estate</a> and <a href="/orland-park/landlord-tenant-lawyer">landlord-tenant</a> pages cover this work in more detail.</p>`,
     },
     {
       id: "zoning-and-property-improvements",
       heading: "Zoning, Additions, and Property Improvements",
-      html: `<p>Naperville homeowners investing in additions, accessory structures, or major renovations often need to navigate the city's zoning and permitting requirements, particularly on lots in established neighborhoods with setback and lot-coverage restrictions. We assist clients seeking variances or special use approval when a planned improvement doesn't fit neatly within existing zoning rules, and we advise builders and developers on larger projects that require municipal sign-off. Teardown and rebuild projects are increasingly common in Naperville's older, well-located neighborhoods, and buyers pursuing that route need contract language and zoning review that account for the intended use from the outset. Our <a href="/orland-park/zoning-land-use-attorney">zoning and land use page</a> explains this process in more detail.</p>`,
+      html: `<p>Naperville homeowners investing in additions, accessory structures, or major renovations often need to navigate the city's zoning and permitting requirements, particularly on lots in established neighborhoods with setback and lot-coverage restrictions. We assist clients seeking variances or special use approval when a planned improvement doesn't fit neatly within existing zoning rules, and we advise builders and developers on larger projects that require municipal sign-off. Teardown and rebuild projects are increasingly common in Naperville's older, well-located neighborhoods, and buyers pursuing that route need contract language and zoning review that account for the intended use from the outset. Our <a href="/orland-park/commercial-real-estate-attorney">commercial real estate page</a> covers related due diligence in more detail.</p>`,
     },
     {
       id: "why-choose-tommalieh-law",
@@ -79,7 +79,7 @@ export const data: ArticlePageData = {
   relatedLocations: [],
   relatedPracticeAreas: [
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
-    { title: "Title Issues & Title Insurance", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
   ],
 };

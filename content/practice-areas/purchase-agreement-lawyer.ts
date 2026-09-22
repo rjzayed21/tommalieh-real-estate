@@ -103,6 +103,6 @@ export const data: ArticlePageData = {
   relatedPracticeAreas: [
     { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
     { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Title Issues & Title Insurance", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
   ],
 };

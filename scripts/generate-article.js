@@ -42,13 +42,14 @@ const PRACTICE_AREAS = {
   "residential-real-estate-lawyer": "Residential Real Estate Lawyer",
   "commercial-real-estate-attorney": "Commercial Real Estate Attorney",
   "real-estate-closing-attorney": "Real Estate Closing Attorney",
-  "title-issues-attorney": "Title Issues Attorney",
+  "title-issues-attorney": "Title Search Attorney",
   "purchase-agreement-lawyer": "Purchase Agreement Lawyer",
   "landlord-tenant-lawyer": "Landlord-Tenant Lawyer",
   "real-estate-litigation-attorney": "Real Estate Litigation Attorney",
-  "foreclosure-defense-lawyer": "Foreclosure Defense Lawyer",
-  "zoning-land-use-attorney": "Zoning & Land Use Attorney",
   "short-sale-attorney": "Short Sale Attorney",
+  "quitclaim-deed-lawyer": "Quitclaim Deed Lawyer",
+  "land-installment-agreement-lawyer": "Land Installment Agreement Lawyer",
+  "trust-agreement-lawyer": "Trust Agreement Lawyer",
 };
 
 const LOCATIONS = {

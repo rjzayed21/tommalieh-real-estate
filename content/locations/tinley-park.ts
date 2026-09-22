@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-tinley-park",
       heading: "Real Estate Legal Services We Provide in Tinley Park",
-      html: `<p>Tommalieh Law handles the full spectrum of residential and commercial real estate matters for Tinley Park clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Issues & Title Insurance</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/foreclosure-defense-lawyer">Foreclosure Defense</a></li><li><a href="/orland-park/zoning-land-use-attorney">Zoning & Land Use</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li></ul>`,
+      html: `<p>Tommalieh Law handles the full spectrum of residential and commercial real estate matters for Tinley Park clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "new-construction-and-resale-closings",
@@ -36,7 +36,7 @@ export const data: ArticlePageData = {
     {
       id: "foreclosure-and-distressed-property",
       heading: "Foreclosure and Distressed Property Situations",
-      html: `<p>When a Tinley Park homeowner falls behind on payments, time matters. We represent homeowners facing foreclosure, evaluate loan modification and short sale alternatives, and negotiate with lenders to find an exit that limits the damage to your credit and finances. Read more on our <a href="/orland-park/foreclosure-defense-lawyer">foreclosure defense page</a> and <a href="/orland-park/short-sale-attorney">short sales page</a>.</p>`,
+      html: `<p>When a Tinley Park homeowner falls behind on payments, time matters. We represent homeowners facing foreclosure, evaluate loan modification and short sale alternatives, and negotiate with lenders to find an exit that limits the damage to your credit and finances. Read more on our <a href="/orland-park/short-sale-attorney">short sales page</a>.</p>`,
     },
     {
       id: "title-issues-and-disputes",
@@ -80,6 +80,6 @@ export const data: ArticlePageData = {
   relatedPracticeAreas: [
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
     { title: "Landlord-Tenant Disputes", href: "/orland-park/landlord-tenant-lawyer" },
-    { title: "Foreclosure Defense", href: "/orland-park/foreclosure-defense-lawyer" },
+    { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
   ],
 };

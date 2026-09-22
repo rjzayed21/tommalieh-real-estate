@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "title-issues-attorney",
-  h1: "Title Issues & Title Insurance Attorney in Orland Park, IL",
-  metaTitle: "Title Issues Attorney Orland Park, IL",
+  h1: "Title Search Attorney in Orland Park, IL",
+  metaTitle: "Title Search Attorney Orland Park, IL",
   metaDescription:
-    "Tommalieh Law resolves liens, judgments, and boundary defects that threaten clear title on Illinois properties. Call (708) 232-0017 for help.",
-  introHtml: `<p>A defective title can stop a real estate closing in its tracks, and in some cases it can cloud an owner's rights for years after the property was purchased. <strong>Tommalieh Law</strong> helps buyers, sellers, and owners throughout Orland Park and the greater Chicago suburbs identify and resolve title problems, from an old unreleased mortgage to a boundary dispute with a neighbor, so a transaction can close and ownership rights are protected going forward.</p><p>Title issues often surface during the due diligence phase of a <a href="/orland-park/residential-real-estate-lawyer">residential</a> or <a href="/orland-park/commercial-real-estate-attorney">commercial</a> purchase, but they can also come to light years after closing when an owner tries to sell or refinance. Whenever the problem is discovered, our office works to clear it efficiently so it does not derail your plans.</p>`,
+    "Tommalieh Law orders and reviews title searches and resolves liens, judgments, and boundary defects on Illinois properties. Call (708) 232-0017.",
+  introHtml: `<p>A thorough title search is what stands between a smooth closing and a defective title that can cloud an owner's rights for years. <strong>Tommalieh Law</strong> orders and reviews title searches for buyers, sellers, and owners throughout Orland Park and the greater Chicago suburbs, then works to resolve whatever the search turns up, from an old unreleased mortgage to a boundary dispute with a neighbor, so a transaction can close and ownership rights are protected going forward.</p><p>Title searches typically happen during the due diligence phase of a <a href="/orland-park/residential-real-estate-lawyer">residential</a> or <a href="/orland-park/commercial-real-estate-attorney">commercial</a> purchase, but defects can also come to light years after closing when an owner orders a new search to sell or refinance. Whenever the problem is discovered, our office works to clear it efficiently so it does not derail your plans.</p>`,
   sections: [
     {
       id: "what-is-title",

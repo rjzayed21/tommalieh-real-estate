@@ -6,9 +6,10 @@ import {
   FileText,
   Scale,
   Gavel,
-  ShieldAlert,
-  Map,
   Tag,
+  FileSignature,
+  Handshake,
+  Landmark,
   type LucideIcon,
 } from "lucide-react";
 
@@ -20,9 +21,10 @@ export const ICON_MAP: Record<string, LucideIcon> = {
   FileText,
   Scale,
   Gavel,
-  ShieldAlert,
-  Map,
   Tag,
+  FileSignature,
+  Handshake,
+  Landmark,
 };
 
 export function getIcon(name: string): LucideIcon {

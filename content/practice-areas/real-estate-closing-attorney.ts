@@ -102,7 +102,7 @@ export const data: ArticlePageData = {
   ],
   relatedPracticeAreas: [
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
-    { title: "Title Issues & Title Insurance", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
   ],
 };
