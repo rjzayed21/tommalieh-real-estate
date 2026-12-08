@@ -1,4 +1,4 @@
-export const SITE_URL = "https://www.tommaliehlaw.com";
+export const SITE_URL = "https://chicagolandrealestatelaw.com";
 
 export const FIRM = {
   name: "Tommalieh Law",
@@ -8,7 +8,7 @@ export const FIRM = {
   shortTagline: "Real Estate Lawyers Serving the Southern Chicago Suburbs",
   phone: "(708) 232-0017",
   phoneRaw: "+17082320017",
-  email: "office@tommaliehlaw.com",
+  email: "info@chicagolandrealestatelaw.com",
   address: {
     street: "16061 South 94th Avenue",
     city: "Orland Hills",
@@ -89,7 +89,7 @@ export const PRACTICE_AREAS: PracticeArea[] = [
     icon: "KeyRound",
   },
   {
-    slug: "title-issues-attorney",
+    slug: "title-search-attorney",
     title: "Title Search",
     shortTitle: "Title Search",
     summary:

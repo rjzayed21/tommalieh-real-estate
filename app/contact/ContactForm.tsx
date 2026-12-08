@@ -2,10 +2,40 @@
 
 import { useState } from "react";
 import { CheckCircle2 } from "lucide-react";
-import { CASE_TYPES } from "@/lib/constants";
+import { CASE_TYPES, FIRM } from "@/lib/constants";
+import { submitLead } from "@/lib/submitLead";
 
 export default function ContactForm() {
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    if (sending) return;
+    const fd = new FormData(e.currentTarget);
+    const get = (k: string) => String(fd.get(k) ?? "").trim();
+    setSending(true);
+    setError("");
+    try {
+      await submitLead({
+        firstName: get("firstName"),
+        lastName: get("lastName"),
+        phone: get("phone"),
+        email: get("email"),
+        caseType: get("caseType"),
+        message: get("message"),
+        source: "Contact page",
+      });
+      setSubmitted(true);
+    } catch {
+      setError(
+        `Sorry, your message didn't go through. Please call us at ${FIRM.phone} or email ${FIRM.email}.`
+      );
+    } finally {
+      setSending(false);
+    }
+  }
 
   if (submitted) {
     return (
@@ -24,10 +54,7 @@ export default function ContactForm() {
 
   return (
     <form
-      onSubmit={(e) => {
-        e.preventDefault();
-        setSubmitted(true);
-      }}
+      onSubmit={handleSubmit}
       className="space-y-4"
     >
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
@@ -36,6 +63,7 @@ export default function ContactForm() {
             First Name
           </label>
           <input
+            name="firstName"
             type="text"
             required
             className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
@@ -46,6 +74,7 @@ export default function ContactForm() {
             Last Name
           </label>
           <input
+            name="lastName"
             type="text"
             required
             className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
@@ -58,6 +87,7 @@ export default function ContactForm() {
           Phone
         </label>
         <input
+          name="phone"
           type="tel"
           required
           className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
@@ -69,6 +99,7 @@ export default function ContactForm() {
           Email
         </label>
         <input
+          name="email"
           type="email"
           required
           className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
@@ -80,6 +111,7 @@ export default function ContactForm() {
           Case Type
         </label>
         <select
+          name="caseType"
           required
           defaultValue=""
           className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
@@ -100,14 +132,25 @@ export default function ContactForm() {
           Message
         </label>
         <textarea
+          name="message"
           required
           rows={5}
           className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
         />
       </div>
 
-      <button type="submit" className="btn-primary w-full">
-        Submit Request
+      {error && (
+        <p role="alert" className="text-sm text-red-600">
+          {error}
+        </p>
+      )}
+
+      <button
+        type="submit"
+        disabled={sending}
+        className="btn-primary w-full disabled:cursor-not-allowed disabled:opacity-60"
+      >
+        {sending ? "Sending…" : "Submit Request"}
       </button>
     </form>
   );

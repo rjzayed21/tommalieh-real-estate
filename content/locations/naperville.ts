@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-naperville",
       heading: "Real Estate Legal Services We Provide in Naperville",
-      html: `<p>From condo purchases near the Riverwalk to large single-family homes on wooded lots west of Route 59, Tommalieh Law represents Naperville clients across the full range of real estate matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>From condo purchases near the Riverwalk to large single-family homes on wooded lots west of Route 59, Tommalieh Law represents Naperville clients across the full range of real estate matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "move-up-buyers-and-sellers",
@@ -31,7 +31,7 @@ export const data: ArticlePageData = {
     {
       id: "title-insurance-and-higher-value-transactions",
       heading: "Title Insurance and Higher-Value Transactions",
-      html: `<p>Naperville's higher average home values make thorough title review especially important, since an undiscovered lien or boundary issue is more costly to unwind on a larger transaction. We review the title commitment line by line, resolve defects before closing whenever possible, and make sure your title insurance policy actually covers the risks specific to your property, including any easements or shared-use agreements common in Naperville's planned subdivisions. Homeowners association covenants in many Naperville developments also warrant a careful read, since they can restrict everything from fencing and exterior paint colors to whether a homeowner may rent out the property. See our <a href="/orland-park/title-issues-attorney">title issues page</a> for more on how we handle these matters.</p>`,
+      html: `<p>Naperville's higher average home values make thorough title review especially important, since an undiscovered lien or boundary issue is more costly to unwind on a larger transaction. We review the title commitment line by line, resolve defects before closing whenever possible, and make sure your title insurance policy actually covers the risks specific to your property, including any easements or shared-use agreements common in Naperville's planned subdivisions. Homeowners association covenants in many Naperville developments also warrant a careful read, since they can restrict everything from fencing and exterior paint colors to whether a homeowner may rent out the property. See our <a href="/orland-park/title-search-attorney">title search page</a> for more on how we handle these matters.</p>`,
     },
     {
       id: "commercial-and-investment-clients",
@@ -79,7 +79,7 @@ export const data: ArticlePageData = {
   relatedLocations: [],
   relatedPracticeAreas: [
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
   ],
 };

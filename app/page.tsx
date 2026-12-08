@@ -69,7 +69,7 @@ export default function HomePage() {
         eyebrow="Tommalieh Law"
         title="Real Estate Attorneys Protecting Your Transaction, Every Step of the Way"
         subtitle="From contract to closing, Tamir Tommalieh provides dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
-        backgroundImage="/images/real_estate_cover_photo.png"
+        backgroundImage="/images/hero-cover.jpg"
       />
 
       <section className="section">

@@ -36,7 +36,7 @@ const PRACTICE_AREA_QUERIES = {
   "residential-real-estate-lawyer": "family home for sale front yard",
   "commercial-real-estate-attorney": "commercial building office real estate",
   "real-estate-closing-attorney": "real estate closing signing documents",
-  "title-issues-attorney": "house keys property title documents",
+  "title-search-attorney": "house keys property title documents",
   "purchase-agreement-lawyer": "contract signing real estate agreement",
   "landlord-tenant-lawyer": "apartment rental lease keys",
   "real-estate-litigation-attorney": "courtroom gavel legal",

@@ -56,7 +56,7 @@ export const data: ArticlePageData = {
     {
       id: "why-tommalieh-law",
       heading: "Why Choose Tommalieh Law for a Quitclaim Deed",
-      html: `<p>Attorney Tamir Tommalieh prepares quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/orland-park/title-issues-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
+      html: `<p>Attorney Tamir Tommalieh prepares quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/orland-park/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
     },
     {
       id: "service-area",
@@ -101,7 +101,7 @@ export const data: ArticlePageData = {
   ],
   relatedPracticeAreas: [
     { title: "Trust Agreements", href: "/orland-park/trust-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
   ],
 };

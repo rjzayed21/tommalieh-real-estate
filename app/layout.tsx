@@ -24,7 +24,17 @@ export const metadata: Metadata = {
   description:
     "Tommalieh Law provides trusted real estate legal representation for buyers, sellers, landlords, and investors across Orland Park and the southern Chicago suburbs.",
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon-512.png", type: "image/png", sizes: "512x512" },
+    ],
+    apple: "/apple-touch-icon.png",
+  },
+  openGraph: {
+    siteName: FIRM.name,
+    locale: "en_US",
+    type: "website",
+    images: [{ url: "/images/og-default.jpg", width: 1200, height: 630 }],
   },
 };
 

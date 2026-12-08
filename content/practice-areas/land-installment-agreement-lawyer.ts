@@ -96,7 +96,7 @@ export const data: ArticlePageData = {
   ],
   relatedPracticeAreas: [
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
     { title: "Quitclaim Deeds", href: "/orland-park/quitclaim-deed-lawyer" },
   ],
 };

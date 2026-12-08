@@ -6,7 +6,7 @@ export const data: ArticlePageData = {
   metaTitle: "Purchase Agreement Lawyer Orland Park, IL",
   metaDescription:
     "Tommalieh Law reviews and negotiates Illinois real estate purchase agreements to protect your rights and contingencies. Call (708) 232-0017.",
-  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Tommalieh Law</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the southern Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/orland-park/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/orland-park/title-issues-attorney">title issues practice</a> to keep the deal moving.</p>`,
+  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Tommalieh Law</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the southern Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/orland-park/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/orland-park/title-search-attorney">title issues practice</a> to keep the deal moving.</p>`,
   sections: [
     {
       id: "why-contract-review-matters",
@@ -103,6 +103,6 @@ export const data: ArticlePageData = {
   relatedPracticeAreas: [
     { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
     { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
   ],
 };

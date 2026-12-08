@@ -21,12 +21,12 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-aurora",
       heading: "Real Estate Legal Services We Provide in Aurora",
-      html: `<p>From downtown loft conversions to subdivisions on the city's outer edges, Tommalieh Law represents Aurora clients across the full range of real estate legal matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-issues-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>From downtown loft conversions to subdivisions on the city's outer edges, Tommalieh Law represents Aurora clients across the full range of real estate legal matters, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "title-review-across-county-lines",
       heading: "Title Review Across County Lines",
-      html: `<p>Because Aurora properties can be recorded in different counties depending on location, title review requires knowing which office holds the relevant records for your parcel. We pull and review title commitments with this in mind, resolving liens, judgments, or boundary issues before they threaten your closing date. This is also where a stray lien from a prior owner or an old, unreleased mortgage is most likely to surface, and we work directly with the title company to clear it well before the closing date rather than scrambling at the last minute. Our <a href="/orland-park/title-issues-attorney">title issues page</a> explains how we handle defects once they're identified.</p>`,
+      html: `<p>Because Aurora properties can be recorded in different counties depending on location, title review requires knowing which office holds the relevant records for your parcel. We pull and review title commitments with this in mind, resolving liens, judgments, or boundary issues before they threaten your closing date. This is also where a stray lien from a prior owner or an old, unreleased mortgage is most likely to surface, and we work directly with the title company to clear it well before the closing date rather than scrambling at the last minute. Our <a href="/orland-park/title-search-attorney">title search page</a> explains how we handle defects once they're identified.</p>`,
     },
     {
       id: "landlords-and-investors",
@@ -78,7 +78,7 @@ export const data: ArticlePageData = {
   ],
   relatedLocations: [],
   relatedPracticeAreas: [
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
     { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
     { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
   ],

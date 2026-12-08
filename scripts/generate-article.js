@@ -42,7 +42,7 @@ const PRACTICE_AREAS = {
   "residential-real-estate-lawyer": "Residential Real Estate Lawyer",
   "commercial-real-estate-attorney": "Commercial Real Estate Attorney",
   "real-estate-closing-attorney": "Real Estate Closing Attorney",
-  "title-issues-attorney": "Title Search Attorney",
+  "title-search-attorney": "Title Search Attorney",
   "purchase-agreement-lawyer": "Purchase Agreement Lawyer",
   "landlord-tenant-lawyer": "Landlord-Tenant Lawyer",
   "real-estate-litigation-attorney": "Real Estate Litigation Attorney",
@@ -278,6 +278,17 @@ async function main() {
   } else {
     console.log("PEXELS_API_KEY not set — publishing the article without images.");
   }
+
+  // Articles live under /news/<slug>; fix any cross-links the model wrote as /<slug>.
+  const blogSlugs = new Set([
+    item.slug,
+    ...(fs.existsSync(BLOG_DIR) ? fs.readdirSync(BLOG_DIR) : [])
+      .filter((f) => f.endsWith(".mdx"))
+      .map((f) => f.replace(/\.mdx$/, "")),
+  ]);
+  mdxText = mdxText.replace(/\]\(\/([a-z0-9-]+)\)/g, (m, slug) =>
+    blogSlugs.has(slug) ? `](/news/${slug})` : m
+  );
 
   const outPath = path.join(BLOG_DIR, `${item.slug}.mdx`);
   fs.mkdirSync(BLOG_DIR, { recursive: true });

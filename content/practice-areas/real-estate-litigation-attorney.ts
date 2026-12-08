@@ -26,7 +26,7 @@ export const data: ArticlePageData = {
     {
       id: "quiet-title-actions",
       heading: "Quiet Title Actions",
-      html: `<p>A quiet title action is a lawsuit filed to resolve competing claims to ownership of a property and establish clear, marketable title. These actions become necessary when a title search turns up an old lien, an unresolved heirship issue, a forged or defective deed in the chain of title, or conflicting claims from a prior owner. Without resolving these issues, a property can become effectively unsellable, since no title insurer will issue a clean policy over an unresolved cloud on title.</p><p>A quiet title lawsuit names everyone with a potential interest in the property, gives them an opportunity to respond, and asks the court to issue a judgment establishing who actually owns the property free of the competing claim. These cases often overlap with our <a href="/orland-park/title-issues-attorney">title issues and title insurance</a> practice, since a defect discovered during a title search is frequently what triggers the need for a quiet title action.</p>`,
+      html: `<p>A quiet title action is a lawsuit filed to resolve competing claims to ownership of a property and establish clear, marketable title. These actions become necessary when a title search turns up an old lien, an unresolved heirship issue, a forged or defective deed in the chain of title, or conflicting claims from a prior owner. Without resolving these issues, a property can become effectively unsellable, since no title insurer will issue a clean policy over an unresolved cloud on title.</p><p>A quiet title lawsuit names everyone with a potential interest in the property, gives them an opportunity to respond, and asks the court to issue a judgment establishing who actually owns the property free of the competing claim. These cases often overlap with our <a href="/orland-park/title-search-attorney">title issues and title insurance</a> practice, since a defect discovered during a title search is frequently what triggers the need for a quiet title action.</p>`,
     },
     {
       id: "other-disputes",
@@ -106,7 +106,7 @@ export const data: ArticlePageData = {
     { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
   ],
   relatedPracticeAreas: [
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
     { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
   ],
 };

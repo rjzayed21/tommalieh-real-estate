@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { X, ChevronLeft, CheckCircle2 } from "lucide-react";
 import { CASE_TYPES, FIRM, type CaseType } from "@/lib/constants";
+import { submitLead } from "@/lib/submitLead";
 
 type FormState = {
   firstName: string;
@@ -32,6 +33,8 @@ export default function LeadForm({
   const [step, setStep] = useState(1);
   const [form, setForm] = useState<FormState>(INITIAL_STATE);
   const [submitted, setSubmitted] = useState(false);
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState("");
 
   useEffect(() => {
     if (isOpen) {
@@ -52,6 +55,8 @@ export default function LeadForm({
     setStep(1);
     setForm(INITIAL_STATE);
     setSubmitted(false);
+    setSending(false);
+    setError("");
   }
 
   function handleClose() {
@@ -59,9 +64,24 @@ export default function LeadForm({
     setTimeout(reset, 300);
   }
 
-  function handleSubmit(e: React.FormEvent) {
+  async function handleSubmit(e: React.FormEvent) {
     e.preventDefault();
-    setSubmitted(true);
+    if (step < totalSteps || sending) return;
+    setSending(true);
+    setError("");
+    try {
+      await submitLead({
+        ...form,
+        source: `Free Case Review pop-up (${window.location.pathname})`,
+      });
+      setSubmitted(true);
+    } catch {
+      setError(
+        `Sorry, your request didn't go through. Please call us at ${FIRM.phone} or email ${FIRM.email}.`
+      );
+    } finally {
+      setSending(false);
+    }
   }
 
   const canAdvanceStep1 = form.firstName.trim() && form.lastName.trim();
@@ -271,14 +291,20 @@ export default function LeadForm({
                   ) : (
                     <button
                       type="submit"
-                      disabled={!canSubmit}
+                      disabled={!canSubmit || sending}
                       className="btn-primary disabled:cursor-not-allowed disabled:opacity-40"
                     >
-                      Submit
+                      {sending ? "Sending…" : "Submit"}
                     </button>
                   )}
                 </div>
               </form>
+
+              {error && (
+                <p role="alert" className="mt-4 text-center text-sm text-red-600">
+                  {error}
+                </p>
+              )}
 
               <p className="mt-4 text-center text-xs text-charcoal-400">
                 Or call us now at{" "}

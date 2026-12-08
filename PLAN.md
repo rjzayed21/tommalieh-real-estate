@@ -75,7 +75,7 @@ Each page is 1,500–2,500 words, has a table of contents, FAQ section, internal
 | Residential Real Estate | `/orland-park/residential-real-estate-lawyer` |
 | Commercial Real Estate | `/orland-park/commercial-real-estate-attorney` |
 | Real Estate Closings | `/orland-park/real-estate-closing-attorney` |
-| Title Search | `/orland-park/title-issues-attorney` |
+| Title Search | `/orland-park/title-search-attorney` |
 | Purchase Agreements / Contract Review | `/orland-park/purchase-agreement-lawyer` |
 | Landlord-Tenant Disputes | `/orland-park/landlord-tenant-lawyer` |
 | Real Estate Litigation | `/orland-park/real-estate-litigation-attorney` |

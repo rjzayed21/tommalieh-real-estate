@@ -97,6 +97,6 @@ export const data: ArticlePageData = {
   relatedPracticeAreas: [
     { title: "Quitclaim Deeds", href: "/orland-park/quitclaim-deed-lawyer" },
     { title: "Commercial Real Estate", href: "/orland-park/commercial-real-estate-attorney" },
-    { title: "Title Search", href: "/orland-park/title-issues-attorney" },
+    { title: "Title Search", href: "/orland-park/title-search-attorney" },
   ],
 };

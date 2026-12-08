@@ -1,0 +1,14 @@
+// Card photos for practice-area tiles (Pexels, free license).
+export const PRACTICE_AREA_CARD_IMAGES: Record<string, { src: string; alt: string; credit: string }> = {
+  "residential-real-estate-lawyer": { src: "/images/practice-areas/cards/residential-real-estate-lawyer.jpg", alt: "Elegant suburban house exterior with a lush green lawn and black mailbox featuring the number 61.", credit: "Diogo Miranda via Pexels" },
+  "commercial-real-estate-attorney": { src: "/images/practice-areas/cards/commercial-real-estate-attorney.jpg", alt: "A low angle view of a modern glass skyscraper with a cloudy sky backdrop, highlighting architectural design.", credit: "Brett Sayles via Pexels" },
+  "real-estate-closing-attorney": { src: "/images/practice-areas/cards/real-estate-closing-attorney.jpg", alt: "Close-up of a hand handing over a key with a house keychain, symbolizing real estate transaction.", credit: "RDNE Stock project via Pexels" },
+  "title-search-attorney": { src: "/images/practice-areas/cards/title-search-attorney.jpg", alt: "Vintage quill pen with magnifying glass on rustic wooden surface. Perfect for retro-themed designs.", credit: "Towfiqu barbhuiya via Pexels" },
+  "purchase-agreement-lawyer": { src: "/images/practice-areas/cards/purchase-agreement-lawyer.jpg", alt: "Close-up of a hand signing a contract, showcasing a pen and elegant handwriting.", credit: "energepic.com via Pexels" },
+  "landlord-tenant-lawyer": { src: "/images/practice-areas/cards/landlord-tenant-lawyer.jpg", alt: "Contemporary apartment building exterior with yellow and grey panels under a clear blue sky.", credit: "Mia Vargas via Pexels" },
+  "real-estate-litigation-attorney": { src: "/images/practice-areas/cards/real-estate-litigation-attorney.jpg", alt: "An elegant view of classic architectural columns with an antique street lamp, ideal for urban landscapes.", credit: "Brett Sayles via Pexels" },
+  "short-sale-attorney": { src: "/images/practice-areas/cards/short-sale-attorney.jpg", alt: "Explore this charming home for sale featuring a spacious lawn and classic veranda.", credit: "Thirdman via Pexels" },
+  "quitclaim-deed-lawyer": { src: "/images/practice-areas/cards/quitclaim-deed-lawyer.jpg", alt: "Smiling family indoors signing real estate documents. Friendly interaction and teamwork.", credit: "Kampus Production via Pexels" },
+  "land-installment-agreement-lawyer": { src: "/images/practice-areas/cards/land-installment-agreement-lawyer.jpg", alt: "Two men shaking hands in front of a sold house sign, sealing a real estate transaction.", credit: "Kindel Media via Pexels" },
+  "trust-agreement-lawyer": { src: "/images/practice-areas/cards/trust-agreement-lawyer.jpg", alt: "A young couple discussing paperwork with a real estate agent indoors.", credit: "Vitaly Gariev via Pexels" },
+};

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import ArticleLayout from "@/components/ArticleLayout";
 import { buildMetadata } from "@/lib/seo";
-import { data } from "@/content/practice-areas/title-issues-attorney";
+import { data } from "@/content/practice-areas/title-search-attorney";
 
-const SLUG = "title-issues-attorney";
+const SLUG = "title-search-attorney";
 const PATH = `/orland-park/${SLUG}`;
 
 export const metadata: Metadata = buildMetadata({
