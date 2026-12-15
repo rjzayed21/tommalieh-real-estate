@@ -41,7 +41,7 @@ export default function PracticeAreaCard({ area }: { area: PracticeArea }) {
         <p className="mb-4 flex-1 text-sm leading-relaxed text-charcoal-500">
           {area.summary}
         </p>
-        <span className="flex items-center gap-1 text-sm font-semibold text-gold-600 transition-all group-hover:gap-2">
+        <span className="flex items-center gap-1 text-sm font-semibold text-gold-700 transition-all group-hover:gap-2">
           Learn More <ArrowRight className="h-4 w-4" />
         </span>
       </div>

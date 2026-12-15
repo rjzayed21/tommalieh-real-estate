@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: `%s | ${FIRM.name}`,
   },
   description:
-    "Tommalieh Law provides trusted real estate legal representation for buyers, sellers, landlords, and investors across Orland Park and the southern Chicago suburbs.",
+    "Chicagolandrealestate Law provides trusted real estate legal representation for buyers, sellers, landlords, and investors across Orland Park and the Chicago suburbs.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },
@@ -47,9 +47,17 @@ export default function RootLayout({
     <html lang="en" className={inter.variable}>
       <body className="flex min-h-screen flex-col font-sans">
         <JsonLd data={localBusinessSchema()} />
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[200] focus:rounded-md focus:bg-white focus:px-4 focus:py-2 focus:font-semibold focus:text-charcoal-900 focus:shadow-lg"
+        >
+          Skip to main content
+        </a>
         <LeadFormProvider>
           <Header />
-          <main className="flex-1 pb-16 lg:pb-0">{children}</main>
+          <main id="main" tabIndex={-1} className="flex-1 pb-16 focus:outline-none lg:pb-0">
+            {children}
+          </main>
           <Footer />
           <MobileBottomBar />
         </LeadFormProvider>

@@ -59,6 +59,7 @@ export function attorneySchema() {
       url: SITE_URL,
     },
     url: `${SITE_URL}/tamir-tommalieh`,
+    image: `${SITE_URL}/images/attorney/tamir-tommalieh.jpg`,
     telephone: FIRM.phone,
     sameAs: [FIRM.social.linkedin],
   };

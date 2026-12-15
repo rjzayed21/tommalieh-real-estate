@@ -8,7 +8,7 @@ import { buildMetadata } from "@/lib/seo";
 export const metadata: Metadata = buildMetadata({
   title: "Our Firm",
   description:
-    "Learn about Tommalieh Law's mission, values, and approach to real estate legal representation in Orland Park and the southern Chicago suburbs.",
+    "Learn about Chicagolandrealestate Law's mission, values, and approach to real estate legal representation in Orland Park and the Chicago suburbs.",
   path: "/our-firm",
 });
 
@@ -36,8 +36,8 @@ export default function OurFirmPage() {
     <>
       <Hero
         eyebrow="Our Firm"
-        title="Dedicated Real Estate Counsel for the Southern Chicago Suburbs"
-        subtitle="Tommalieh Law was built on a simple idea: clients deserve an attorney who is personally invested in their transaction, not a file number in a high-volume closing pipeline."
+        title="Dedicated Real Estate Counsel for the Chicago Suburbs"
+        subtitle="Chicagolandrealestate Law was built on a simple idea: clients deserve an attorney who is personally invested in their transaction, not a file number in a high-volume closing pipeline."
         compact
       />
       <Breadcrumbs items={[{ name: "Our Firm", path: "/our-firm" }]} />
@@ -49,7 +49,7 @@ export default function OurFirmPage() {
               Our Story
             </h2>
             <p className="mb-5 leading-relaxed text-charcoal-600">
-              Tommalieh Law was founded to give buyers, sellers, landlords,
+              Chicagolandrealestate Law was founded to give buyers, sellers, landlords,
               and investors across Orland Park and the surrounding
               communities a dependable legal partner for one of the most
               significant financial transactions of their lives. After years
@@ -58,7 +58,7 @@ export default function OurFirmPage() {
               relationships and results first.
             </p>
             <p className="mb-5 leading-relaxed text-charcoal-600">
-              Today, Tommalieh Law represents clients throughout Cook, Will,
+              Today, Chicagolandrealestate Law represents clients throughout Cook, Will,
               and DuPage Counties in residential and commercial real estate
               transactions, landlord-tenant matters, title and deed
               matters, and real estate litigation.

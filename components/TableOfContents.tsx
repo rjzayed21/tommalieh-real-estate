@@ -20,7 +20,7 @@ export default function TableOfContents({
           <li key={section.id}>
             <a
               href={`#${section.id}`}
-              className="text-charcoal-500 hover:text-gold-600"
+              className="text-charcoal-500 hover:text-gold-700"
             >
               {i + 1}. {section.heading}
             </a>

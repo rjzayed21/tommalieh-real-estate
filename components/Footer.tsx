@@ -12,12 +12,11 @@ export default function Footer() {
     <footer className="bg-charcoal-900 text-white/80">
       <div className="container-content grid grid-cols-1 gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
-          <p className="mb-3 text-lg font-bold text-white">
-            Tommalieh <span className="text-gold-500">Law</span>
+          <p className="mb-3 break-words text-lg font-bold text-white">
+            Chicagolandrealestate <span className="text-gold-500">Law</span>
           </p>
           <p className="mb-4 text-sm leading-relaxed">
-            Real estate attorneys serving Orland Park and the southern
-            Chicago suburbs with dedicated counsel for buyers, sellers,
+            Real estate attorneys serving Orland Park and the Chicago suburbs with dedicated counsel for buyers, sellers,
             landlords, and investors.
           </p>
           <div className="flex gap-3">
@@ -25,19 +24,19 @@ export default function Footer() {
               href={FIRM.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Facebook"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 hover:border-gold-500 hover:text-gold-500"
+              aria-label="Chicagolandrealestate Law on Facebook (opens in a new tab)"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 hover:border-gold-500 hover:text-gold-500"
             >
-              <Facebook className="h-4 w-4" />
+              <Facebook className="h-4 w-4" aria-hidden="true" />
             </a>
             <a
               href={FIRM.social.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="LinkedIn"
-              className="flex h-9 w-9 items-center justify-center rounded-full border border-white/20 hover:border-gold-500 hover:text-gold-500"
+              aria-label="Tamir Tommalieh on LinkedIn (opens in a new tab)"
+              className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 hover:border-gold-500 hover:text-gold-500"
             >
-              <Linkedin className="h-4 w-4" />
+              <Linkedin className="h-4 w-4" aria-hidden="true" />
             </a>
           </div>
         </div>
@@ -114,7 +113,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <iframe
-          title="Tommalieh Law office map"
+          title="Chicagolandrealestate Law office map"
           src="https://www.google.com/maps?q=16061+South+94th+Avenue,+Orland+Hills,+IL+60487&output=embed"
           className="h-64 w-full border-0"
           loading="lazy"
@@ -123,12 +122,35 @@ export default function Footer() {
       </div>
 
       <div className="border-t border-white/10 py-6">
-        <div className="container-content flex flex-col items-center justify-between gap-3 text-xs text-white/50 sm:flex-row">
-          <p>
-            &copy; {new Date().getFullYear()} {FIRM.name}. All rights
-            reserved. Attorney Advertising.
+        <div className="container-content space-y-4 text-xs text-white/70">
+          <p className="leading-relaxed">
+            <strong className="text-white/85">Attorney Advertising.</strong>{" "}
+            The information on this website is for general informational
+            purposes only and is not legal advice. Using this site or
+            contacting us does not create an attorney&ndash;client
+            relationship. Please do not send confidential information until
+            an attorney&ndash;client relationship has been established. Past
+            results do not guarantee a similar outcome. Attorney responsible
+            for this website: {FIRM.attorney}, {FIRM.address.full}.
           </p>
-          <p>{FIRM.address.full}</p>
+          <nav aria-label="Legal" className="flex flex-wrap gap-x-5 gap-y-2">
+            <Link href="/privacy" className="underline-offset-2 hover:text-gold-400 hover:underline">
+              Privacy Policy
+            </Link>
+            <Link href="/terms" className="underline-offset-2 hover:text-gold-400 hover:underline">
+              Terms of Use
+            </Link>
+            <Link href="/disclaimer" className="underline-offset-2 hover:text-gold-400 hover:underline">
+              Legal Disclaimer
+            </Link>
+            <Link href="/accessibility" className="underline-offset-2 hover:text-gold-400 hover:underline">
+              Accessibility
+            </Link>
+          </nav>
+          <p>
+            &copy; {new Date().getFullYear()} {FIRM.legalName}. All rights
+            reserved.
+          </p>
         </div>
       </div>
     </footer>

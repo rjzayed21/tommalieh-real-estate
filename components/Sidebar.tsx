@@ -21,9 +21,9 @@ export default function Sidebar({
             <li key={pa.slug}>
               <Link
                 href={`/${PRACTICE_AREA_CITY}/${pa.slug}`}
-                className={`hover:text-gold-600 ${
+                className={`hover:text-gold-700 ${
                   pa.slug === currentSlug
-                    ? "font-semibold text-gold-600"
+                    ? "font-semibold text-gold-700"
                     : "text-charcoal-500"
                 }`}
               >
@@ -42,7 +42,7 @@ export default function Sidebar({
           <ul className="space-y-2 text-sm">
             {relatedArticles.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="text-charcoal-500 hover:text-gold-600">
+                <Link href={link.href} className="text-charcoal-500 hover:text-gold-700">
                   {link.title}
                 </Link>
               </li>

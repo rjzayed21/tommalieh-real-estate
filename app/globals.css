@@ -6,6 +6,30 @@ html {
   scroll-behavior: smooth;
 }
 
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Always-visible keyboard focus (WCAG 2.4.7 / 2.4.11). Gold on dark, dark gold on light. */
+:focus-visible {
+  outline: 3px solid #836230;
+  outline-offset: 2px;
+}
+.bg-charcoal-900 :focus-visible,
+footer :focus-visible,
+header :focus-visible {
+  outline-color: #e0bd6f;
+}
+
 body {
   @apply bg-white text-charcoal-700 antialiased;
 }
@@ -52,7 +76,7 @@ body {
   }
 
   .prose-article a {
-    @apply text-gold-600 underline underline-offset-2 hover:text-gold-700;
+    @apply text-gold-700 underline underline-offset-2 hover:text-gold-800;
   }
 
   .prose-article strong {

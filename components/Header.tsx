@@ -18,16 +18,16 @@ export default function Header() {
       <div className="container-content grid h-24 grid-cols-[auto_1fr_auto] items-center gap-6">
         <Link href="/" className="flex items-center px-3 py-1.5 sm:px-4 sm:py-2">
           <Image
-            src="/images/tommalieh-logo-real-estate.png"
+            src="/images/chicagoland-law-logo.png"
             alt={FIRM.name}
-            width={2170}
-            height={725}
+            width={2117}
+            height={457}
             priority
             className="h-9 w-auto object-contain sm:h-11"
           />
         </Link>
 
-        <nav className="hidden items-center justify-center gap-10 lg:flex">
+        <nav aria-label="Main" className="hidden items-center justify-center gap-10 lg:flex">
           {MAIN_NAV.map((item) =>
             item.label === "Practice Areas" ? (
               <div
@@ -35,13 +35,18 @@ export default function Header() {
                 className="group relative"
                 onMouseEnter={() => setOpenDropdown("Practice Areas")}
                 onMouseLeave={() => setOpenDropdown(null)}
+                onFocus={() => setOpenDropdown("Practice Areas")}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget as Node)) setOpenDropdown(null);
+                }}
+                onKeyDown={(e) => e.key === "Escape" && setOpenDropdown(null)}
               >
                 <Link
                   href={item.href!}
                   className="flex items-center gap-1 text-sm font-medium uppercase tracking-wide text-white/85 hover:text-gold-400"
                 >
                   {item.label}
-                  <ChevronDown className="h-3.5 w-3.5" />
+                  <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
                 </Link>
                 {openDropdown === "Practice Areas" && (
                   <div className="absolute left-1/2 top-full w-80 -translate-x-1/2 divide-y divide-charcoal-800 rounded-md border border-charcoal-800 bg-charcoal-900 py-1 shadow-xl">
@@ -63,13 +68,22 @@ export default function Header() {
                 className="group relative"
                 onMouseEnter={() => setOpenDropdown(item.label)}
                 onMouseLeave={() => setOpenDropdown(null)}
+                onBlur={(e) => {
+                  if (!e.currentTarget.contains(e.relatedTarget as Node)) setOpenDropdown(null);
+                }}
+                onKeyDown={(e) => e.key === "Escape" && setOpenDropdown(null)}
               >
                 <button
                   type="button"
+                  aria-expanded={openDropdown === item.label}
+                  aria-haspopup="true"
+                  onClick={() =>
+                    setOpenDropdown(openDropdown === item.label ? null : item.label)
+                  }
                   className="flex items-center gap-1 text-sm font-medium uppercase tracking-wide text-white/85 hover:text-gold-400"
                 >
                   {item.label}
-                  <ChevronDown className="h-3.5 w-3.5" />
+                  <ChevronDown className="h-3.5 w-3.5" aria-hidden="true" />
                 </button>
                 {openDropdown === item.label && (
                   <div className="absolute left-1/2 top-full w-64 -translate-x-1/2 divide-y divide-charcoal-800 rounded-md border border-charcoal-800 bg-charcoal-900 py-1 shadow-xl">
@@ -103,7 +117,7 @@ export default function Header() {
               href={`tel:${FIRM.phoneRaw}`}
               className="group flex flex-col items-start leading-tight"
             >
-              <span className="text-[11px] font-semibold uppercase tracking-wider text-white/50">
+              <span className="text-[11px] font-semibold uppercase tracking-wider text-white/70">
                 Call or Text
               </span>
               <span className="text-base font-bold text-white group-hover:text-gold-400">
@@ -117,9 +131,11 @@ export default function Header() {
 
           <button
             type="button"
-            className="text-white lg:hidden"
+            className="flex h-11 w-11 items-center justify-center text-white lg:hidden"
             onClick={() => setMobileOpen(!mobileOpen)}
-            aria-label="Toggle menu"
+            aria-label={mobileOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileOpen}
+            aria-controls="mobile-menu"
           >
             {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
           </button>
@@ -127,14 +143,15 @@ export default function Header() {
       </div>
 
       {mobileOpen && (
-        <div className="border-t border-charcoal-800 bg-charcoal-900 lg:hidden">
-          <nav className="container-content flex flex-col py-4">
+        <div id="mobile-menu" className="border-t border-charcoal-800 bg-charcoal-900 lg:hidden">
+          <nav aria-label="Mobile" className="container-content flex flex-col py-4">
             {MAIN_NAV.map((item) =>
               item.label === "Practice Areas" ? (
                 <div key={item.label} className="border-b border-charcoal-800">
                   <button
                     type="button"
                     className="flex w-full items-center justify-between py-3 text-sm font-medium uppercase tracking-wide text-white/85"
+                    aria-expanded={mobileExpanded === "Practice Areas"}
                     onClick={() =>
                       setMobileExpanded(mobileExpanded === "Practice Areas" ? null : "Practice Areas")
                     }
@@ -166,6 +183,7 @@ export default function Header() {
                   <button
                     type="button"
                     className="flex w-full items-center justify-between py-3 text-sm font-medium uppercase tracking-wide text-white/85"
+                    aria-expanded={mobileExpanded === item.label}
                     onClick={() =>
                       setMobileExpanded(mobileExpanded === item.label ? null : item.label)
                     }

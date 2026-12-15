@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Real Estate Lawyer in Joliet, IL",
   metaTitle: "Real Estate Lawyer Joliet, IL",
   metaDescription:
-    "Tommalieh Law represents Joliet buyers, sellers, landlords, and investors in residential and commercial real estate matters in Will County.",
-  introHtml: `<p>As the seat of Will County and one of the largest cities in the Chicago area, Joliet offers a real estate market that ranges from historic homes near downtown and the Rialto Square Theatre to fast-growing new construction subdivisions on the city's outskirts near the I-55 and I-80 interchanges. <strong>Tommalieh Law</strong> represents buyers, sellers, landlords, and investors throughout Joliet, bringing the same attorney-led approach we use across Cook, Will, and DuPage Counties.</p><p>Because Joliet sits in Will County rather than Cook County, transactions here follow a different recording office and, in some cases, different local ordinances than our Orland Park-area work. Joliet's role as a logistics and transportation hub, along with its riverfront casinos and growing downtown entertainment district, has also brought steady commercial investment into the city, adding another layer of real estate activity beyond typical residential sales. As Joliet Junior College and the city's employers continue to draw new residents, we see a steady mix of first-time buyers and relocating families alongside longtime residents selling homes they've owned for decades. Our <a href="/areas-we-serve">areas we serve page</a> outlines the full region we cover, and the sections below explain what makes Joliet real estate distinct.</p>`,
+    "Chicagolandrealestate Law represents Joliet buyers, sellers, landlords, and investors in residential and commercial real estate matters in Will County.",
+  introHtml: `<p>As the seat of Will County and one of the largest cities in the Chicago area, Joliet offers a real estate market that ranges from historic homes near downtown and the Rialto Square Theatre to fast-growing new construction subdivisions on the city's outskirts near the I-55 and I-80 interchanges. <strong>Chicagolandrealestate Law</strong> represents buyers, sellers, landlords, and investors throughout Joliet, bringing the same attorney-led approach we use across Cook, Will, and DuPage Counties.</p><p>Because Joliet sits in Will County rather than Cook County, transactions here follow a different recording office and, in some cases, different local ordinances than our Orland Park-area work. Joliet's role as a logistics and transportation hub, along with its riverfront casinos and growing downtown entertainment district, has also brought steady commercial investment into the city, adding another layer of real estate activity beyond typical residential sales. As Joliet Junior College and the city's employers continue to draw new residents, we see a steady mix of first-time buyers and relocating families alongside longtime residents selling homes they've owned for decades. Our <a href="/areas-we-serve">areas we serve page</a> outlines the full region we cover, and the sections below explain what makes Joliet real estate distinct.</p>`,
   sections: [
     {
       id: "a-mix-of-established-and-new-construction",
@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-joliet",
       heading: "Real Estate Legal Services We Provide in Joliet",
-      html: `<p>Tommalieh Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>Chicagolandrealestate Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "commercial-and-investment-property",
@@ -29,9 +29,9 @@ export const data: ArticlePageData = {
       html: `<p>Joliet's position at the crossroads of two interstates has made it a hub for warehouse, logistics, and light industrial development, alongside a steady retail and small business presence downtown. We represent commercial buyers, sellers, and landlords on acquisitions, leases, and dispositions, and we assist investors purchasing rental property with contract review, entity questions, and closing representation. Commercial deals in this corridor often involve larger parcels, environmental due diligence, and more complex financing than a typical residential purchase, and we work through those details methodically before a client is bound to a contract. Our <a href="/orland-park/commercial-real-estate-attorney">commercial real estate page</a> covers this work in more detail.</p>`,
     },
     {
-      id: "foreclosure-and-short-sale-representation",
-      heading: "Foreclosure and Short Sale Representation",
-      html: `<p>Will County has historically seen a meaningful volume of foreclosure filings, and Joliet homeowners facing default need prompt legal advice about their options, from loan modification to a negotiated short sale. We represent homeowners at every stage of the foreclosure process, from responding to a complaint filed in Will County court to negotiating directly with the lender's counsel, and work directly with lenders on short sale approvals when keeping the home is no longer realistic. Our <a href="/orland-park/short-sale-attorney">short sale page</a> explains how we approach these cases.</p>`,
+      id: "short-sale-representation",
+      heading: "Short Sale Representation in Joliet",
+      html: `<p>Joliet homeowners who are underwater or falling behind on payments sometimes decide that selling through a short sale is the most realistic option. We represent sellers in those transactions, reviewing the purchase contract, working with the lender toward short sale approval, and checking whether the approval releases you from any remaining balance. Our <a href="/orland-park/short-sale-attorney">short sale page</a> explains how we approach these matters.</p>`,
     },
     {
       id: "landlord-tenant-and-zoning-matters",
@@ -44,8 +44,8 @@ export const data: ArticlePageData = {
       html: `<p>Joliet's mix of century-old neighborhoods and newer construction means title problems can arise from either direction, an old unreleased mortgage on a historic home or a boundary dispute stemming from a subdivision plat that was never properly recorded. We resolve these issues by working directly with the title company and, where necessary, the seller's prior lender to obtain releases and payoff letters before closing. When a dispute cannot be resolved through negotiation, whether it involves a contested boundary line, an easement conflict, or a breach of a purchase agreement, our <a href="/orland-park/real-estate-litigation-attorney">litigation team</a> represents clients in Will County court.</p>`,
     },
     {
-      id: "why-choose-tommalieh-law",
-      heading: "Why Joliet Clients Choose Tommalieh Law",
+      id: "why-choose-chicagolandrealestate-law",
+      heading: "Why Joliet Clients Choose Chicagolandrealestate Law",
       html: `<p>Joliet clients get the same direct, attorney-led representation we provide throughout the region, backed by Attorney Tamir Tommalieh's hands-on approach to every file. We explain the process in plain language, negotiate aggressively during attorney review, and stand with you at closing. Our fees are disclosed upfront so there are no surprises when the bill arrives, and we remain reachable throughout your transaction rather than disappearing between the contract signing and the closing date. Whether you're buying your first home near downtown Joliet or selling an investment property near the interstate corridor, we tailor our approach to the specifics of your deal. Visit our <a href="/">home page</a>, learn more on our <a href="/our-firm">firm page</a>, or call (708) 232-0017 to discuss your Joliet transaction.</p>`,
     },
   ],
@@ -66,9 +66,9 @@ export const data: ArticlePageData = {
         "Yes. We review builder purchase agreements for new construction developments throughout Joliet, including warranty terms and homeowners' association documents, in addition to standard resale closings.",
     },
     {
-      question: "Can Tommalieh Law help if I'm behind on my mortgage in Joliet?",
+      question: "Can Chicagolandrealestate Law help if I'm behind on my mortgage in Joliet?",
       answer:
-        "Yes. We represent Joliet homeowners facing foreclosure and can evaluate options including loan modification, reinstatement, and short sale, depending on where you are in the process. Call as early as possible for the most options.",
+        "If selling is the right move, we can represent you in a short sale and work with your lender toward approval. We do not handle foreclosure defense litigation; if you have already been served with a foreclosure complaint, speak with an attorney who handles foreclosure defense right away, because response deadlines are short.",
     },
   ],
   relatedArticles: [

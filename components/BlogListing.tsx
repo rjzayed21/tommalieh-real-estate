@@ -78,7 +78,7 @@ export default function BlogListing({
             className={`flex h-9 w-9 items-center justify-center rounded-full border border-charcoal-200 ${
               currentPage === 1
                 ? "pointer-events-none opacity-30"
-                : "hover:border-gold-500 hover:text-gold-600"
+                : "hover:border-gold-500 hover:text-gold-700"
             }`}
           >
             <ChevronLeft className="h-4 w-4" />
@@ -102,7 +102,7 @@ export default function BlogListing({
             className={`flex h-9 w-9 items-center justify-center rounded-full border border-charcoal-200 ${
               currentPage === totalPages
                 ? "pointer-events-none opacity-30"
-                : "hover:border-gold-500 hover:text-gold-600"
+                : "hover:border-gold-500 hover:text-gold-700"
             }`}
           >
             <ChevronRight className="h-4 w-4" />

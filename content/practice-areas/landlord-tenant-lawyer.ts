@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Landlord-Tenant Lawyer in Orland Park, IL",
   metaTitle: "Landlord-Tenant Lawyer Orland Park, IL",
   metaDescription:
-    "Tommalieh Law represents landlords and tenants in Illinois lease disputes, evictions, and security deposit claims. Call (708) 232-0017 for a case review.",
-  introHtml: `<p>Landlord-tenant conflicts rarely resolve themselves. Whether you own a single rental property or manage a portfolio of units, or you are a tenant who feels your rights have been ignored, Illinois law gives both sides specific protections and specific deadlines that are easy to miss without legal guidance. <strong>Tommalieh Law</strong> represents landlords and tenants throughout Cook, Will, and DuPage Counties in eviction actions, lease disputes, and security deposit claims.</p><p>Attorney Tamir Tommalieh has handled these disputes from both sides of the table, which means he understands how landlords build their case for possession and how tenants defend against it. If you are searching for a <a href="/orland-park/real-estate-litigation-attorney">real estate litigation attorney</a> because a landlord-tenant dispute has escalated toward a lawsuit, our firm can help there too.</p>`,
+    "Chicagolandrealestate Law represents landlords and tenants in Illinois lease disputes, evictions, and security deposit claims. Call (708) 232-0017 for a case review.",
+  introHtml: `<p>Landlord-tenant conflicts rarely resolve themselves. Whether you own a single rental property or manage a portfolio of units, or you are a tenant who feels your rights have been ignored, Illinois law gives both sides specific protections and specific deadlines that are easy to miss without legal guidance. <strong>Chicagolandrealestate Law</strong> represents landlords and tenants throughout Cook, Will, and DuPage Counties in eviction actions, lease disputes, and security deposit claims.</p><p>Attorney Tamir Tommalieh has handled these disputes from both sides of the table, which means he understands how landlords build their case for possession and how tenants defend against it. If you are searching for a <a href="/orland-park/real-estate-litigation-attorney">real estate litigation attorney</a> because a landlord-tenant dispute has escalated toward a lawsuit, our firm can help there too.</p>`,
   sections: [
     {
       id: "illinois-landlord-tenant-law",
@@ -50,7 +50,7 @@ export const data: ArticlePageData = {
     },
     {
       id: "how-we-help",
-      heading: "How Tommalieh Law Helps",
+      heading: "How Chicagolandrealestate Law Helps",
       html: `<p>Our firm handles the full range of landlord-tenant matters, including:</p><ul><li>Preparing and serving legally sufficient notices</li><li>Filing and defending eviction actions in Cook, Will, and DuPage Counties</li><li>Security deposit recovery and defense</li><li>Lease drafting and review for landlords</li><li>Habitability and lease violation disputes</li><li>Negotiated move-out and settlement agreements</li></ul><p>If you are unsure whether you even need a lawyer for your situation, our article on <a href="/news/do-i-need-a-lawyer-to-buy-a-house-in-illinois">whether you need a lawyer to buy a house in Illinois</a> touches on how real estate and tenancy issues often overlap when rental property changes hands.</p>`,
     },
   ],

@@ -1,9 +1,10 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { X, ChevronLeft, CheckCircle2 } from "lucide-react";
 import { CASE_TYPES, FIRM, type CaseType } from "@/lib/constants";
 import { submitLead } from "@/lib/submitLead";
+import FormConsent from "./FormConsent";
 
 type FormState = {
   firstName: string;
@@ -23,6 +24,12 @@ const INITIAL_STATE: FormState = {
   email: "",
 };
 
+const INPUT_CLASS =
+  "w-full rounded-md border border-charcoal-300 px-3 py-2 focus:border-gold-700 focus:outline-none focus:ring-2 focus:ring-gold-700";
+
+const FOCUSABLE =
+  'a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])';
+
 export default function LeadForm({
   isOpen,
   onClose,
@@ -35,17 +42,33 @@ export default function LeadForm({
   const [submitted, setSubmitted] = useState(false);
   const [sending, setSending] = useState(false);
   const [error, setError] = useState("");
+  const panelRef = useRef<HTMLDivElement>(null);
+  const returnFocusRef = useRef<HTMLElement | null>(null);
 
+  // Lock page scroll and remember what had focus so we can return to it.
   useEffect(() => {
     if (isOpen) {
+      returnFocusRef.current = document.activeElement as HTMLElement | null;
       document.body.style.overflow = "hidden";
     } else {
       document.body.style.overflow = "";
+      returnFocusRef.current?.focus?.();
     }
     return () => {
       document.body.style.overflow = "";
     };
   }, [isOpen]);
+
+  // Move focus into the dialog on open and on every step change.
+  useEffect(() => {
+    if (!isOpen) return;
+    const panel = panelRef.current;
+    if (!panel) return;
+    const target =
+      panel.querySelector<HTMLElement>("[data-autofocus]") ??
+      panel.querySelector<HTMLElement>(FOCUSABLE);
+    target?.focus();
+  }, [isOpen, step, submitted]);
 
   if (!isOpen) return null;
 
@@ -62,6 +85,29 @@ export default function LeadForm({
   function handleClose() {
     onClose();
     setTimeout(reset, 300);
+  }
+
+  // Esc closes; Tab / Shift+Tab stay inside the dialog.
+  function handleKeyDown(e: React.KeyboardEvent<HTMLDivElement>) {
+    if (e.key === "Escape") {
+      e.stopPropagation();
+      handleClose();
+      return;
+    }
+    if (e.key !== "Tab" || !panelRef.current) return;
+    const items = Array.from(
+      panelRef.current.querySelectorAll<HTMLElement>(FOCUSABLE)
+    );
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
   }
 
   async function handleSubmit(e: React.FormEvent) {
@@ -92,37 +138,39 @@ export default function LeadForm({
   return (
     <div
       className="fixed inset-0 z-[100] flex items-center justify-center bg-black/60 px-4"
-      role="dialog"
-      aria-modal="true"
-      aria-label="Free case review form"
       onClick={handleClose}
     >
       <div
-        className="relative w-full max-w-md rounded-lg bg-white shadow-2xl"
+        ref={panelRef}
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="lead-form-title"
+        onKeyDown={handleKeyDown}
+        className="relative max-h-[90vh] w-full max-w-md overflow-y-auto rounded-lg bg-white shadow-2xl"
         onClick={(e) => e.stopPropagation()}
       >
         <button
           type="button"
           onClick={handleClose}
           aria-label="Close form"
-          className="absolute right-4 top-4 text-charcoal-400 hover:text-charcoal-700"
+          className="absolute right-3 top-3 flex h-10 w-10 items-center justify-center text-charcoal-500 hover:text-charcoal-800"
         >
-          <X className="h-5 w-5" />
+          <X className="h-5 w-5" aria-hidden="true" />
         </button>
 
         <div className="p-6 sm:p-8">
           {submitted ? (
-            <div className="flex flex-col items-center py-8 text-center">
-              <CheckCircle2 className="mb-4 h-12 w-12 text-gold-500" />
-              <h3 className="mb-2 text-xl font-bold text-charcoal-800">
+            <div role="status" className="flex flex-col items-center py-8 text-center">
+              <CheckCircle2 aria-hidden="true" className="mb-4 h-12 w-12 text-gold-500" />
+              <h2 id="lead-form-title" className="mb-2 text-xl font-bold text-charcoal-800">
                 Thank You, {form.firstName}
-              </h3>
-              <p className="mb-6 text-charcoal-500">
+              </h2>
+              <p className="mb-6 text-charcoal-600">
                 We&apos;ve received your request for a free case review. Our
                 team will contact you shortly, or call us now at{" "}
                 <a
                   href={`tel:${FIRM.phoneRaw}`}
-                  className="font-semibold text-gold-600"
+                  className="font-semibold text-gold-700"
                 >
                   {FIRM.phone}
                 </a>
@@ -130,6 +178,7 @@ export default function LeadForm({
               </p>
               <button
                 type="button"
+                data-autofocus
                 onClick={handleClose}
                 className="btn-primary"
               >
@@ -139,15 +188,21 @@ export default function LeadForm({
           ) : (
             <>
               <div className="mb-6">
-                <p className="mb-1 text-xs font-semibold uppercase tracking-wide text-gold-600">
+                <h2 id="lead-form-title" className="text-xl font-bold text-charcoal-800">
+                  Free Case Review
+                </h2>
+                <p
+                  className="mt-1 text-xs font-semibold uppercase tracking-wide text-gold-700"
+                  aria-live="polite"
+                >
                   Step {step} of {totalSteps}
                 </p>
-                <h3 className="text-xl font-bold text-charcoal-800">
-                  Free Case Review
-                </h3>
-                <div className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-charcoal-100">
+                <div
+                  className="mt-3 h-1.5 w-full overflow-hidden rounded-full bg-charcoal-100"
+                  aria-hidden="true"
+                >
                   <div
-                    className="h-full bg-gold-500 transition-all duration-300"
+                    className="h-full bg-gold-500 transition-all duration-300 motion-reduce:transition-none"
                     style={{ width: `${(step / totalSteps) * 100}%` }}
                   />
                 </div>
@@ -157,73 +212,86 @@ export default function LeadForm({
                 {step === 1 && (
                   <div className="space-y-4">
                     <div>
-                      <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                      <label htmlFor="lead-firstName" className="mb-1 block text-sm font-medium text-charcoal-700">
                         First Name
                       </label>
                       <input
+                        id="lead-firstName"
                         type="text"
                         required
+                        data-autofocus
+                        autoComplete="given-name"
                         value={form.firstName}
                         onChange={(e) =>
                           setForm({ ...form, firstName: e.target.value })
                         }
-                        className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
+                        className={INPUT_CLASS}
                       />
                     </div>
                     <div>
-                      <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                      <label htmlFor="lead-lastName" className="mb-1 block text-sm font-medium text-charcoal-700">
                         Last Name
                       </label>
                       <input
+                        id="lead-lastName"
                         type="text"
                         required
+                        autoComplete="family-name"
                         value={form.lastName}
                         onChange={(e) =>
                           setForm({ ...form, lastName: e.target.value })
                         }
-                        className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
+                        className={INPUT_CLASS}
                       />
                     </div>
                   </div>
                 )}
 
                 {step === 2 && (
-                  <div>
-                    <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                  <fieldset>
+                    <legend className="mb-2 block text-sm font-medium text-charcoal-700">
                       What type of case do you have?
-                    </label>
+                    </legend>
                     <div className="space-y-2">
-                      {CASE_TYPES.map((type) => (
+                      {CASE_TYPES.map((type, i) => (
                         <button
                           type="button"
                           key={type}
+                          aria-pressed={form.caseType === type}
+                          data-autofocus={i === 0 ? true : undefined}
                           onClick={() => setForm({ ...form, caseType: type })}
                           className={`w-full rounded-md border px-3 py-2 text-left text-sm transition-colors ${
                             form.caseType === type
-                              ? "border-gold-500 bg-gold-50 font-semibold text-charcoal-800"
-                              : "border-charcoal-200 text-charcoal-600 hover:border-gold-300"
+                              ? "border-gold-700 bg-gold-50 font-semibold text-charcoal-800"
+                              : "border-charcoal-300 text-charcoal-700 hover:border-gold-500"
                           }`}
                         >
                           {type}
                         </button>
                       ))}
                     </div>
-                  </div>
+                  </fieldset>
                 )}
 
                 {step === 3 && (
                   <div>
-                    <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                    <label htmlFor="lead-message" className="mb-1 block text-sm font-medium text-charcoal-700">
                       Tell us briefly about your situation
                     </label>
+                    <p id="lead-message-hint" className="mb-2 text-xs text-charcoal-500">
+                      A few sentences is plenty. Please leave out confidential details.
+                    </p>
                     <textarea
+                      id="lead-message"
                       required
+                      data-autofocus
+                      aria-describedby="lead-message-hint"
                       rows={5}
                       value={form.message}
                       onChange={(e) =>
                         setForm({ ...form, message: e.target.value })
                       }
-                      className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
+                      className={INPUT_CLASS}
                     />
                   </div>
                 )}
@@ -231,33 +299,39 @@ export default function LeadForm({
                 {step === 4 && (
                   <div className="space-y-4">
                     <div>
-                      <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                      <label htmlFor="lead-phone" className="mb-1 block text-sm font-medium text-charcoal-700">
                         Phone Number
                       </label>
                       <input
+                        id="lead-phone"
                         type="tel"
                         required
+                        data-autofocus
+                        autoComplete="tel"
                         value={form.phone}
                         onChange={(e) =>
                           setForm({ ...form, phone: e.target.value })
                         }
-                        className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
+                        className={INPUT_CLASS}
                       />
                     </div>
                     <div>
-                      <label className="mb-1 block text-sm font-medium text-charcoal-700">
+                      <label htmlFor="lead-email" className="mb-1 block text-sm font-medium text-charcoal-700">
                         Email Address
                       </label>
                       <input
+                        id="lead-email"
                         type="email"
                         required
+                        autoComplete="email"
                         value={form.email}
                         onChange={(e) =>
                           setForm({ ...form, email: e.target.value })
                         }
-                        className="w-full rounded-md border border-charcoal-200 px-3 py-2 focus:border-gold-500 focus:outline-none focus:ring-1 focus:ring-gold-500"
+                        className={INPUT_CLASS}
                       />
                     </div>
+                    <FormConsent id="lead-consent" />
                   </div>
                 )}
 
@@ -266,9 +340,9 @@ export default function LeadForm({
                     <button
                       type="button"
                       onClick={() => setStep(step - 1)}
-                      className="flex items-center gap-1 text-sm font-medium text-charcoal-500 hover:text-charcoal-700"
+                      className="flex min-h-[44px] items-center gap-1 text-sm font-medium text-charcoal-600 hover:text-charcoal-800"
                     >
-                      <ChevronLeft className="h-4 w-4" />
+                      <ChevronLeft className="h-4 w-4" aria-hidden="true" />
                       Back
                     </button>
                   ) : (
@@ -292,6 +366,7 @@ export default function LeadForm({
                     <button
                       type="submit"
                       disabled={!canSubmit || sending}
+                      aria-describedby="lead-consent"
                       className="btn-primary disabled:cursor-not-allowed disabled:opacity-40"
                     >
                       {sending ? "Sending…" : "Submit"}
@@ -301,16 +376,16 @@ export default function LeadForm({
               </form>
 
               {error && (
-                <p role="alert" className="mt-4 text-center text-sm text-red-600">
+                <p role="alert" className="mt-4 text-center text-sm text-red-700">
                   {error}
                 </p>
               )}
 
-              <p className="mt-4 text-center text-xs text-charcoal-400">
+              <p className="mt-4 text-center text-xs text-charcoal-500">
                 Or call us now at{" "}
                 <a
                   href={`tel:${FIRM.phoneRaw}`}
-                  className="font-semibold text-gold-600"
+                  className="font-semibold text-gold-700"
                 >
                   {FIRM.phone}
                 </a>

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import { GraduationCap, Scale, Award, MapPin } from "lucide-react";
 import Hero from "@/components/Hero";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -11,7 +12,7 @@ import { FIRM } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Attorney Tamir Tommalieh",
   description:
-    "Meet Tamir Tommalieh, founding attorney of Tommalieh Law, representing real estate clients throughout Orland Park and the southern Chicago suburbs.",
+    "Meet Tamir Tommalieh, founding attorney of Chicagolandrealestate Law, representing real estate clients throughout Orland Park and the Chicago suburbs.",
   path: "/tamir-tommalieh",
 });
 
@@ -34,7 +35,7 @@ const CREDENTIALS = [
   {
     icon: MapPin,
     title: "Community",
-    body: "Based in Orland Hills, Tamir has represented clients across the southern Chicago suburbs for years of transactions and disputes.",
+    body: "Based in Orland Hills, Tamir represents clients across the Chicago suburbs in real estate transactions and disputes.",
   },
 ];
 
@@ -45,7 +46,7 @@ export default function AttorneyBioPage() {
       <Hero
         eyebrow="Attorney Profile"
         title="Tamir Tommalieh"
-        subtitle="Founding attorney of Tommalieh Law, dedicated to real estate legal representation across the southern Chicago suburbs."
+        subtitle="Founding attorney of Chicagolandrealestate Law, dedicated to real estate legal representation across the Chicago suburbs."
         compact
       />
       <Breadcrumbs items={[{ name: "Tamir Tommalieh", path: "/tamir-tommalieh" }]} />
@@ -53,7 +54,15 @@ export default function AttorneyBioPage() {
       <section className="section">
         <div className="container-content grid grid-cols-1 gap-12 lg:grid-cols-[280px_1fr]">
           <div>
-            <div className="aspect-square w-full rounded-lg bg-charcoal-100" />
+            <Image
+              src="/images/attorney/tamir-tommalieh.jpg"
+              alt="Attorney Tamir Tommalieh in a gray suit and tie"
+              width={500}
+              height={500}
+              priority
+              sizes="(min-width: 1024px) 280px, 100vw"
+              className="aspect-square w-full rounded-lg object-cover shadow-card"
+            />
             <div className="mt-6 rounded-lg bg-charcoal-900 p-5 text-center text-white">
               <p className="mb-1 text-sm font-semibold text-gold-500">
                 Free Case Review
@@ -72,8 +81,8 @@ export default function AttorneyBioPage() {
               Real Estate Counsel You Can Rely On
             </h2>
             <p className="mb-5 leading-relaxed text-charcoal-600">
-              Tamir Tommalieh founded Tommalieh Law to give clients across
-              Orland Park and the southern Chicago suburbs an attorney who
+              Tamir Tommalieh founded Chicagolandrealestate Law to give clients across
+              Orland Park and the Chicago suburbs an attorney who
               is personally invested in every transaction and dispute. He
               represents buyers, sellers, landlords, tenants, and investors
               in matters ranging from routine residential closings to
@@ -87,8 +96,8 @@ export default function AttorneyBioPage() {
               their transaction step by step, in plain language.
             </p>
             <p className="mb-8 leading-relaxed text-charcoal-600">
-              Outside of transactional work, Tamir regularly represents
-              homeowners facing foreclosure, landlords and tenants in lease
+              Outside of transactional work, Tamir represents
+              homeowners in short sales, landlords and tenants in lease
               disputes, and parties in boundary and title disputes across
               Cook, Will, and DuPage Counties.
             </p>

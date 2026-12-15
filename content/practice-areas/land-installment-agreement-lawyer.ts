@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Land Installment Agreement Attorney in Orland Park, IL",
   metaTitle: "Land Installment Agreement Lawyer Orland Park, IL",
   metaDescription:
-    "Tommalieh Law drafts and reviews land installment (contract for deed) agreements for Illinois buyers and sellers. Call (708) 232-0017.",
-  introHtml: `<p>A land installment agreement, also called a land contract or contract for deed, lets a buyer purchase property directly from a seller over time without a traditional mortgage lender in the picture. It can be a useful tool for a buyer who doesn't qualify for conventional financing or a seller willing to finance the sale themselves, but the arrangement shifts risk onto both sides in ways a standard financed purchase does not. <strong>Tommalieh Law</strong> drafts and reviews land installment agreements for buyers and sellers throughout Orland Park and the greater Chicago suburbs so both parties understand exactly what they're agreeing to.</p><p>Because a land installment agreement replaces much of what a lender and title company would normally handle, careful drafting matters even more than in a typical <a href="/orland-park/residential-real-estate-lawyer">financed purchase</a>. We help structure these agreements to protect our client's interests, whichever side of the transaction they're on.</p>`,
+    "Chicagolandrealestate Law drafts and reviews land installment (contract for deed) agreements for Illinois buyers and sellers. Call (708) 232-0017.",
+  introHtml: `<p>A land installment agreement, also called a land contract or contract for deed, lets a buyer purchase property directly from a seller over time without a traditional mortgage lender in the picture. It can be a useful tool for a buyer who doesn't qualify for conventional financing or a seller willing to finance the sale themselves, but the arrangement shifts risk onto both sides in ways a standard financed purchase does not. <strong>Chicagolandrealestate Law</strong> drafts and reviews land installment agreements for buyers and sellers throughout Orland Park and the greater Chicago suburbs so both parties understand exactly what they're agreeing to.</p><p>Because a land installment agreement replaces much of what a lender and title company would normally handle, careful drafting matters even more than in a typical <a href="/orland-park/residential-real-estate-lawyer">financed purchase</a>. We help structure these agreements to protect our client's interests, whichever side of the transaction they're on.</p>`,
   sections: [
     {
       id: "what-is-a-land-installment-agreement",
@@ -49,8 +49,8 @@ export const data: ArticlePageData = {
       html: `<p>Sellers take on a different set of risks, most notably the possibility that a buyer stops paying after months or years of occupying the property, at which point Illinois law may require a judicial foreclosure process rather than a simple eviction, depending on how much equity the buyer has built. Sellers also remain exposed if they retain an underlying mortgage on the property during the contract term, since a buyer's missed payments don't relieve the seller of their own obligation to their lender.</p><p>We represent sellers by structuring the contract's default provisions as favorably as Illinois law allows, confirming any existing mortgage permits this type of arrangement, and building in clear remedies if the buyer fails to maintain the property or falls behind on payments.</p>`,
     },
     {
-      id: "why-tommalieh-law",
-      heading: "Why Choose Tommalieh Law for a Land Installment Agreement",
+      id: "why-chicagolandrealestate-law",
+      heading: "Why Choose Chicagolandrealestate Law for a Land Installment Agreement",
       html: `<p>Land installment agreements put more legal weight on the contract itself than a conventional purchase does, since there's no lender or title company standardizing the process. Attorney Tamir Tommalieh drafts and reviews these agreements to protect our client's position, whether that means a buyer building equity toward eventual ownership or a seller financing a sale on terms that protect their remaining interest in the property until it's paid in full.</p>`,
     },
     {

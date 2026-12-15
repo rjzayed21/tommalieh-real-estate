@@ -9,7 +9,7 @@ import ContactForm from "./ContactForm";
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us",
   description:
-    "Contact Tommalieh Law for a free case review. Call (708) 232-0017 or send us a message online. Serving Orland Park and the southern Chicago suburbs.",
+    "Contact Chicagolandrealestate Law for a free case review. Call (708) 232-0017 or send us a message online. Serving Orland Park and the Chicago suburbs.",
   path: "/contact",
 });
 
@@ -18,7 +18,7 @@ export default function ContactPage() {
     <>
       <Hero
         eyebrow="Contact"
-        title="Get in Touch With Tommalieh Law"
+        title="Get in Touch With Chicagolandrealestate Law"
         subtitle="Schedule a free case review. We respond quickly and are ready to help with your real estate matter."
         compact
       />
@@ -39,7 +39,7 @@ export default function ContactPage() {
                   </p>
                   <a
                     href={`tel:${FIRM.phoneRaw}`}
-                    className="font-semibold text-charcoal-800 hover:text-gold-600"
+                    className="font-semibold text-charcoal-800 hover:text-gold-700"
                   >
                     {FIRM.phone}
                   </a>
@@ -53,7 +53,7 @@ export default function ContactPage() {
                   </p>
                   <a
                     href={`mailto:${FIRM.email}`}
-                    className="font-semibold text-charcoal-800 hover:text-gold-600"
+                    className="font-semibold text-charcoal-800 hover:text-gold-700"
                   >
                     {FIRM.email}
                   </a>
@@ -85,7 +85,7 @@ export default function ContactPage() {
 
             <div className="overflow-hidden rounded-lg border border-charcoal-100">
               <iframe
-                title="Tommalieh Law office location"
+                title="Chicagolandrealestate Law office location"
                 src="https://www.google.com/maps?q=16061+South+94th+Avenue,+Orland+Hills,+IL+60487&output=embed"
                 className="h-64 w-full border-0"
                 loading="lazy"

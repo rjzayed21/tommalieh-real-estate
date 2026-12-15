@@ -1,8 +1,8 @@
-# Tommalieh Law — Real Estate Website Project Plan
+# Chicagolandrealestate Law — Real Estate Website Project Plan
 
 ## Overview
 
-Build a full SEO-optimized real estate law website for **Tamir Tommalieh** of **Tommalieh Law**, modeled after his existing family law site at orlandfamilylawyers.com. The new site is dedicated entirely to real estate legal services, targeting the southern Chicago suburbs (Cook County, Will County, DuPage County).
+Build a full SEO-optimized real estate law website for **Tamir Tommalieh** of **Chicagolandrealestate Law**, modeled after his existing family law site at orlandfamilylawyers.com. The new site is dedicated entirely to real estate legal services, targeting the Chicago suburbs (Cook County, Will County, DuPage County).
 
 This site should be built with **Next.js** (App Router) for SEO performance, static generation, and scalability. The design should mirror the professional, clean aesthetic of the family law site — dark neutrals, gold/amber accents, strong CTAs.
 
@@ -10,10 +10,10 @@ This site should be built with **Next.js** (App Router) for SEO performance, sta
 
 ## Branding & Contact Info
 
-- **Firm Name:** Tommalieh Law
+- **Firm Name:** Chicagolandrealestate Law
 - **Attorney:** Tamir Tommalieh
 - **Tagline:** Real Estate Lawyers (or Real Estate Attorneys)
-- **Logo:** Use the existing Tommalieh Law logo (attached separately)
+- **Logo:** Use the existing Chicagolandrealestate Law logo (attached separately)
 - **Email:** office@orlandfamilylawyers.com (may change for new site)
 - **Phone:** (708) 232-0017
 - **Address:** 16061 South 94th Avenue, Orland Hills, IL 60487
@@ -202,7 +202,7 @@ This creates a dense internal link web that signals topical authority to Google.
 Breadcrumbs: Home > Category > Article Title
 Updated on: [Date]
 
-[Intro paragraph — 2-3 sentences framing the question, mention Tommalieh Law and link to relevant practice area page]
+[Intro paragraph — 2-3 sentences framing the question, mention Chicagolandrealestate Law and link to relevant practice area page]
 
 ## Table of Contents
 [Auto-generated from H2/H3 headings]
@@ -219,7 +219,7 @@ Updated on: [Date]
 [Content]
 
 ## [Conclusion / Contact CTA]
-[Summary + "Contact Tommalieh Law at (708) 232-0017 to schedule a free consultation."]
+[Summary + "Contact Chicagolandrealestate Law at (708) 232-0017 to schedule a free consultation."]
 
 ## Frequently Asked Questions
 
@@ -256,7 +256,7 @@ BOTTOM: Related Topics (links to 4-6 other articles)
 
 ## SEO Requirements
 
-- **Metadata:** Unique title tag and meta description for every page, following the pattern: `[Page Title] | Tommalieh Law`
+- **Metadata:** Unique title tag and meta description for every page, following the pattern: `[Page Title] | Chicagolandrealestate Law`
 - **Open Graph & Twitter Cards:** Image, title, description for every page
 - **JSON-LD Structured Data:**
   - LocalBusiness schema on homepage

@@ -23,7 +23,7 @@ export function generateMetadata({
   return buildMetadata({
     title: `Real Estate Law News & Guides — Page ${params.page}`,
     description:
-      "Read the latest real estate law guides and news from Tommalieh Law.",
+      "Read the latest real estate law guides and news from Chicagolandrealestate Law.",
     path: `/news/page/${params.page}`,
   });
 }

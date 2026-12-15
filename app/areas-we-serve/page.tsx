@@ -10,7 +10,7 @@ import { LOCATIONS } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Areas We Serve",
   description:
-    "Tommalieh Law represents real estate clients throughout Cook County, Will County, and DuPage County, including Orland Park, Tinley Park, Joliet, Naperville, Chicago, and Aurora.",
+    "Chicagolandrealestate Law represents real estate clients throughout Cook County, Will County, and DuPage County, including Orland Park, Tinley Park, Joliet, Naperville, Chicago, and Aurora.",
   path: "/areas-we-serve",
 });
 
@@ -19,8 +19,8 @@ export default function AreasWeServePage() {
     <>
       <Hero
         eyebrow="Areas We Serve"
-        title="Real Estate Attorneys Serving the Southern Chicago Suburbs"
-        subtitle="Based in Orland Hills, Tommalieh Law represents clients throughout Cook County, Will County, and DuPage County."
+        title="Real Estate Attorneys Serving the Chicago Suburbs"
+        subtitle="Based in Orland Hills, Chicagolandrealestate Law represents clients throughout Cook County, Will County, and DuPage County."
         compact
       />
       <Breadcrumbs items={[{ name: "Areas We Serve", path: "/areas-we-serve" }]} />
@@ -52,7 +52,7 @@ export default function AreasWeServePage() {
 
           <div className="overflow-hidden rounded-lg border border-charcoal-100">
             <iframe
-              title="Tommalieh Law service area map"
+              title="Chicagolandrealestate Law service area map"
               src="https://www.google.com/maps?q=Orland+Park,+IL&output=embed"
               className="h-full min-h-[400px] w-full border-0"
               loading="lazy"

@@ -1,11 +1,12 @@
 export const SITE_URL = "https://chicagolandrealestatelaw.com";
 
 export const FIRM = {
-  name: "Tommalieh Law",
-  legalName: "Tommalieh Law",
+  name: "Chicagolandrealestate Law",
+  // TODO(confirm with client): exact registered entity name (e.g. "Chicagolandrealestate Law, P.C." / "LLC").
+  legalName: "Chicagolandrealestate Law",
   attorney: "Tamir Tommalieh",
   tagline: "Real Estate Attorneys",
-  shortTagline: "Real Estate Lawyers Serving the Southern Chicago Suburbs",
+  shortTagline: "Real Estate Lawyers Serving the Chicago Suburbs",
   phone: "(708) 232-0017",
   phoneRaw: "+17082320017",
   email: "info@chicagolandrealestatelaw.com",
@@ -16,6 +17,7 @@ export const FIRM = {
     zip: "60487",
     full: "16061 South 94th Avenue, Orland Hills, IL 60487",
   },
+  // TODO(confirm with client): this reads as 24/7 availability. Replace with real office hours.
   hours: "Monday–Sunday, 12:01 AM – 11:59 PM",
   social: {
     facebook: "https://facebook.com/tommaliehlaw",
@@ -44,7 +46,7 @@ export const MAIN_NAV: NavItem[] = [
     dropdown: [
       { label: "Our Firm", href: "/our-firm" },
       { label: "Attorney Tamir Tommalieh", href: "/tamir-tommalieh" },
-      { label: "Reviews", href: "/reviews" },
+      // Add back { label: "Reviews", href: "/reviews" } once lib/testimonials.ts has real reviews.
       { label: "Areas We Serve", href: "/areas-we-serve" },
     ],
   },

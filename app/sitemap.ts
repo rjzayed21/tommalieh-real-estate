@@ -1,16 +1,21 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL, PRACTICE_AREAS, PRACTICE_AREA_CITY, LOCATIONS } from "@/lib/constants";
 import { getBlogSlugs } from "@/lib/blog";
+import { TESTIMONIALS } from "@/lib/testimonials";
 
 const CORE_ROUTES = [
   "",
   "/our-firm",
   "/tamir-tommalieh",
-  "/reviews",
+  ...(TESTIMONIALS.length ? ["/reviews"] : []),
   "/practice-areas",
   "/areas-we-serve",
   "/news",
   "/contact",
+  "/privacy",
+  "/terms",
+  "/disclaimer",
+  "/accessibility",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

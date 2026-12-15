@@ -8,7 +8,7 @@ import FAQAccordion from "@/components/FAQAccordion";
 import CTASection from "@/components/CTASection";
 import BlogCard from "@/components/BlogCard";
 import { PRACTICE_AREAS, FIRM } from "@/lib/constants";
-import { TESTIMONIALS } from "@/lib/testimonials";
+import { TESTIMONIALS, TESTIMONIAL_DISCLAIMER } from "@/lib/testimonials";
 import { getAllBlogPosts } from "@/lib/blog";
 import { buildMetadata } from "@/lib/seo";
 
@@ -26,14 +26,14 @@ const HOME_FAQS = [
       "Illinois is one of the few states where attorney review is standard practice for real estate transactions. While not always legally required, having an attorney review your contract, handle attorney review negotiations, and represent you at closing protects you from costly mistakes and unfavorable contract terms.",
   },
   {
-    question: "How much does Tommalieh Law charge for a real estate closing?",
+    question: "How much does Chicagolandrealestate Law charge for a real estate closing?",
     answer:
       "Most residential closings are handled for a flat fee, so you know your legal costs upfront with no surprises. Commercial matters, litigation, and complex disputes are typically billed based on the scope of work. Contact us for a free case review and a clear quote.",
   },
   {
-    question: "What areas does Tommalieh Law serve?",
+    question: "What areas does Chicagolandrealestate Law serve?",
     answer:
-      "We represent clients throughout the southern Chicago suburbs, including Orland Park, Tinley Park, Orland Hills, Joliet, Naperville, Aurora, Chicago, and surrounding communities in Cook County, Will County, and DuPage County.",
+      "We represent clients throughout the Chicago suburbs, including Orland Park, Tinley Park, Orland Hills, Joliet, Naperville, Aurora, Chicago, and surrounding communities in Cook County, Will County, and DuPage County.",
   },
   {
     question: "How quickly can I speak with an attorney?",
@@ -43,7 +43,7 @@ const HOME_FAQS = [
   {
     question: "Do you represent both buyers and sellers?",
     answer:
-      "Yes. Tommalieh Law represents buyers, sellers, landlords, tenants, and investors. We tailor our approach to your side of the transaction to make sure your interests are protected.",
+      "Yes. Chicagolandrealestate Law represents buyers, sellers, landlords, tenants, and investors. We tailor our approach to your side of the transaction to make sure your interests are protected.",
   },
   {
     question: "Can you help if I'm already in a real estate dispute or lawsuit?",
@@ -66,7 +66,7 @@ export default function HomePage() {
   return (
     <>
       <Hero
-        eyebrow="Tommalieh Law"
+        eyebrow="Chicagolandrealestate Law"
         title="Real Estate Attorneys Protecting Your Transaction, Every Step of the Way"
         subtitle="From contract to closing, Tamir Tommalieh provides dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
         backgroundImage="/images/hero-cover.jpg"
@@ -75,7 +75,7 @@ export default function HomePage() {
       <section className="section">
         <div className="container-content">
           <div className="mb-12 max-w-2xl">
-            <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-600">
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-700">
               Practice Areas
             </p>
             <h2 className="text-3xl font-bold text-charcoal-800 sm:text-4xl">
@@ -93,16 +93,16 @@ export default function HomePage() {
       <section className="section bg-charcoal-50">
         <div className="container-content flex flex-col items-center text-center">
           <div className="max-w-2xl">
-            <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-600">
-              About Tommalieh Law
+            <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-700">
+              About Chicagolandrealestate Law
             </p>
             <h2 className="mb-5 text-3xl font-bold text-charcoal-800 sm:text-4xl">
               Straightforward Legal Guidance for Your Biggest Investment
             </h2>
             <p className="mb-5 leading-relaxed text-charcoal-600">
               Buying, selling, or managing real estate is one of the largest
-              financial decisions most people make. Tommalieh Law was built
-              to give clients across the southern Chicago suburbs
+              financial decisions most people make. Chicagolandrealestate Law was built
+              to give clients across the Chicago suburbs
               dependable, attorney-led representation, without the runaround
               of a high-volume closing mill.
             </p>
@@ -128,15 +128,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      {TESTIMONIALS.length > 0 && (
       <section className="section">
         <div className="container-content">
-          <p className="mb-2 text-center text-sm font-semibold uppercase tracking-wide text-gold-600">
+          <p className="mb-2 text-center text-sm font-semibold uppercase tracking-wide text-gold-700">
             Client Reviews
           </p>
           <h2 className="mb-12 text-center text-3xl font-bold text-charcoal-800 sm:text-4xl">
             What Our Clients Say
           </h2>
           <TestimonialCarousel testimonials={TESTIMONIALS} />
+          <p className="mx-auto mt-6 max-w-xl text-center text-xs text-charcoal-500">
+            {TESTIMONIAL_DISCLAIMER}
+          </p>
           <div className="mt-10 text-center">
             <Link href="/reviews" className="btn-outline">
               Read More Reviews
@@ -144,13 +148,14 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+      )}
 
       {posts.length > 0 && (
         <section className="section bg-charcoal-50">
           <div className="container-content">
             <div className="mb-12 flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-600">
+                <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-700">
                   Latest Insights
                 </p>
                 <h2 className="text-3xl font-bold text-charcoal-800 sm:text-4xl">
@@ -159,7 +164,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/news"
-                className="flex items-center gap-1 text-sm font-semibold text-gold-600 hover:gap-2 transition-all"
+                className="flex items-center gap-1 text-sm font-semibold text-gold-700 hover:gap-2 transition-all"
               >
                 View All Articles <ArrowRight className="h-4 w-4" />
               </Link>

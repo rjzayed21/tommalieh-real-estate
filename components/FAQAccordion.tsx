@@ -38,18 +38,20 @@ export default function FAQAccordion({
                 onClick={() => setOpenIndex(isOpen ? null : index)}
                 className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left"
                 aria-expanded={isOpen}
+                aria-controls={`faq-panel-${index}`}
               >
                 <span className="font-semibold text-charcoal-800">
                   {item.question}
                 </span>
                 <ChevronDown
-                  className={`h-4 w-4 shrink-0 text-gold-600 transition-transform ${
+                  aria-hidden="true"
+                  className={`h-4 w-4 shrink-0 text-gold-700 transition-transform ${
                     isOpen ? "rotate-180" : ""
                   }`}
                 />
               </button>
               {isOpen && (
-                <div className="px-5 pb-4 text-sm leading-relaxed text-charcoal-500">
+                <div id={`faq-panel-${index}`} className="px-5 pb-4 text-sm leading-relaxed text-charcoal-600">
                   {item.answer}
                 </div>
               )}

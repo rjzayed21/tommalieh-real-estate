@@ -24,13 +24,13 @@ export default function BlogCard({ post }: { post: BlogPost }) {
           {post.frontmatter.category}
         </span>
       </div>
-      <h3 className="mb-2 text-lg font-bold leading-snug text-charcoal-800 group-hover:text-gold-600">
+      <h3 className="mb-2 text-lg font-bold leading-snug text-charcoal-800 group-hover:text-gold-700">
         {post.frontmatter.title}
       </h3>
       <p className="mb-4 flex-1 text-sm leading-relaxed text-charcoal-500">
         {post.frontmatter.description}
       </p>
-      <span className="flex items-center gap-1 text-sm font-semibold text-gold-600 group-hover:gap-2 transition-all">
+      <span className="flex items-center gap-1 text-sm font-semibold text-gold-700 group-hover:gap-2 transition-all">
         Read Article <ArrowRight className="h-4 w-4" />
       </span>
     </Link>

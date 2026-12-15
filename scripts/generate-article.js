@@ -94,7 +94,7 @@ function buildPrompt(item, relatedCandidates) {
         .join("\n")
     : "(none available yet — omit relatedSlugs and skip related-article links)";
 
-  return `You are writing a blog article for Tommalieh Law, a real estate law firm serving the southern Chicago suburbs (Cook, Will, and DuPage counties). Attorney: Tamir Tommalieh. Phone: ${PHONE}.
+  return `You are writing a blog article for Chicagolandrealestate Law, a real estate law firm serving the Chicago suburbs (Cook, Will, and DuPage counties). Attorney: Tamir Tommalieh. Phone: ${PHONE}.
 
 Write a complete MDX file for this article:
 - Title: "${item.title}"
@@ -114,14 +114,14 @@ Output format — match this exactly, it will be parsed by gray-matter and rende
 2. Below the frontmatter, the article BODY in Markdown/MDX:
    - Do NOT include an H1 or a "Table of Contents" heading — both are rendered automatically by the page template from the frontmatter title and the H2/H3 headings.
    - Do NOT include a "Frequently Asked Questions" section in the body — FAQs are rendered separately from the frontmatter "faqs" field only. Do not duplicate them in the body text.
-   - Start with a 2-3 sentence intro paragraph that frames the topic and naturally links to Tommalieh Law's practice area page.
+   - Start with a 2-3 sentence intro paragraph that frames the topic and naturally links to Chicagolandrealestate Law's practice area page.
    - Then 1,500-2,000 words of body content broken into H2 (##) sections, with H3 (###) subsections where useful.
    - Weave in 3-5 internal links naturally as inline Markdown links, using EXACTLY these URLs where relevant to the content:
      - Practice area page: [${practiceAreaTitle}](${practiceAreaHref}) — link at least once
      - Location page: [real estate lawyer in ${locationTitle}](${locationHref}) — link at least once
      - Related articles (choose 2-3 that fit naturally):
 ${relatedList}
-   - End with a concluding paragraph that summarizes the topic and includes a sentence like: "Contact Tommalieh Law at ${PHONE} to schedule a free consultation."
+   - End with a concluding paragraph that summarizes the topic and includes a sentence like: "Contact Chicagolandrealestate Law at ${PHONE} to schedule a free consultation."
 
 Write in a professional, plain-English tone for Illinois homeowners and buyers, not other lawyers. Do not invent statutes, case citations, or specific dollar figures/statistics you cannot support generally — keep legal claims accurate at a general, informational level (this is not legal advice).
 

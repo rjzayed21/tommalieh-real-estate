@@ -9,7 +9,7 @@ import { getAllBlogPosts, getBlogCategories } from "@/lib/blog";
 export const metadata: Metadata = buildMetadata({
   title: "Real Estate Law News & Guides",
   description:
-    "Read the latest real estate law guides and news from Tommalieh Law, covering closings, contracts, landlord-tenant law, foreclosure, and more.",
+    "Read the latest real estate law guides and news from Chicagolandrealestate Law, covering closings, contracts, landlord-tenant law, deeds, and more.",
   path: "/news",
 });
 
