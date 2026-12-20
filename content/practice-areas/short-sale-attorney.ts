@@ -2,8 +2,8 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "short-sale-attorney",
-  h1: "Short Sale Attorney in Orland Park, IL",
-  metaTitle: "Short Sale Attorney Orland Park, IL",
+  h1: "Short Sale Attorney in the Chicago Suburbs",
+  metaTitle: "Short Sale Attorney | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law negotiates short sales and REO transactions with lenders to help Illinois homeowners exit distressed properties. Call (708) 232-0017.",
   introHtml: `<p>When a home is worth less than what's owed on the mortgage, a traditional sale isn't an option — but that doesn't mean foreclosure is the only path forward. A short sale allows a homeowner to sell the property for less than the loan balance with the lender's approval, often avoiding the more severe, longer-lasting consequences of a completed foreclosure. <strong>Chicagolandrealestate Law</strong> represents homeowners and buyers in short sale and REO (real estate owned) transactions throughout Cook, Will, and DuPage Counties.</p><p>Attorney Tamir Tommalieh negotiates directly with lenders and loss mitigation departments to help clients exit distressed properties on the best available terms. If you are still weighing whether a short sale is the right move for your situation, our office can walk through the alternatives with you.</p>`,
@@ -92,11 +92,11 @@ export const data: ArticlePageData = {
     },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Aurora, IL", href: "/aurora/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Joliet, IL", href: "/areas-we-serve/joliet" },
+    { title: "Real Estate Lawyer in Aurora, IL", href: "/areas-we-serve/aurora" },
   ],
   relatedPracticeAreas: [
-    { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
+    { title: "Real Estate Litigation", href: "/practice-areas/real-estate-litigation-attorney" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
   ],
 };

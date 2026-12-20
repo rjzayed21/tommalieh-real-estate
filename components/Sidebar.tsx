@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
-import { FIRM, PRACTICE_AREAS, PRACTICE_AREA_CITY } from "@/lib/constants";
+import { FIRM, PRACTICE_AREAS, practiceAreaPath } from "@/lib/constants";
 import type { RelatedLink } from "@/lib/content-types";
 
 export default function Sidebar({
@@ -20,7 +20,7 @@ export default function Sidebar({
           {PRACTICE_AREAS.map((pa) => (
             <li key={pa.slug}>
               <Link
-                href={`/${PRACTICE_AREA_CITY}/${pa.slug}`}
+                href={practiceAreaPath(pa.slug)}
                 className={`hover:text-gold-700 ${
                   pa.slug === currentSlug
                     ? "font-semibold text-gold-700"

@@ -5,7 +5,7 @@ import Hero from "@/components/Hero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { LOCATIONS } from "@/lib/constants";
+import { LOCATIONS, locationPath } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Areas We Serve",
@@ -32,7 +32,7 @@ export default function AreasWeServePage() {
               {LOCATIONS.map((loc) => (
                 <Link
                   key={loc.slug}
-                  href={`/${loc.slug}/real-estate-lawyer`}
+                  href={locationPath(loc.slug)}
                   className="group flex items-center justify-between rounded-lg border border-charcoal-100 bg-white p-5 shadow-card hover:shadow-lg"
                 >
                   <div className="flex items-center gap-3">

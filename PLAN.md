@@ -72,17 +72,17 @@ Each page is 1,500–2,500 words, has a table of contents, FAQ section, internal
 
 | Practice Area | Route |
 |--------------|-------|
-| Residential Real Estate | `/orland-park/residential-real-estate-lawyer` |
-| Commercial Real Estate | `/orland-park/commercial-real-estate-attorney` |
-| Real Estate Closings | `/orland-park/real-estate-closing-attorney` |
-| Title Search | `/orland-park/title-search-attorney` |
-| Purchase Agreements / Contract Review | `/orland-park/purchase-agreement-lawyer` |
-| Landlord-Tenant Disputes | `/orland-park/landlord-tenant-lawyer` |
-| Real Estate Litigation | `/orland-park/real-estate-litigation-attorney` |
-| Short Sales & REO | `/orland-park/short-sale-attorney` |
-| Quitclaim Deeds | `/orland-park/quitclaim-deed-lawyer` |
-| Land Installment Agreements | `/orland-park/land-installment-agreement-lawyer` |
-| Trust Agreements | `/orland-park/trust-agreement-lawyer` |
+| Residential Real Estate | `/practice-areas/residential-real-estate-lawyer` |
+| Commercial Real Estate | `/practice-areas/commercial-real-estate-attorney` |
+| Real Estate Closings | `/practice-areas/real-estate-closing-attorney` |
+| Title Search | `/practice-areas/title-search-attorney` |
+| Purchase Agreements / Contract Review | `/practice-areas/purchase-agreement-lawyer` |
+| Landlord-Tenant Disputes | `/practice-areas/landlord-tenant-lawyer` |
+| Real Estate Litigation | `/practice-areas/real-estate-litigation-attorney` |
+| Short Sales & REO | `/practice-areas/short-sale-attorney` |
+| Quitclaim Deeds | `/practice-areas/quitclaim-deed-lawyer` |
+| Land Installment Agreements | `/practice-areas/land-installment-agreement-lawyer` |
+| Trust Agreements | `/practice-areas/trust-agreement-lawyer` |
 
 _Note: this table reflects the original Phase 1 plan. Foreclosure Defense and Zoning & Land Use were later retired as dedicated practice area pages; Title Issues & Title Insurance was renamed to Title Search._
 
@@ -92,21 +92,21 @@ Each is a dedicated page targeting "[real estate lawyer] + [city]" with localize
 
 | City/County | Route |
 |------------|-------|
-| Orland Park | `/orland-park/real-estate-lawyer` |
-| Tinley Park | `/tinley-park/real-estate-lawyer` |
-| Orland Hills | `/orland-hills/real-estate-lawyer` |
-| Joliet | `/joliet/real-estate-lawyer` |
-| Naperville | `/naperville/real-estate-lawyer` |
-| Aurora | `/aurora/real-estate-lawyer` |
-| Chicago | `/chicago/real-estate-lawyer` |
-| Cicero | `/cicero/real-estate-lawyer` |
-| Homer Glen | `/homer-glen/real-estate-lawyer` |
-| Mokena | `/mokena/real-estate-lawyer` |
-| Frankfort | `/frankfort/real-estate-lawyer` |
-| New Lenox | `/new-lenox/real-estate-lawyer` |
-| Bolingbrook | `/bolingbrook/real-estate-lawyer` |
-| DuPage County | `/dupage/real-estate-lawyer` |
-| Will County | `/will-county/real-estate-lawyer` |
+| Orland Park | `/areas-we-serve/orland-park` |
+| Tinley Park | `/areas-we-serve/tinley-park` |
+| Orland Hills | `/areas-we-serve/orland-hills` |
+| Joliet | `/areas-we-serve/joliet` |
+| Naperville | `/areas-we-serve/naperville` |
+| Aurora | `/areas-we-serve/aurora` |
+| Chicago | `/areas-we-serve/chicago` |
+| Cicero | `/areas-we-serve/cicero` |
+| Homer Glen | `/areas-we-serve/homer-glen` |
+| Mokena | `/areas-we-serve/mokena` |
+| Frankfort | `/areas-we-serve/frankfort` |
+| New Lenox | `/areas-we-serve/new-lenox` |
+| Bolingbrook | `/areas-we-serve/bolingbrook` |
+| DuPage County | `/areas-we-serve/dupage` |
+| Will County | `/areas-we-serve/will-county` |
 
 ### TIER 4 — Blog Articles (Start with 10–15, scale to 100+)
 
@@ -301,11 +301,8 @@ tommalieh-real-estate/
 │   ├── areas-we-serve/page.tsx
 │   ├── contact/page.tsx
 │   ├── news/page.tsx
-│   ├── [city]/
-│   │   ├── real-estate-lawyer/page.tsx
-│   │   ├── residential-real-estate-lawyer/page.tsx
-│   │   ├── commercial-real-estate-attorney/page.tsx
-│   │   ├── (etc.)
+│   ├── practice-areas/[practice-slug]/page.tsx   (e.g. real-estate-closing-attorney)
+│   ├── areas-we-serve/[town]/page.tsx            (e.g. tinley-park)
 │   ├── [slug]/page.tsx         (blog article pages from MDX)
 ├── components/
 │   ├── Header.tsx

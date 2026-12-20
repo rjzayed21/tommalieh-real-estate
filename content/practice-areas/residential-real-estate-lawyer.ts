@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "residential-real-estate-lawyer",
-  h1: "Residential Real Estate Lawyer in Orland Park, IL",
-  metaTitle: "Residential Real Estate Lawyer Orland Park, IL",
+  h1: "Residential Real Estate Lawyer in the Chicago Suburbs",
+  metaTitle: "Residential Real Estate Lawyer | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law guides Illinois home buyers and sellers through contracts, attorney review, and closing. Call (708) 232-0017 for a consultation.",
-  introHtml: `<p>Buying or selling a home is one of the largest financial decisions most people will ever make, and in Illinois the process runs almost entirely through attorneys rather than escrow companies alone. <strong>Chicagolandrealestate Law</strong> represents buyers and sellers of single-family homes, condominiums, and townhomes throughout Orland Park and the surrounding Chicago suburbs, working to make sure every contract term, contingency, and disclosure protects your interests before you sign anything final.</p><p>Whether you are a first-time buyer trying to understand <a href="/news/do-i-need-a-lawyer-to-buy-a-house-in-illinois">why legal representation matters</a> or a seller preparing for closing day, our office handles the legal side of the transaction so you can focus on the move. Residential deals often intersect with related issues like <a href="/orland-park/title-search-attorney">title defects</a> or contract disputes, and having one attorney see the transaction through from contract to closing keeps small problems from becoming expensive ones.</p>`,
+  introHtml: `<p>Buying or selling a home is one of the largest financial decisions most people will ever make, and in Illinois the process runs almost entirely through attorneys rather than escrow companies alone. <strong>Chicagolandrealestate Law</strong> represents buyers and sellers of single-family homes, condominiums, and townhomes throughout Orland Park and the surrounding Chicago suburbs, working to make sure every contract term, contingency, and disclosure protects your interests before you sign anything final.</p><p>Whether you are a first-time buyer trying to understand <a href="/news/do-i-need-a-lawyer-to-buy-a-house-in-illinois">why legal representation matters</a> or a seller preparing for closing day, our office handles the legal side of the transaction so you can focus on the move. Residential deals often intersect with related issues like <a href="/practice-areas/title-search-attorney">title defects</a> or contract disputes, and having one attorney see the transaction through from contract to closing keeps small problems from becoming expensive ones.</p>`,
   sections: [
     {
       id: "what-a-residential-real-estate-lawyer-does",
@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "common-issues-in-residential-transactions",
       heading: "Common Issues in Residential Transactions",
-      html: `<figure class="my-8"><img src="/images/practice-areas/residential-real-estate-lawyer/image-1.jpg" alt="Explore this charming home for sale featuring a spacious lawn and classic veranda." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@thirdman" target="_blank" rel="noopener noreferrer">Thirdman</a> via Pexels</figcaption></figure><p>Even a straightforward sale can run into complications. Some of the issues we see most often in Orland Park and the Chicago suburbs include:</p><ul><li><strong>Inspection disputes.</strong> Buyers and sellers frequently disagree about who pays for repairs to an aging roof, HVAC system, or foundation.</li><li><strong>Financing contingencies.</strong> A buyer's loan approval can fall through late in the process, requiring a renegotiated timeline or an exit from the contract.</li><li><strong>Title problems.</strong> Old liens, unreleased mortgages, or boundary discrepancies can surface during a title search and delay or derail closing. Our <a href="/orland-park/title-search-attorney">title search page</a> covers how these get resolved.</li><li><strong>Estate and probate sales.</strong> Homes sold out of a deceased owner's estate often require extra documentation to establish clear authority to sell.</li><li><strong>Condo association approvals.</strong> Many condo and townhome sales require association sign-off, updated bylaws, and confirmation that assessments are current.</li></ul><p>Catching these issues early, ideally before the contract is signed, is far less stressful and less expensive than untangling them the week of closing.</p>`,
+      html: `<figure class="my-8"><img src="/images/practice-areas/residential-real-estate-lawyer/image-1.jpg" alt="Explore this charming home for sale featuring a spacious lawn and classic veranda." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@thirdman" target="_blank" rel="noopener noreferrer">Thirdman</a> via Pexels</figcaption></figure><p>Even a straightforward sale can run into complications. Some of the issues we see most often in Orland Park and the Chicago suburbs include:</p><ul><li><strong>Inspection disputes.</strong> Buyers and sellers frequently disagree about who pays for repairs to an aging roof, HVAC system, or foundation.</li><li><strong>Financing contingencies.</strong> A buyer's loan approval can fall through late in the process, requiring a renegotiated timeline or an exit from the contract.</li><li><strong>Title problems.</strong> Old liens, unreleased mortgages, or boundary discrepancies can surface during a title search and delay or derail closing. Our <a href="/practice-areas/title-search-attorney">title search page</a> covers how these get resolved.</li><li><strong>Estate and probate sales.</strong> Homes sold out of a deceased owner's estate often require extra documentation to establish clear authority to sell.</li><li><strong>Condo association approvals.</strong> Many condo and townhome sales require association sign-off, updated bylaws, and confirmation that assessments are current.</li></ul><p>Catching these issues early, ideally before the contract is signed, is far less stressful and less expensive than untangling them the week of closing.</p>`,
     },
     {
       id: "condos-townhomes-new-construction",
@@ -56,12 +56,12 @@ export const data: ArticlePageData = {
     {
       id: "why-hire-chicagolandrealestate-law",
       heading: "Why Hire Chicagolandrealestate Law",
-      html: `<p>Attorney Tamir Tommalieh has built his practice around responsive, hands-on representation for residential buyers and sellers throughout Cook, Will, and DuPage Counties. Rather than treating your file as another closing on the calendar, we walk you through each step, explain what the contract language actually means, and fight for terms that protect you if something goes wrong later. Our fees are transparent and, for many residential transactions, surprisingly affordable relative to the size of the purchase. See our breakdown at <a href="/news/how-much-does-a-real-estate-lawyer-cost-in-illinois">How Much Does a Real Estate Lawyer Cost in Illinois?</a></p><p>If your transaction also involves a related concern, such as reviewing the purchase agreement itself or resolving a title defect, our <a href="/orland-park/purchase-agreement-lawyer">purchase agreement review</a> and <a href="/orland-park/title-search-attorney">title issues</a> pages explain how we handle those matters as part of a residential deal.</p>`,
+      html: `<p>Attorney Tamir Tommalieh has built his practice around responsive, hands-on representation for residential buyers and sellers throughout Cook, Will, and DuPage Counties. Rather than treating your file as another closing on the calendar, we walk you through each step, explain what the contract language actually means, and fight for terms that protect you if something goes wrong later. Our fees are transparent and, for many residential transactions, surprisingly affordable relative to the size of the purchase. See our breakdown at <a href="/news/how-much-does-a-real-estate-lawyer-cost-in-illinois">How Much Does a Real Estate Lawyer Cost in Illinois?</a></p><p>If your transaction also involves a related concern, such as reviewing the purchase agreement itself or resolving a title defect, our <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement review</a> and <a href="/practice-areas/title-search-attorney">title issues</a> pages explain how we handle those matters as part of a residential deal.</p>`,
     },
     {
       id: "serving-orland-park-and-beyond",
       heading: "Serving Orland Park and the Chicago Suburbs",
-      html: `<p>Based in Orland Hills, Chicagolandrealestate Law represents residential buyers and sellers throughout Orland Park, <a href="/tinley-park/real-estate-lawyer">Tinley Park</a>, <a href="/joliet/real-estate-lawyer">Joliet</a>, <a href="/naperville/real-estate-lawyer">Naperville</a>, <a href="/chicago/real-estate-lawyer">Chicago</a>, and <a href="/aurora/real-estate-lawyer">Aurora</a>. Wherever your property is located within Cook, Will, or DuPage County, we are equipped to represent you from contract through closing.</p>`,
+      html: `<p>Based in Orland Hills, Chicagolandrealestate Law represents residential buyers and sellers throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/naperville">Naperville</a>, <a href="/areas-we-serve/chicago">Chicago</a>, and <a href="/areas-we-serve/aurora">Aurora</a>. Wherever your property is located within Cook, Will, or DuPage County, we are equipped to represent you from contract through closing.</p>`,
     },
   ],
   faqs: [
@@ -102,12 +102,12 @@ export const data: ArticlePageData = {
     { title: "What to Expect at a Real Estate Closing in Illinois", href: "/news/what-to-expect-at-a-real-estate-closing-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/tinley-park/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Naperville, IL", href: "/naperville/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/areas-we-serve/tinley-park" },
+    { title: "Real Estate Lawyer in Naperville, IL", href: "/areas-we-serve/naperville" },
   ],
   relatedPracticeAreas: [
-    { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
-    { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
+    { title: "Real Estate Closings", href: "/practice-areas/real-estate-closing-attorney" },
+    { title: "Purchase Agreements & Contract Review", href: "/practice-areas/purchase-agreement-lawyer" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
   ],
 };

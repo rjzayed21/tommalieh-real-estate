@@ -3,6 +3,8 @@
 **Rebrand 2026-12-14:** the firm name is now **Chicagolandrealestate Law** (domain chicagolandrealestatelaw.com). Attorney Tamir Tommalieh's name, his bio page `/tamir-tommalieh` and his LinkedIn stay. All "Tommalieh Law" text across pages, metadata, schema, blog posts and the article-generator prompt was replaced. Logo: the owner-supplied CHICAGOLAND / REAL ESTATE LAW file (`public/images/chicagoland-law-logo.png`, transparent). `og-default.jpg` was rebuilt with it.
 
 
+**URL restructure 2026-12-20:** practice pages moved from `/orland-park/<slug>` to `/practice-areas/<slug>`, and town pages from `/<town>/real-estate-lawyer` to `/areas-we-serve/<town>`, so practice pages aren't tied to Orland Park (the office is in Orland Hills). Every old URL 301s to its new one (`next.config.mjs`). Build links with `practiceAreaPath()` / `locationPath()` from `lib/constants.ts`. Practice page H1s and meta titles now say "in the Chicago Suburbs" instead of "in Orland Park, IL". New town pages go in `app/areas-we-serve/<town>/page.tsx`, plus a `LOCATIONS` entry and a slug in the `LOCATION_SLUGS` redirect list only if the town had an old URL.
+
 ## Legal/compliance gate (~/website-protocol/WEBSITE-PROTOCOL.md), run 2026-12-14
 
 ### Done

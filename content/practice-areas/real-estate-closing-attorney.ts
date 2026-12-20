@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "real-estate-closing-attorney",
-  h1: "Real Estate Closing Attorney in Orland Park, IL",
-  metaTitle: "Real Estate Closing Attorney Orland Park, IL",
+  h1: "Real Estate Closing Attorney in the Chicago Suburbs",
+  metaTitle: "Real Estate Closing Attorney | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law represents buyers and sellers at real estate closings across Illinois, protecting your interests to the last signature. Call (708) 232-0017.",
-  introHtml: `<p>Closing day is where months of negotiation, inspection, and paperwork finally come together, and it is also where small oversights can turn into expensive problems if no one is watching closely on your behalf. <strong>Chicagolandrealestate Law</strong> provides full-service closing representation for buyers, sellers, and lenders throughout Orland Park and the Chicago suburbs, reviewing every document before you sign and standing beside you at the closing table.</p><p>A closing is the final step of a much longer process that usually begins with a signed <a href="/orland-park/purchase-agreement-lawyer">purchase agreement</a> and includes resolving any <a href="/orland-park/title-search-attorney">title issues</a> discovered along the way. Our office manages that entire arc, not just the final signing, so nothing falls through the cracks between contract and closing.</p>`,
+  introHtml: `<p>Closing day is where months of negotiation, inspection, and paperwork finally come together, and it is also where small oversights can turn into expensive problems if no one is watching closely on your behalf. <strong>Chicagolandrealestate Law</strong> provides full-service closing representation for buyers, sellers, and lenders throughout Orland Park and the Chicago suburbs, reviewing every document before you sign and standing beside you at the closing table.</p><p>A closing is the final step of a much longer process that usually begins with a signed <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement</a> and includes resolving any <a href="/practice-areas/title-search-attorney">title issues</a> discovered along the way. Our office manages that entire arc, not just the final signing, so nothing falls through the cracks between contract and closing.</p>`,
   sections: [
     {
       id: "what-happens-at-a-closing",
@@ -51,17 +51,17 @@ export const data: ArticlePageData = {
     {
       id: "after-closing",
       heading: "After the Closing",
-      html: `<figure class="my-8"><img src="/images/practice-areas/real-estate-closing-attorney/image-3.jpg" alt="Close-up of people reviewing and signing an offer to purchase real estate document." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@rdne" target="_blank" rel="noopener noreferrer">RDNE Stock project</a> via Pexels</figcaption></figure><p>Our involvement does not necessarily end when the documents are signed. We confirm the deed is properly recorded with the county recorder, follow up on the discharge of the seller's mortgage lien, and are available if a post-closing issue arises, such as a dispute over items left behind or a proration correction. Clients who later encounter a title problem that surfaces after closing can turn to our <a href="/orland-park/title-search-attorney">title issues practice</a> to resolve it.</p><p>We also keep clients informed about practical next steps after closing, such as updating homeowner's insurance to reflect the new ownership, setting up property tax escrow or direct payment, and, for sellers, confirming that utility accounts and any HOA membership have been properly transferred or closed out so bills do not continue to accrue in their name.</p>`,
+      html: `<figure class="my-8"><img src="/images/practice-areas/real-estate-closing-attorney/image-3.jpg" alt="Close-up of people reviewing and signing an offer to purchase real estate document." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@rdne" target="_blank" rel="noopener noreferrer">RDNE Stock project</a> via Pexels</figcaption></figure><p>Our involvement does not necessarily end when the documents are signed. We confirm the deed is properly recorded with the county recorder, follow up on the discharge of the seller's mortgage lien, and are available if a post-closing issue arises, such as a dispute over items left behind or a proration correction. Clients who later encounter a title problem that surfaces after closing can turn to our <a href="/practice-areas/title-search-attorney">title issues practice</a> to resolve it.</p><p>We also keep clients informed about practical next steps after closing, such as updating homeowner's insurance to reflect the new ownership, setting up property tax escrow or direct payment, and, for sellers, confirming that utility accounts and any HOA membership have been properly transferred or closed out so bills do not continue to accrue in their name.</p>`,
     },
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagolandrealestate Law for Your Closing",
-      html: `<p>Attorney Tamir Tommalieh has guided hundreds of buyers and sellers through closings across Cook, Will, and DuPage Counties, and understands how to keep a transaction on schedule while still catching the details that protect your interests. We communicate clearly about what to expect, review documents well before closing day rather than rushing through them at the table, and are reachable when a question comes up. If your transaction also requires <a href="/orland-park/purchase-agreement-lawyer">contract review</a> earlier in the process, we can represent you from the moment you sign a contract through the final closing. We also make ourselves available by phone and email in the days leading up to closing, since questions about wire instructions, final figures, or scheduling often come up outside of normal business hours as a closing date approaches.</p>`,
+      html: `<p>Attorney Tamir Tommalieh has guided hundreds of buyers and sellers through closings across Cook, Will, and DuPage Counties, and understands how to keep a transaction on schedule while still catching the details that protect your interests. We communicate clearly about what to expect, review documents well before closing day rather than rushing through them at the table, and are reachable when a question comes up. If your transaction also requires <a href="/practice-areas/purchase-agreement-lawyer">contract review</a> earlier in the process, we can represent you from the moment you sign a contract through the final closing. We also make ourselves available by phone and email in the days leading up to closing, since questions about wire instructions, final figures, or scheduling often come up outside of normal business hours as a closing date approaches.</p>`,
     },
     {
       id: "service-area",
       heading: "Closings Throughout the Chicago Suburbs",
-      html: `<p>Chicagolandrealestate Law represents clients at closings throughout Orland Park, <a href="/tinley-park/real-estate-lawyer">Tinley Park</a>, <a href="/joliet/real-estate-lawyer">Joliet</a>, and surrounding communities in Cook, Will, and DuPage Counties, whether the closing takes place in person, remotely, or by mail-away signing.</p>`,
+      html: `<p>Chicagolandrealestate Law represents clients at closings throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/joliet">Joliet</a>, and surrounding communities in Cook, Will, and DuPage Counties, whether the closing takes place in person, remotely, or by mail-away signing.</p>`,
     },
   ],
   faqs: [
@@ -97,12 +97,12 @@ export const data: ArticlePageData = {
     { title: "How Much Does a Real Estate Lawyer Cost in Illinois?", href: "/news/how-much-does-a-real-estate-lawyer-cost-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Orland Park, IL", href: "/orland-park/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Orland Park, IL", href: "/areas-we-serve/orland-park" },
+    { title: "Real Estate Lawyer in Joliet, IL", href: "/areas-we-serve/joliet" },
   ],
   relatedPracticeAreas: [
-    { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
+    { title: "Purchase Agreements & Contract Review", href: "/practice-areas/purchase-agreement-lawyer" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
   ],
 };

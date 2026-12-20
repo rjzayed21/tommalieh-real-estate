@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "purchase-agreement-lawyer",
-  h1: "Purchase Agreement Lawyer in Orland Park, IL",
-  metaTitle: "Purchase Agreement Lawyer Orland Park, IL",
+  h1: "Purchase Agreement Lawyer in the Chicago Suburbs",
+  metaTitle: "Purchase Agreement Lawyer | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law reviews and negotiates Illinois real estate purchase agreements to protect your rights and contingencies. Call (708) 232-0017.",
-  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Chicagolandrealestate Law</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/orland-park/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/orland-park/title-search-attorney">title issues practice</a> to keep the deal moving.</p>`,
+  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Chicagolandrealestate Law</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/practice-areas/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/practice-areas/title-search-attorney">title issues practice</a> to keep the deal moving.</p>`,
   sections: [
     {
       id: "why-contract-review-matters",
@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "what-if-the-other-side-backs-out",
       heading: "What Happens If the Other Party Breaches the Contract",
-      html: `<p>Occasionally a buyer or seller backs out of a signed contract outside the protections of attorney review or a valid contingency. When that happens, the non-breaching party may have remedies available, including retention or return of earnest money, a claim for damages, or in some cases a suit for specific performance to force the sale to go through. These disputes are handled through our <a href="/orland-park/real-estate-litigation-attorney">real estate litigation practice</a> when negotiation does not resolve the issue.</p><p>Before litigation is necessary, we typically send a formal notice of default or demand letter outlining the breach and the deadline to cure it, which resolves many disputes without the cost and delay of a lawsuit. When the other side does not respond appropriately, we are prepared to file suit and pursue the claim through Illinois circuit court.</p>`,
+      html: `<p>Occasionally a buyer or seller backs out of a signed contract outside the protections of attorney review or a valid contingency. When that happens, the non-breaching party may have remedies available, including retention or return of earnest money, a claim for damages, or in some cases a suit for specific performance to force the sale to go through. These disputes are handled through our <a href="/practice-areas/real-estate-litigation-attorney">real estate litigation practice</a> when negotiation does not resolve the issue.</p><p>Before litigation is necessary, we typically send a formal notice of default or demand letter outlining the breach and the deadline to cure it, which resolves many disputes without the cost and delay of a lawsuit. When the other side does not respond appropriately, we are prepared to file suit and pursue the claim through Illinois circuit court.</p>`,
     },
     {
       id: "common-drafting-mistakes",
@@ -56,12 +56,12 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagolandrealestate Law for Contract Review",
-      html: `<p>Attorney Tamir Tommalieh has reviewed and negotiated purchase agreements for buyers and sellers throughout the Chicago suburbs, and understands which provisions tend to cause disputes later if left unaddressed. We respond quickly once a contract is signed, since the attorney review clock starts running immediately, and we explain proposed changes in plain language so you understand exactly what is being negotiated on your behalf. Once the contract is finalized, we continue representing you through <a href="/orland-park/real-estate-closing-attorney">closing</a> so the same attorney who negotiated your deal is the one making sure it closes correctly.</p><p>Clients often reach out to us the same day they sign a contract, aware that the attorney review clock is already running, and we prioritize a prompt initial review so no time is wasted on a short deadline. Call (708) 232-0017 as soon as you have a signed contract in hand.</p>`,
+      html: `<p>Attorney Tamir Tommalieh has reviewed and negotiated purchase agreements for buyers and sellers throughout the Chicago suburbs, and understands which provisions tend to cause disputes later if left unaddressed. We respond quickly once a contract is signed, since the attorney review clock starts running immediately, and we explain proposed changes in plain language so you understand exactly what is being negotiated on your behalf. Once the contract is finalized, we continue representing you through <a href="/practice-areas/real-estate-closing-attorney">closing</a> so the same attorney who negotiated your deal is the one making sure it closes correctly.</p><p>Clients often reach out to us the same day they sign a contract, aware that the attorney review clock is already running, and we prioritize a prompt initial review so no time is wasted on a short deadline. Call (708) 232-0017 as soon as you have a signed contract in hand.</p>`,
     },
     {
       id: "service-area",
       heading: "Contract Review Throughout the Chicago Suburbs",
-      html: `<p>We review and negotiate purchase agreements for clients throughout Orland Park, <a href="/joliet/real-estate-lawyer">Joliet</a>, <a href="/chicago/real-estate-lawyer">Chicago</a>, and surrounding communities in Cook, Will, and DuPage Counties, and we are familiar with the local practices and standard forms used by real estate boards throughout the region.</p>`,
+      html: `<p>We review and negotiate purchase agreements for clients throughout Orland Park, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/chicago">Chicago</a>, and surrounding communities in Cook, Will, and DuPage Counties, and we are familiar with the local practices and standard forms used by real estate boards throughout the region.</p>`,
     },
   ],
   faqs: [
@@ -97,12 +97,12 @@ export const data: ArticlePageData = {
     { title: "How Much Does a Real Estate Lawyer Cost in Illinois?", href: "/news/how-much-does-a-real-estate-lawyer-cost-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Chicago, IL", href: "/chicago/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Joliet, IL", href: "/areas-we-serve/joliet" },
+    { title: "Real Estate Lawyer in Chicago, IL", href: "/areas-we-serve/chicago" },
   ],
   relatedPracticeAreas: [
-    { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
-    { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
+    { title: "Real Estate Closings", href: "/practice-areas/real-estate-closing-attorney" },
+    { title: "Real Estate Litigation", href: "/practice-areas/real-estate-litigation-attorney" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
   ],
 };

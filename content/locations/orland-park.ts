@@ -6,7 +6,7 @@ export const data: ArticlePageData = {
   metaTitle: "Real Estate Lawyer Orland Park, IL",
   metaDescription:
     "Chicagolandrealestate Law is based in Orland Hills and represents Orland Park buyers, sellers, and landlords. Call (708) 232-0017 for a consultation.",
-  introHtml: `<p><strong>Chicagolandrealestate Law</strong> is headquartered in Orland Hills, just minutes from the LaGrange Road corridor, which makes Orland Park the community Attorney Tamir Tommalieh knows best. From first-time buyers closing on a townhome near Orland Square Mall to sellers listing a longtime family home near Centennial Park West, our office handles the legal side of Orland Park real estate every week, not occasionally.</p><p>Because we are local, we understand how Orland Park transactions actually move, from the pace of the Metra SouthWest Service commuter market to how local title companies and lenders operate. Whether you need help with a <a href="/orland-park/purchase-agreement-lawyer">purchase agreement review</a> or representation at the closing table, our <a href="/">home page</a> explains the full range of services we provide throughout the Chicago suburbs.</p>`,
+  introHtml: `<p><strong>Chicagolandrealestate Law</strong> is headquartered in Orland Hills, just minutes from the LaGrange Road corridor, which makes Orland Park the community Attorney Tamir Tommalieh knows best. From first-time buyers closing on a townhome near Orland Square Mall to sellers listing a longtime family home near Centennial Park West, our office handles the legal side of Orland Park real estate every week, not occasionally.</p><p>Because we are local, we understand how Orland Park transactions actually move, from the pace of the Metra SouthWest Service commuter market to how local title companies and lenders operate. Whether you need help with a <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement review</a> or representation at the closing table, our <a href="/">home page</a> explains the full range of services we provide throughout the Chicago suburbs.</p>`,
   sections: [
     {
       id: "why-orland-park-buyers-and-sellers-hire-a-lawyer",
@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-orland-park",
       heading: "Real Estate Legal Services We Provide in Orland Park",
-      html: `<p>As a full-service real estate firm based in Orland Hills, we represent Orland Park clients across every stage of a transaction or dispute, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>As a full-service real estate firm based in Orland Hills, we represent Orland Park clients across every stage of a transaction or dispute, including:</p><ul><li><a href="/practice-areas/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/practice-areas/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/practice-areas/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/practice-areas/title-search-attorney">Title Search</a></li><li><a href="/practice-areas/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/practice-areas/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/practice-areas/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/practice-areas/short-sale-attorney">Short Sales & REO</a></li><li><a href="/practice-areas/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/practice-areas/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/practice-areas/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "residential-purchases-and-sales",
@@ -78,9 +78,9 @@ export const data: ArticlePageData = {
   ],
   relatedLocations: [],
   relatedPracticeAreas: [
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
-    { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
+    { title: "Real Estate Closings", href: "/practice-areas/real-estate-closing-attorney" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Purchase Agreements & Contract Review", href: "/practice-areas/purchase-agreement-lawyer" },
   ],
 };

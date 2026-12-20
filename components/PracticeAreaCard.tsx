@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import { getIcon } from "./icons";
 import type { PracticeArea } from "@/lib/constants";
-import { PRACTICE_AREA_CITY } from "@/lib/constants";
+import { practiceAreaPath } from "@/lib/constants";
 import { PRACTICE_AREA_CARD_IMAGES } from "@/lib/practiceAreaImages";
 
 export default function PracticeAreaCard({ area }: { area: PracticeArea }) {
@@ -12,7 +12,7 @@ export default function PracticeAreaCard({ area }: { area: PracticeArea }) {
 
   return (
     <Link
-      href={`/${PRACTICE_AREA_CITY}/${area.slug}`}
+      href={practiceAreaPath(area.slug)}
       className="group flex flex-col overflow-hidden rounded-lg border border-charcoal-100 bg-white shadow-card transition-shadow hover:shadow-lg"
     >
       {photo && (

@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "title-search-attorney",
-  h1: "Title Search Attorney in Orland Park, IL",
-  metaTitle: "Title Search Attorney Orland Park, IL",
+  h1: "Title Search Attorney in the Chicago Suburbs",
+  metaTitle: "Title Search Attorney | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law orders and reviews title searches and resolves liens, judgments, and boundary defects on Illinois properties. Call (708) 232-0017.",
-  introHtml: `<p>A thorough title search is what stands between a smooth closing and a defective title that can cloud an owner's rights for years. <strong>Chicagolandrealestate Law</strong> orders and reviews title searches for buyers, sellers, and owners throughout Orland Park and the greater Chicago suburbs, then works to resolve whatever the search turns up, from an old unreleased mortgage to a boundary dispute with a neighbor, so a transaction can close and ownership rights are protected going forward.</p><p>Title searches typically happen during the due diligence phase of a <a href="/orland-park/residential-real-estate-lawyer">residential</a> or <a href="/orland-park/commercial-real-estate-attorney">commercial</a> purchase, but defects can also come to light years after closing when an owner orders a new search to sell or refinance. Whenever the problem is discovered, our office works to clear it efficiently so it does not derail your plans.</p>`,
+  introHtml: `<p>A thorough title search is what stands between a smooth closing and a defective title that can cloud an owner's rights for years. <strong>Chicagolandrealestate Law</strong> orders and reviews title searches for buyers, sellers, and owners throughout Orland Park and the greater Chicago suburbs, then works to resolve whatever the search turns up, from an old unreleased mortgage to a boundary dispute with a neighbor, so a transaction can close and ownership rights are protected going forward.</p><p>Title searches typically happen during the due diligence phase of a <a href="/practice-areas/residential-real-estate-lawyer">residential</a> or <a href="/practice-areas/commercial-real-estate-attorney">commercial</a> purchase, but defects can also come to light years after closing when an owner orders a new search to sell or refinance. Whenever the problem is discovered, our office works to clear it efficiently so it does not derail your plans.</p>`,
   sections: [
     {
       id: "what-is-title",
@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "quiet-title-actions",
       heading: "Quiet Title Actions",
-      html: `<p>When a title defect cannot be resolved through negotiation, such as a competing ownership claim, an old unreleased interest whose holder cannot be located, or a boundary dispute that the parties cannot agree on, a quiet title action may be necessary. This is a lawsuit filed in circuit court asking a judge to formally determine and "quiet" ownership, resolving any competing claims once and for all. Quiet title actions are more involved than a standard closing negotiation and are handled through our <a href="/orland-park/real-estate-litigation-attorney">real estate litigation practice</a> when court intervention is the only path forward.</p>`,
+      html: `<p>When a title defect cannot be resolved through negotiation, such as a competing ownership claim, an old unreleased interest whose holder cannot be located, or a boundary dispute that the parties cannot agree on, a quiet title action may be necessary. This is a lawsuit filed in circuit court asking a judge to formally determine and "quiet" ownership, resolving any competing claims once and for all. Quiet title actions are more involved than a standard closing negotiation and are handled through our <a href="/practice-areas/real-estate-litigation-attorney">real estate litigation practice</a> when court intervention is the only path forward.</p>`,
     },
     {
       id: "title-issues-after-closing",
@@ -56,12 +56,12 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagolandrealestate Law for Title Matters",
-      html: `<p>Title problems are often technical and can be intimidating for property owners who do not deal with land records regularly, and it is common for a homeowner to receive a title commitment full of unfamiliar legal terminology with little explanation of what any of it actually means for their sale. Attorney Tamir Tommalieh has resolved a wide range of title defects for clients throughout the Chicago suburbs, from routine unreleased mortgages to contested boundary lines, and communicates clearly about what a given defect actually means for your transaction or ownership rights. If a title issue arises during an active purchase, we coordinate directly with the title company and the other party's attorney to keep your <a href="/orland-park/real-estate-closing-attorney">closing</a> on track wherever possible.</p>`,
+      html: `<p>Title problems are often technical and can be intimidating for property owners who do not deal with land records regularly, and it is common for a homeowner to receive a title commitment full of unfamiliar legal terminology with little explanation of what any of it actually means for their sale. Attorney Tamir Tommalieh has resolved a wide range of title defects for clients throughout the Chicago suburbs, from routine unreleased mortgages to contested boundary lines, and communicates clearly about what a given defect actually means for your transaction or ownership rights. If a title issue arises during an active purchase, we coordinate directly with the title company and the other party's attorney to keep your <a href="/practice-areas/real-estate-closing-attorney">closing</a> on track wherever possible.</p>`,
     },
     {
       id: "service-area",
       heading: "Title Representation Across Cook, Will, and DuPage Counties",
-      html: `<p>From our office in Orland Hills, we resolve title issues for clients throughout Orland Park, <a href="/tinley-park/real-estate-lawyer">Tinley Park</a>, <a href="/naperville/real-estate-lawyer">Naperville</a>, <a href="/aurora/real-estate-lawyer">Aurora</a>, and the surrounding communities, working with local title companies and county recorders across Cook, Will, and DuPage Counties to move title matters toward resolution as efficiently as the underlying defect allows.</p>`,
+      html: `<p>From our office in Orland Hills, we resolve title issues for clients throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/naperville">Naperville</a>, <a href="/areas-we-serve/aurora">Aurora</a>, and the surrounding communities, working with local title companies and county recorders across Cook, Will, and DuPage Counties to move title matters toward resolution as efficiently as the underlying defect allows.</p>`,
     },
   ],
   faqs: [
@@ -96,12 +96,12 @@ export const data: ArticlePageData = {
     { title: "What to Expect at a Real Estate Closing in Illinois", href: "/news/what-to-expect-at-a-real-estate-closing-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Aurora, IL", href: "/aurora/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Naperville, IL", href: "/naperville/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Aurora, IL", href: "/areas-we-serve/aurora" },
+    { title: "Real Estate Lawyer in Naperville, IL", href: "/areas-we-serve/naperville" },
   ],
   relatedPracticeAreas: [
-    { title: "Real Estate Closings", href: "/orland-park/real-estate-closing-attorney" },
-    { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
+    { title: "Real Estate Closings", href: "/practice-areas/real-estate-closing-attorney" },
+    { title: "Real Estate Litigation", href: "/practice-areas/real-estate-litigation-attorney" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
   ],
 };

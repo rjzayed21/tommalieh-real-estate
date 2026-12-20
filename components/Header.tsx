@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, Phone, ChevronDown } from "lucide-react";
-import { FIRM, MAIN_NAV, PRACTICE_AREAS, PRACTICE_AREA_CITY } from "@/lib/constants";
+import { FIRM, MAIN_NAV, PRACTICE_AREAS, practiceAreaPath } from "@/lib/constants";
 import { useLeadForm } from "./LeadFormProvider";
 
 export default function Header() {
@@ -53,7 +53,7 @@ export default function Header() {
                     {PRACTICE_AREAS.map((pa) => (
                       <Link
                         key={pa.slug}
-                        href={`/${PRACTICE_AREA_CITY}/${pa.slug}`}
+                        href={practiceAreaPath(pa.slug)}
                         className="block px-4 py-2.5 text-sm text-white/80 hover:bg-charcoal-800 hover:text-gold-400"
                       >
                         {pa.shortTitle}
@@ -168,7 +168,7 @@ export default function Header() {
                       {PRACTICE_AREAS.map((pa) => (
                         <Link
                           key={pa.slug}
-                          href={`/${PRACTICE_AREA_CITY}/${pa.slug}`}
+                          href={practiceAreaPath(pa.slug)}
                           onClick={() => setMobileOpen(false)}
                           className="py-2 pl-4 text-sm text-white/70"
                         >
