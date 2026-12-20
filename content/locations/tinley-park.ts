@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-tinley-park",
       heading: "Real Estate Legal Services We Provide in Tinley Park",
-      html: `<p>Chicagolandrealestate Law handles the full spectrum of residential and commercial real estate matters for Tinley Park clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>Chicagolandrealestate Law handles the full spectrum of residential and commercial real estate matters for Tinley Park clients, including:</p><ul><li><a href="/practice-areas/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/practice-areas/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/practice-areas/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/practice-areas/title-search-attorney">Title Search</a></li><li><a href="/practice-areas/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/practice-areas/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/practice-areas/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/practice-areas/short-sale-attorney">Short Sales & REO</a></li><li><a href="/practice-areas/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/practice-areas/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/practice-areas/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "new-construction-and-resale-closings",
@@ -31,17 +31,17 @@ export const data: ArticlePageData = {
     {
       id: "landlord-tenant-matters",
       heading: "Landlord-Tenant Matters in Tinley Park",
-      html: `<p>With a healthy stock of single-family rentals and townhomes, Tinley Park landlords regularly need help with lease preparation, non-renewal notices, and evictions for non-payment or lease violations. Tenants facing an improper eviction or a disputed security deposit turn to us as well. We also advise landlords on complying with Illinois security deposit laws, including interest requirements and the strict timeline for returning a deposit after a tenant moves out, since even a well-meaning landlord can face liability for missing a statutory deadline. Our <a href="/orland-park/landlord-tenant-lawyer">landlord-tenant page</a> outlines how we represent both sides of these disputes.</p>`,
+      html: `<p>With a healthy stock of single-family rentals and townhomes, Tinley Park landlords regularly need help with lease preparation, non-renewal notices, and evictions for non-payment or lease violations. Tenants facing an improper eviction or a disputed security deposit turn to us as well. We also advise landlords on complying with Illinois security deposit laws, including interest requirements and the strict timeline for returning a deposit after a tenant moves out, since even a well-meaning landlord can face liability for missing a statutory deadline. Our <a href="/practice-areas/landlord-tenant-lawyer">landlord-tenant page</a> outlines how we represent both sides of these disputes.</p>`,
     },
     {
       id: "short-sales-and-distressed-property",
       heading: "Short Sales and Distressed Property Situations",
-      html: `<p>When a Tinley Park homeowner falls behind on payments or owes more than the home is worth, time matters. If selling is the right move, we represent sellers in short sale transactions and work with the lender toward an approval that limits the financial fallout. Read more on our <a href="/orland-park/short-sale-attorney">short sales page</a>.</p>`,
+      html: `<p>When a Tinley Park homeowner falls behind on payments or owes more than the home is worth, time matters. If selling is the right move, we represent sellers in short sale transactions and work with the lender toward an approval that limits the financial fallout. Read more on our <a href="/practice-areas/short-sale-attorney">short sales page</a>.</p>`,
     },
     {
       id: "title-issues-and-disputes",
       heading: "Title Issues and Real Estate Disputes",
-      html: `<p>Even a well-maintained Tinley Park property can carry an old lien, an unreleased mortgage, or a boundary discrepancy that surfaces during a title search. When that happens, we work directly with the title company and the other party's attorney to clear the defect before closing. If a dispute grows beyond a documentation fix, whether it involves a breach of contract, a boundary conflict, or a disagreement over a real estate commission, our <a href="/orland-park/real-estate-litigation-attorney">litigation team</a> is ready to take the matter to court. We also assist buyers and sellers who discover after closing that a seller misrepresented the condition of a property or failed to disclose a known defect.</p>`,
+      html: `<p>Even a well-maintained Tinley Park property can carry an old lien, an unreleased mortgage, or a boundary discrepancy that surfaces during a title search. When that happens, we work directly with the title company and the other party's attorney to clear the defect before closing. If a dispute grows beyond a documentation fix, whether it involves a breach of contract, a boundary conflict, or a disagreement over a real estate commission, our <a href="/practice-areas/real-estate-litigation-attorney">litigation team</a> is ready to take the matter to court. We also assist buyers and sellers who discover after closing that a seller misrepresented the condition of a property or failed to disclose a known defect.</p>`,
     },
     {
       id: "why-choose-chicagolandrealestate-law",
@@ -78,8 +78,8 @@ export const data: ArticlePageData = {
   ],
   relatedLocations: [],
   relatedPracticeAreas: [
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
-    { title: "Landlord-Tenant Disputes", href: "/orland-park/landlord-tenant-lawyer" },
-    { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
+    { title: "Landlord-Tenant Disputes", href: "/practice-areas/landlord-tenant-lawyer" },
+    { title: "Short Sales & REO", href: "/practice-areas/short-sale-attorney" },
   ],
 };

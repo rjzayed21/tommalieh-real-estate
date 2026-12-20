@@ -21,17 +21,17 @@ export const data: ArticlePageData = {
     {
       id: "services-we-provide-in-joliet",
       heading: "Real Estate Legal Services We Provide in Joliet",
-      html: `<p>Chicagolandrealestate Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/orland-park/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/orland-park/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/orland-park/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/orland-park/title-search-attorney">Title Search</a></li><li><a href="/orland-park/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/orland-park/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/orland-park/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/orland-park/short-sale-attorney">Short Sales & REO</a></li><li><a href="/orland-park/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/orland-park/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/orland-park/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
+      html: `<p>Chicagolandrealestate Law provides comprehensive real estate representation to Joliet clients, including:</p><ul><li><a href="/practice-areas/residential-real-estate-lawyer">Residential Real Estate</a></li><li><a href="/practice-areas/commercial-real-estate-attorney">Commercial Real Estate</a></li><li><a href="/practice-areas/real-estate-closing-attorney">Real Estate Closings</a></li><li><a href="/practice-areas/title-search-attorney">Title Search</a></li><li><a href="/practice-areas/purchase-agreement-lawyer">Purchase Agreements & Contract Review</a></li><li><a href="/practice-areas/landlord-tenant-lawyer">Landlord-Tenant Disputes</a></li><li><a href="/practice-areas/real-estate-litigation-attorney">Real Estate Litigation</a></li><li><a href="/practice-areas/short-sale-attorney">Short Sales & REO</a></li><li><a href="/practice-areas/quitclaim-deed-lawyer">Quitclaim Deeds</a></li><li><a href="/practice-areas/land-installment-agreement-lawyer">Land Installment Agreements</a></li><li><a href="/practice-areas/trust-agreement-lawyer">Trust Agreements</a></li></ul>`,
     },
     {
       id: "commercial-and-investment-property",
       heading: "Commercial and Investment Property in Joliet",
-      html: `<p>Joliet's position at the crossroads of two interstates has made it a hub for warehouse, logistics, and light industrial development, alongside a steady retail and small business presence downtown. We represent commercial buyers, sellers, and landlords on acquisitions, leases, and dispositions, and we assist investors purchasing rental property with contract review, entity questions, and closing representation. Commercial deals in this corridor often involve larger parcels, environmental due diligence, and more complex financing than a typical residential purchase, and we work through those details methodically before a client is bound to a contract. Our <a href="/orland-park/commercial-real-estate-attorney">commercial real estate page</a> covers this work in more detail.</p>`,
+      html: `<p>Joliet's position at the crossroads of two interstates has made it a hub for warehouse, logistics, and light industrial development, alongside a steady retail and small business presence downtown. We represent commercial buyers, sellers, and landlords on acquisitions, leases, and dispositions, and we assist investors purchasing rental property with contract review, entity questions, and closing representation. Commercial deals in this corridor often involve larger parcels, environmental due diligence, and more complex financing than a typical residential purchase, and we work through those details methodically before a client is bound to a contract. Our <a href="/practice-areas/commercial-real-estate-attorney">commercial real estate page</a> covers this work in more detail.</p>`,
     },
     {
       id: "short-sale-representation",
       heading: "Short Sale Representation in Joliet",
-      html: `<p>Joliet homeowners who are underwater or falling behind on payments sometimes decide that selling through a short sale is the most realistic option. We represent sellers in those transactions, reviewing the purchase contract, working with the lender toward short sale approval, and checking whether the approval releases you from any remaining balance. Our <a href="/orland-park/short-sale-attorney">short sale page</a> explains how we approach these matters.</p>`,
+      html: `<p>Joliet homeowners who are underwater or falling behind on payments sometimes decide that selling through a short sale is the most realistic option. We represent sellers in those transactions, reviewing the purchase contract, working with the lender toward short sale approval, and checking whether the approval releases you from any remaining balance. Our <a href="/practice-areas/short-sale-attorney">short sale page</a> explains how we approach these matters.</p>`,
     },
     {
       id: "landlord-tenant-and-zoning-matters",
@@ -41,7 +41,7 @@ export const data: ArticlePageData = {
     {
       id: "title-issues-and-property-disputes",
       heading: "Title Issues and Property Disputes in Joliet",
-      html: `<p>Joliet's mix of century-old neighborhoods and newer construction means title problems can arise from either direction, an old unreleased mortgage on a historic home or a boundary dispute stemming from a subdivision plat that was never properly recorded. We resolve these issues by working directly with the title company and, where necessary, the seller's prior lender to obtain releases and payoff letters before closing. When a dispute cannot be resolved through negotiation, whether it involves a contested boundary line, an easement conflict, or a breach of a purchase agreement, our <a href="/orland-park/real-estate-litigation-attorney">litigation team</a> represents clients in Will County court.</p>`,
+      html: `<p>Joliet's mix of century-old neighborhoods and newer construction means title problems can arise from either direction, an old unreleased mortgage on a historic home or a boundary dispute stemming from a subdivision plat that was never properly recorded. We resolve these issues by working directly with the title company and, where necessary, the seller's prior lender to obtain releases and payoff letters before closing. When a dispute cannot be resolved through negotiation, whether it involves a contested boundary line, an easement conflict, or a breach of a purchase agreement, our <a href="/practice-areas/real-estate-litigation-attorney">litigation team</a> represents clients in Will County court.</p>`,
     },
     {
       id: "why-choose-chicagolandrealestate-law",
@@ -78,8 +78,8 @@ export const data: ArticlePageData = {
   ],
   relatedLocations: [],
   relatedPracticeAreas: [
-    { title: "Commercial Real Estate", href: "/orland-park/commercial-real-estate-attorney" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Short Sales & REO", href: "/orland-park/short-sale-attorney" },
+    { title: "Commercial Real Estate", href: "/practice-areas/commercial-real-estate-attorney" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Short Sales & REO", href: "/practice-areas/short-sale-attorney" },
   ],
 };

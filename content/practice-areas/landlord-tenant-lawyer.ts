@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "landlord-tenant-lawyer",
-  h1: "Landlord-Tenant Lawyer in Orland Park, IL",
-  metaTitle: "Landlord-Tenant Lawyer Orland Park, IL",
+  h1: "Landlord-Tenant Lawyer in the Chicago Suburbs",
+  metaTitle: "Landlord-Tenant Lawyer | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law represents landlords and tenants in Illinois lease disputes, evictions, and security deposit claims. Call (708) 232-0017 for a case review.",
-  introHtml: `<p>Landlord-tenant conflicts rarely resolve themselves. Whether you own a single rental property or manage a portfolio of units, or you are a tenant who feels your rights have been ignored, Illinois law gives both sides specific protections and specific deadlines that are easy to miss without legal guidance. <strong>Chicagolandrealestate Law</strong> represents landlords and tenants throughout Cook, Will, and DuPage Counties in eviction actions, lease disputes, and security deposit claims.</p><p>Attorney Tamir Tommalieh has handled these disputes from both sides of the table, which means he understands how landlords build their case for possession and how tenants defend against it. If you are searching for a <a href="/orland-park/real-estate-litigation-attorney">real estate litigation attorney</a> because a landlord-tenant dispute has escalated toward a lawsuit, our firm can help there too.</p>`,
+  introHtml: `<p>Landlord-tenant conflicts rarely resolve themselves. Whether you own a single rental property or manage a portfolio of units, or you are a tenant who feels your rights have been ignored, Illinois law gives both sides specific protections and specific deadlines that are easy to miss without legal guidance. <strong>Chicagolandrealestate Law</strong> represents landlords and tenants throughout Cook, Will, and DuPage Counties in eviction actions, lease disputes, and security deposit claims.</p><p>Attorney Tamir Tommalieh has handled these disputes from both sides of the table, which means he understands how landlords build their case for possession and how tenants defend against it. If you are searching for a <a href="/practice-areas/real-estate-litigation-attorney">real estate litigation attorney</a> because a landlord-tenant dispute has escalated toward a lawsuit, our firm can help there too.</p>`,
   sections: [
     {
       id: "illinois-landlord-tenant-law",
@@ -31,7 +31,7 @@ export const data: ArticlePageData = {
     {
       id: "common-pitfalls",
       heading: "Common Pitfalls in Landlord-Tenant Disputes",
-      html: `<figure class="my-8"><img src="/images/practice-areas/landlord-tenant-lawyer/image-2.jpg" alt="A hand holds keys with a house keychain inside a modern, well-lit living space." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@jakubzerdzicki" target="_blank" rel="noopener noreferrer">Jakub Zerdzicki</a> via Pexels</figcaption></figure><p>We see the same mistakes repeatedly on both sides:</p><ul><li>Landlords serving the wrong type of notice, or serving it improperly (not in writing, wrong delivery method).</li><li>Landlords attempting self-help removal instead of going through the courts.</li><li>Tenants ignoring a court summons, resulting in a default judgment.</li><li>Security deposit disputes where neither side kept adequate documentation (photos, move-in/move-out checklists).</li><li>Confusion over which local ordinance applies when a property or tenant relocates between municipalities.</li></ul><p>Many of these disputes intersect with broader property issues covered in our <a href="/orland-park/residential-real-estate-lawyer">residential real estate</a> and <a href="/orland-park/real-estate-litigation-attorney">real estate litigation</a> practice areas, particularly when a landlord-tenant conflict affects a pending sale or refinance.</p>`,
+      html: `<figure class="my-8"><img src="/images/practice-areas/landlord-tenant-lawyer/image-2.jpg" alt="A hand holds keys with a house keychain inside a modern, well-lit living space." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@jakubzerdzicki" target="_blank" rel="noopener noreferrer">Jakub Zerdzicki</a> via Pexels</figcaption></figure><p>We see the same mistakes repeatedly on both sides:</p><ul><li>Landlords serving the wrong type of notice, or serving it improperly (not in writing, wrong delivery method).</li><li>Landlords attempting self-help removal instead of going through the courts.</li><li>Tenants ignoring a court summons, resulting in a default judgment.</li><li>Security deposit disputes where neither side kept adequate documentation (photos, move-in/move-out checklists).</li><li>Confusion over which local ordinance applies when a property or tenant relocates between municipalities.</li></ul><p>Many of these disputes intersect with broader property issues covered in our <a href="/practice-areas/residential-real-estate-lawyer">residential real estate</a> and <a href="/practice-areas/real-estate-litigation-attorney">real estate litigation</a> practice areas, particularly when a landlord-tenant conflict affects a pending sale or refinance.</p>`,
     },
     {
       id: "fair-housing",
@@ -92,11 +92,11 @@ export const data: ArticlePageData = {
     },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/tinley-park/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Chicago, IL", href: "/chicago/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/areas-we-serve/tinley-park" },
+    { title: "Real Estate Lawyer in Chicago, IL", href: "/areas-we-serve/chicago" },
   ],
   relatedPracticeAreas: [
-    { title: "Real Estate Litigation", href: "/orland-park/real-estate-litigation-attorney" },
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
+    { title: "Real Estate Litigation", href: "/practice-areas/real-estate-litigation-attorney" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
   ],
 };

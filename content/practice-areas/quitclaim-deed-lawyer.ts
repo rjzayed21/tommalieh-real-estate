@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "quitclaim-deed-lawyer",
-  h1: "Quitclaim Deed Attorney in Orland Park, IL",
-  metaTitle: "Quitclaim Deed Attorney Orland Park, IL",
+  h1: "Quitclaim Deed Attorney in the Chicago Suburbs",
+  metaTitle: "Quitclaim Deed Attorney | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law prepares and reviews quitclaim deeds for family transfers, divorces, and trust funding across Illinois. Call (708) 232-0017.",
-  introHtml: `<p>A quitclaim deed (often searched for and misspelled as a "quick claim deed") is one of the fastest ways to move property between family members, into a trust, or off a divorcing spouse's name, but it is also one of the easiest documents to get wrong. Because a quitclaim deed transfers whatever interest the person signing it actually has, with no promises about what that interest is, an improperly drafted or recorded quitclaim deed can leave a title problem for years after the transfer. <strong>Chicagolandrealestate Law</strong> prepares, reviews, and records quitclaim deeds for clients throughout Orland Park and the greater Chicago suburbs so the transfer actually accomplishes what the parties intended.</p><p>Quitclaim deeds come up constantly outside of a traditional purchase and sale, in estate planning, divorce settlements, and family property transfers alike. If your situation instead involves buying or selling property for value, our <a href="/orland-park/residential-real-estate-lawyer">residential real estate</a> and <a href="/orland-park/real-estate-closing-attorney">closing</a> pages cover that process in more detail.</p>`,
+  introHtml: `<p>A quitclaim deed (often searched for and misspelled as a "quick claim deed") is one of the fastest ways to move property between family members, into a trust, or off a divorcing spouse's name, but it is also one of the easiest documents to get wrong. Because a quitclaim deed transfers whatever interest the person signing it actually has, with no promises about what that interest is, an improperly drafted or recorded quitclaim deed can leave a title problem for years after the transfer. <strong>Chicagolandrealestate Law</strong> prepares, reviews, and records quitclaim deeds for clients throughout Orland Park and the greater Chicago suburbs so the transfer actually accomplishes what the parties intended.</p><p>Quitclaim deeds come up constantly outside of a traditional purchase and sale, in estate planning, divorce settlements, and family property transfers alike. If your situation instead involves buying or selling property for value, our <a href="/practice-areas/residential-real-estate-lawyer">residential real estate</a> and <a href="/practice-areas/real-estate-closing-attorney">closing</a> pages cover that process in more detail.</p>`,
   sections: [
     {
       id: "what-is-a-quitclaim-deed",
@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "common-uses",
       heading: "Common Uses for a Quitclaim Deed in Illinois",
-      html: `<p>We prepare quitclaim deeds for clients throughout Cook, Will, and DuPage Counties for a range of purposes, including:</p><ul><li><strong>Transfers between family members</strong>, such as a parent adding a child to a deed or transferring a home to an adult child outright</li><li><strong>Divorce settlements</strong>, where one spouse conveys their interest in the marital home to the other under the terms of a marital settlement agreement</li><li><strong>Funding a trust</strong>, by transferring real estate from an individual's name into a revocable living trust or <a href="/orland-park/trust-agreement-lawyer">land trust</a> for estate planning purposes</li><li><strong>Removing or adding a spouse's name</strong> from title after marriage or in anticipation of a refinance</li><li><strong>Correcting a minor title error</strong>, such as a misspelled name or incorrect vesting language from a prior deed</li><li><strong>Transfers among co-owners</strong>, such as one sibling buying out another's interest in an inherited property</li><li><strong>Gifting property</strong> to a family member or charitable organization without a traditional sale</li></ul><p>Because the right deed depends heavily on your specific goal, tax situation, and how the property is currently titled, we recommend a brief consultation before signing anything, even a document as short as a quitclaim deed.</p>`,
+      html: `<p>We prepare quitclaim deeds for clients throughout Cook, Will, and DuPage Counties for a range of purposes, including:</p><ul><li><strong>Transfers between family members</strong>, such as a parent adding a child to a deed or transferring a home to an adult child outright</li><li><strong>Divorce settlements</strong>, where one spouse conveys their interest in the marital home to the other under the terms of a marital settlement agreement</li><li><strong>Funding a trust</strong>, by transferring real estate from an individual's name into a revocable living trust or <a href="/practice-areas/trust-agreement-lawyer">land trust</a> for estate planning purposes</li><li><strong>Removing or adding a spouse's name</strong> from title after marriage or in anticipation of a refinance</li><li><strong>Correcting a minor title error</strong>, such as a misspelled name or incorrect vesting language from a prior deed</li><li><strong>Transfers among co-owners</strong>, such as one sibling buying out another's interest in an inherited property</li><li><strong>Gifting property</strong> to a family member or charitable organization without a traditional sale</li></ul><p>Because the right deed depends heavily on your specific goal, tax situation, and how the property is currently titled, we recommend a brief consultation before signing anything, even a document as short as a quitclaim deed.</p>`,
     },
     {
       id: "what-a-quitclaim-deed-does-not-do",
@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "quitclaim-deeds-and-land-trusts",
       heading: "Quitclaim Deeds and Illinois Land Trusts",
-      html: `<p>Quitclaim deeds are also the standard tool for funding an Illinois land trust, transferring individually held property into the trustee's name so the trust can hold legal title while the original owner retains beneficial interest and control. This is a common privacy and estate-planning strategy for Illinois real estate owners, and our <a href="/orland-park/trust-agreement-lawyer">trust agreements page</a> explains how a land trust works and when it makes sense for your property.</p>`,
+      html: `<p>Quitclaim deeds are also the standard tool for funding an Illinois land trust, transferring individually held property into the trustee's name so the trust can hold legal title while the original owner retains beneficial interest and control. This is a common privacy and estate-planning strategy for Illinois real estate owners, and our <a href="/practice-areas/trust-agreement-lawyer">trust agreements page</a> explains how a land trust works and when it makes sense for your property.</p>`,
     },
     {
       id: "mistakes-to-avoid",
@@ -56,12 +56,12 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagolandrealestate Law for a Quitclaim Deed",
-      html: `<p>Attorney Tamir Tommalieh prepares quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/orland-park/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
+      html: `<p>Attorney Tamir Tommalieh prepares quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/practice-areas/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
     },
     {
       id: "service-area",
       heading: "Quitclaim Deed Services Across Cook, Will, and DuPage Counties",
-      html: `<p>From our office in Orland Hills, we prepare and record quitclaim deeds for clients throughout Orland Park, <a href="/tinley-park/real-estate-lawyer">Tinley Park</a>, <a href="/joliet/real-estate-lawyer">Joliet</a>, <a href="/naperville/real-estate-lawyer">Naperville</a>, and the surrounding communities, coordinating directly with the applicable county recorder to make sure your transfer is completed correctly.</p>`,
+      html: `<p>From our office in Orland Hills, we prepare and record quitclaim deeds for clients throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/naperville">Naperville</a>, and the surrounding communities, coordinating directly with the applicable county recorder to make sure your transfer is completed correctly.</p>`,
     },
   ],
   faqs: [
@@ -96,12 +96,12 @@ export const data: ArticlePageData = {
     { title: "How Much Does a Real Estate Lawyer Cost in Illinois?", href: "/news/how-much-does-a-real-estate-lawyer-cost-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Orland Park, IL", href: "/orland-park/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/tinley-park/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Orland Park, IL", href: "/areas-we-serve/orland-park" },
+    { title: "Real Estate Lawyer in Tinley Park, IL", href: "/areas-we-serve/tinley-park" },
   ],
   relatedPracticeAreas: [
-    { title: "Trust Agreements", href: "/orland-park/trust-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Residential Real Estate", href: "/orland-park/residential-real-estate-lawyer" },
+    { title: "Trust Agreements", href: "/practice-areas/trust-agreement-lawyer" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Residential Real Estate", href: "/practice-areas/residential-real-estate-lawyer" },
   ],
 };

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { SITE_URL, PRACTICE_AREAS, PRACTICE_AREA_CITY, LOCATIONS } from "@/lib/constants";
+import { SITE_URL, PRACTICE_AREAS, LOCATIONS, practiceAreaPath, locationPath } from "@/lib/constants";
 import { getBlogSlugs } from "@/lib/blog";
 import { TESTIMONIALS } from "@/lib/testimonials";
 
@@ -29,14 +29,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
   }));
 
   const practiceAreas = PRACTICE_AREAS.map((pa) => ({
-    url: `${SITE_URL}/${PRACTICE_AREA_CITY}/${pa.slug}`,
+    url: `${SITE_URL}${practiceAreaPath(pa.slug)}`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
 
   const locations = LOCATIONS.map((loc) => ({
-    url: `${SITE_URL}/${loc.slug}/real-estate-lawyer`,
+    url: `${SITE_URL}${locationPath(loc.slug)}`,
     lastModified: now,
     changeFrequency: "monthly" as const,
     priority: 0.7,

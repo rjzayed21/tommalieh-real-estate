@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "real-estate-litigation-attorney",
-  h1: "Real Estate Litigation Attorney in Orland Park, IL",
-  metaTitle: "Real Estate Litigation Attorney Orland Park, IL",
+  h1: "Real Estate Litigation Attorney in the Chicago Suburbs",
+  metaTitle: "Real Estate Litigation Attorney | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law litigates boundary disputes, breach of contract claims, and quiet title actions across Cook, Will, and DuPage Counties. Call (708) 232-0017.",
-  introHtml: `<p>Not every real estate problem gets resolved at the negotiating table. When a boundary dispute, a broken contract, or a clouded title cannot be settled through discussion alone, it takes a litigator who understands both real estate law and the courtroom to protect your interests. <strong>Chicagolandrealestate Law</strong> represents buyers, sellers, landlords, tenants, and property owners in real estate litigation throughout Cook, Will, and DuPage Counties.</p><p>Attorney Tamir Tommalieh approaches litigation the way most experienced trial lawyers do: aggressively, but strategically, always looking for the fastest path to a favorable resolution — whether that is a strong settlement or a judgment after trial. If your dispute began with a purchase contract, our <a href="/orland-park/purchase-agreement-lawyer">purchase agreement</a> team can also help evaluate the underlying contract issues.</p>`,
+  introHtml: `<p>Not every real estate problem gets resolved at the negotiating table. When a boundary dispute, a broken contract, or a clouded title cannot be settled through discussion alone, it takes a litigator who understands both real estate law and the courtroom to protect your interests. <strong>Chicagolandrealestate Law</strong> represents buyers, sellers, landlords, tenants, and property owners in real estate litigation throughout Cook, Will, and DuPage Counties.</p><p>Attorney Tamir Tommalieh approaches litigation the way most experienced trial lawyers do: aggressively, but strategically, always looking for the fastest path to a favorable resolution — whether that is a strong settlement or a judgment after trial. If your dispute began with a purchase contract, our <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement</a> team can also help evaluate the underlying contract issues.</p>`,
   sections: [
     {
       id: "what-is-real-estate-litigation",
@@ -21,12 +21,12 @@ export const data: ArticlePageData = {
     {
       id: "breach-of-contract",
       heading: "Breach of Contract Claims",
-      html: `<figure class="my-8"><img src="/images/practice-areas/real-estate-litigation-attorney/image-1.jpg" alt="A gavel striking a sound block, symbolizing justice and legal authority in a courtroom setting." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@ekaterina-bolovtsova" target="_blank" rel="noopener noreferrer">KATRIN  BOLOVTSOVA</a> via Pexels</figcaption></figure><p>Real estate purchase contracts, listing agreements, and lease agreements are all legally binding documents, and a party who fails to perform can be held liable for breach. Common breach of contract disputes we handle include:</p><ul><li>A seller who backs out of a signed contract without a valid contingency</li><li>A buyer who fails to close after removing contingencies and forfeits (or disputes) earnest money</li><li>Nondisclosure of known property defects that the seller was legally required to disclose</li><li>Disputes between contractors, developers, or business partners over real estate deals</li></ul><p>In these cases, remedies can include specific performance (forcing the sale to go through), monetary damages, or rescission of the contract. Whether a remedy is available often depends on how the original purchase agreement was drafted, which is why careful <a href="/orland-park/purchase-agreement-lawyer">contract review</a> at the outset can prevent disputes from happening in the first place. Our article on <a href="/news/what-does-a-real-estate-attorney-do-at-closing">what a real estate attorney does at closing</a> explains how these protections are typically built into a transaction.</p>`,
+      html: `<figure class="my-8"><img src="/images/practice-areas/real-estate-litigation-attorney/image-1.jpg" alt="A gavel striking a sound block, symbolizing justice and legal authority in a courtroom setting." loading="lazy" class="w-full rounded-lg" /><figcaption class="mt-2 text-xs text-charcoal-400">Photo by <a href="https://www.pexels.com/@ekaterina-bolovtsova" target="_blank" rel="noopener noreferrer">KATRIN  BOLOVTSOVA</a> via Pexels</figcaption></figure><p>Real estate purchase contracts, listing agreements, and lease agreements are all legally binding documents, and a party who fails to perform can be held liable for breach. Common breach of contract disputes we handle include:</p><ul><li>A seller who backs out of a signed contract without a valid contingency</li><li>A buyer who fails to close after removing contingencies and forfeits (or disputes) earnest money</li><li>Nondisclosure of known property defects that the seller was legally required to disclose</li><li>Disputes between contractors, developers, or business partners over real estate deals</li></ul><p>In these cases, remedies can include specific performance (forcing the sale to go through), monetary damages, or rescission of the contract. Whether a remedy is available often depends on how the original purchase agreement was drafted, which is why careful <a href="/practice-areas/purchase-agreement-lawyer">contract review</a> at the outset can prevent disputes from happening in the first place. Our article on <a href="/news/what-does-a-real-estate-attorney-do-at-closing">what a real estate attorney does at closing</a> explains how these protections are typically built into a transaction.</p>`,
     },
     {
       id: "quiet-title-actions",
       heading: "Quiet Title Actions",
-      html: `<p>A quiet title action is a lawsuit filed to resolve competing claims to ownership of a property and establish clear, marketable title. These actions become necessary when a title search turns up an old lien, an unresolved heirship issue, a forged or defective deed in the chain of title, or conflicting claims from a prior owner. Without resolving these issues, a property can become effectively unsellable, since no title insurer will issue a clean policy over an unresolved cloud on title.</p><p>A quiet title lawsuit names everyone with a potential interest in the property, gives them an opportunity to respond, and asks the court to issue a judgment establishing who actually owns the property free of the competing claim. These cases often overlap with our <a href="/orland-park/title-search-attorney">title issues and title insurance</a> practice, since a defect discovered during a title search is frequently what triggers the need for a quiet title action.</p>`,
+      html: `<p>A quiet title action is a lawsuit filed to resolve competing claims to ownership of a property and establish clear, marketable title. These actions become necessary when a title search turns up an old lien, an unresolved heirship issue, a forged or defective deed in the chain of title, or conflicting claims from a prior owner. Without resolving these issues, a property can become effectively unsellable, since no title insurer will issue a clean policy over an unresolved cloud on title.</p><p>A quiet title lawsuit names everyone with a potential interest in the property, gives them an opportunity to respond, and asks the court to issue a judgment establishing who actually owns the property free of the competing claim. These cases often overlap with our <a href="/practice-areas/title-search-attorney">title issues and title insurance</a> practice, since a defect discovered during a title search is frequently what triggers the need for a quiet title action.</p>`,
     },
     {
       id: "other-disputes",
@@ -102,11 +102,11 @@ export const data: ArticlePageData = {
     },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Naperville, IL", href: "/naperville/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Naperville, IL", href: "/areas-we-serve/naperville" },
+    { title: "Real Estate Lawyer in Joliet, IL", href: "/areas-we-serve/joliet" },
   ],
   relatedPracticeAreas: [
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Purchase Agreements & Contract Review", href: "/practice-areas/purchase-agreement-lawyer" },
   ],
 };

@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "land-installment-agreement-lawyer",
-  h1: "Land Installment Agreement Attorney in Orland Park, IL",
-  metaTitle: "Land Installment Agreement Lawyer Orland Park, IL",
+  h1: "Land Installment Agreement Attorney in the Chicago Suburbs",
+  metaTitle: "Land Installment Agreement Lawyer | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law drafts and reviews land installment (contract for deed) agreements for Illinois buyers and sellers. Call (708) 232-0017.",
-  introHtml: `<p>A land installment agreement, also called a land contract or contract for deed, lets a buyer purchase property directly from a seller over time without a traditional mortgage lender in the picture. It can be a useful tool for a buyer who doesn't qualify for conventional financing or a seller willing to finance the sale themselves, but the arrangement shifts risk onto both sides in ways a standard financed purchase does not. <strong>Chicagolandrealestate Law</strong> drafts and reviews land installment agreements for buyers and sellers throughout Orland Park and the greater Chicago suburbs so both parties understand exactly what they're agreeing to.</p><p>Because a land installment agreement replaces much of what a lender and title company would normally handle, careful drafting matters even more than in a typical <a href="/orland-park/residential-real-estate-lawyer">financed purchase</a>. We help structure these agreements to protect our client's interests, whichever side of the transaction they're on.</p>`,
+  introHtml: `<p>A land installment agreement, also called a land contract or contract for deed, lets a buyer purchase property directly from a seller over time without a traditional mortgage lender in the picture. It can be a useful tool for a buyer who doesn't qualify for conventional financing or a seller willing to finance the sale themselves, but the arrangement shifts risk onto both sides in ways a standard financed purchase does not. <strong>Chicagolandrealestate Law</strong> drafts and reviews land installment agreements for buyers and sellers throughout Orland Park and the greater Chicago suburbs so both parties understand exactly what they're agreeing to.</p><p>Because a land installment agreement replaces much of what a lender and title company would normally handle, careful drafting matters even more than in a typical <a href="/practice-areas/residential-real-estate-lawyer">financed purchase</a>. We help structure these agreements to protect our client's interests, whichever side of the transaction they're on.</p>`,
   sections: [
     {
       id: "what-is-a-land-installment-agreement",
@@ -56,7 +56,7 @@ export const data: ArticlePageData = {
     {
       id: "service-area",
       heading: "Land Installment Agreement Services Across Cook, Will, and DuPage Counties",
-      html: `<p>From our office in Orland Hills, we draft and review land installment agreements for clients throughout Orland Park, <a href="/joliet/real-estate-lawyer">Joliet</a>, <a href="/aurora/real-estate-lawyer">Aurora</a>, <a href="/chicago/real-estate-lawyer">Chicago</a>, and the surrounding communities across Cook, Will, and DuPage Counties.</p>`,
+      html: `<p>From our office in Orland Hills, we draft and review land installment agreements for clients throughout Orland Park, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/aurora">Aurora</a>, <a href="/areas-we-serve/chicago">Chicago</a>, and the surrounding communities across Cook, Will, and DuPage Counties.</p>`,
     },
   ],
   faqs: [
@@ -91,12 +91,12 @@ export const data: ArticlePageData = {
     { title: "Do I Need a Lawyer to Sell a House in Illinois?", href: "/news/do-i-need-a-lawyer-to-sell-a-house-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Joliet, IL", href: "/joliet/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Aurora, IL", href: "/aurora/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Joliet, IL", href: "/areas-we-serve/joliet" },
+    { title: "Real Estate Lawyer in Aurora, IL", href: "/areas-we-serve/aurora" },
   ],
   relatedPracticeAreas: [
-    { title: "Purchase Agreements & Contract Review", href: "/orland-park/purchase-agreement-lawyer" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
-    { title: "Quitclaim Deeds", href: "/orland-park/quitclaim-deed-lawyer" },
+    { title: "Purchase Agreements & Contract Review", href: "/practice-areas/purchase-agreement-lawyer" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
+    { title: "Quitclaim Deeds", href: "/practice-areas/quitclaim-deed-lawyer" },
   ],
 };

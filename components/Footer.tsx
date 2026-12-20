@@ -3,7 +3,8 @@ import { Facebook, Linkedin, MapPin, Phone, Mail, Clock } from "lucide-react";
 import {
   FIRM,
   PRACTICE_AREAS,
-  PRACTICE_AREA_CITY,
+  practiceAreaPath,
+  locationPath,
   LOCATIONS,
 } from "@/lib/constants";
 
@@ -49,7 +50,7 @@ export default function Footer() {
             {PRACTICE_AREAS.map((pa) => (
               <li key={pa.slug}>
                 <Link
-                  href={`/${PRACTICE_AREA_CITY}/${pa.slug}`}
+                  href={practiceAreaPath(pa.slug)}
                   className="hover:text-gold-400"
                 >
                   {pa.shortTitle}
@@ -67,7 +68,7 @@ export default function Footer() {
             {LOCATIONS.map((loc) => (
               <li key={loc.slug}>
                 <Link
-                  href={`/${loc.slug}/real-estate-lawyer`}
+                  href={locationPath(loc.slug)}
                   className="hover:text-gold-400"
                 >
                   {loc.city}, IL

@@ -2,11 +2,11 @@ import type { ArticlePageData } from "@/lib/content-types";
 
 export const data: ArticlePageData = {
   slug: "trust-agreement-lawyer",
-  h1: "Real Estate Trust Agreement Attorney in Orland Park, IL",
-  metaTitle: "Real Estate Trust Agreement Lawyer Orland Park, IL",
+  h1: "Real Estate Trust Agreement Attorney in the Chicago Suburbs",
+  metaTitle: "Real Estate Trust Agreement Lawyer | Chicago Suburbs",
   metaDescription:
     "Chicagolandrealestate Law prepares Illinois land trusts and title-holding trust agreements for property owners and investors. Call (708) 232-0017.",
-  introHtml: `<p>Illinois is one of the few states with a long history of using land trusts to hold title to real estate, a tool that keeps an owner's name off the public record, simplifies transferring an interest in a property, and can make passing real estate to family members easier down the road. <strong>Chicagolandrealestate Law</strong> prepares trust agreements and the related deeds needed to place real estate into a trust for clients throughout Orland Park and the greater Chicago suburbs, whether the goal is privacy, simplified estate planning, or a cleaner structure for investment property.</p><p>A trust agreement is a real estate title-holding tool, not a substitute for a full estate plan, and we routinely coordinate with a client's estate planning attorney or accountant to make sure a trust fits properly into their broader plans. If your goal is instead transferring property directly to another person, our <a href="/orland-park/quitclaim-deed-lawyer">quitclaim deed page</a> covers that process.</p>`,
+  introHtml: `<p>Illinois is one of the few states with a long history of using land trusts to hold title to real estate, a tool that keeps an owner's name off the public record, simplifies transferring an interest in a property, and can make passing real estate to family members easier down the road. <strong>Chicagolandrealestate Law</strong> prepares trust agreements and the related deeds needed to place real estate into a trust for clients throughout Orland Park and the greater Chicago suburbs, whether the goal is privacy, simplified estate planning, or a cleaner structure for investment property.</p><p>A trust agreement is a real estate title-holding tool, not a substitute for a full estate plan, and we routinely coordinate with a client's estate planning attorney or accountant to make sure a trust fits properly into their broader plans. If your goal is instead transferring property directly to another person, our <a href="/practice-areas/quitclaim-deed-lawyer">quitclaim deed page</a> covers that process.</p>`,
   sections: [
     {
       id: "what-is-a-land-trust",
@@ -21,7 +21,7 @@ export const data: ArticlePageData = {
     {
       id: "how-a-land-trust-is-created",
       heading: "How a Land Trust Is Created",
-      html: `<p>Setting up an Illinois land trust generally involves two documents working together: a trust agreement between the beneficiary and the trustee, spelling out the beneficiary's rights, the trustee's limited duties, and how the beneficial interest can be transferred, and a deed, typically a <a href="/orland-park/quitclaim-deed-lawyer">quitclaim deed</a>, conveying the property from the current owner into the trustee's name as trustee under the trust agreement. That deed is then recorded with the county recorder, completing the transfer of legal title while the trust agreement itself, which contains the identity of the beneficiary, remains a private document that is not recorded.</p><p>If the property carries an existing mortgage, we confirm the lender's requirements before the transfer, since most mortgages permit a transfer into a revocable trust for estate planning purposes without triggering the loan's due-on-sale clause, but the specific language should be reviewed first.</p>`,
+      html: `<p>Setting up an Illinois land trust generally involves two documents working together: a trust agreement between the beneficiary and the trustee, spelling out the beneficiary's rights, the trustee's limited duties, and how the beneficial interest can be transferred, and a deed, typically a <a href="/practice-areas/quitclaim-deed-lawyer">quitclaim deed</a>, conveying the property from the current owner into the trustee's name as trustee under the trust agreement. That deed is then recorded with the county recorder, completing the transfer of legal title while the trust agreement itself, which contains the identity of the beneficiary, remains a private document that is not recorded.</p><p>If the property carries an existing mortgage, we confirm the lender's requirements before the transfer, since most mortgages permit a transfer into a revocable trust for estate planning purposes without triggering the loan's due-on-sale clause, but the specific language should be reviewed first.</p>`,
     },
     {
       id: "trustee-role-and-duties",
@@ -56,7 +56,7 @@ export const data: ArticlePageData = {
     {
       id: "service-area",
       heading: "Trust Agreement Services Across Cook, Will, and DuPage Counties",
-      html: `<p>From our office in Orland Hills, we prepare land trusts and title-holding trust agreements for property owners and investors throughout Orland Park, <a href="/naperville/real-estate-lawyer">Naperville</a>, <a href="/chicago/real-estate-lawyer">Chicago</a>, <a href="/aurora/real-estate-lawyer">Aurora</a>, and the surrounding communities across Cook, Will, and DuPage Counties.</p>`,
+      html: `<p>From our office in Orland Hills, we prepare land trusts and title-holding trust agreements for property owners and investors throughout Orland Park, <a href="/areas-we-serve/naperville">Naperville</a>, <a href="/areas-we-serve/chicago">Chicago</a>, <a href="/areas-we-serve/aurora">Aurora</a>, and the surrounding communities across Cook, Will, and DuPage Counties.</p>`,
     },
   ],
   faqs: [
@@ -91,12 +91,12 @@ export const data: ArticlePageData = {
     { title: "How Much Does a Real Estate Lawyer Cost in Illinois?", href: "/news/how-much-does-a-real-estate-lawyer-cost-in-illinois" },
   ],
   relatedLocations: [
-    { title: "Real Estate Lawyer in Naperville, IL", href: "/naperville/real-estate-lawyer" },
-    { title: "Real Estate Lawyer in Chicago, IL", href: "/chicago/real-estate-lawyer" },
+    { title: "Real Estate Lawyer in Naperville, IL", href: "/areas-we-serve/naperville" },
+    { title: "Real Estate Lawyer in Chicago, IL", href: "/areas-we-serve/chicago" },
   ],
   relatedPracticeAreas: [
-    { title: "Quitclaim Deeds", href: "/orland-park/quitclaim-deed-lawyer" },
-    { title: "Commercial Real Estate", href: "/orland-park/commercial-real-estate-attorney" },
-    { title: "Title Search", href: "/orland-park/title-search-attorney" },
+    { title: "Quitclaim Deeds", href: "/practice-areas/quitclaim-deed-lawyer" },
+    { title: "Commercial Real Estate", href: "/practice-areas/commercial-real-estate-attorney" },
+    { title: "Title Search", href: "/practice-areas/title-search-attorney" },
   ],
 };

@@ -83,9 +83,9 @@ function pickRelatedCandidates(queue, current) {
 
 function buildPrompt(item, relatedCandidates) {
   const practiceAreaTitle = PRACTICE_AREAS[item.practiceAreaLink] || item.practiceAreaLink;
-  const practiceAreaHref = `/orland-park/${item.practiceAreaLink}`;
+  const practiceAreaHref = `/practice-areas/${item.practiceAreaLink}`;
   const locationTitle = LOCATIONS[item.locationLink] || item.locationLink;
-  const locationHref = `/${item.locationLink}/real-estate-lawyer`;
+  const locationHref = `/areas-we-serve/${item.locationLink}`;
   const today = new Date().toISOString().slice(0, 10);
 
   const relatedList = relatedCandidates.length

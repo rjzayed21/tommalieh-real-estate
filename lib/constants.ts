@@ -63,7 +63,9 @@ export type PracticeArea = {
   icon: string;
 };
 
-export const PRACTICE_AREA_CITY = "orland-park";
+// Practice pages are town-neutral so they can rank across the suburbs.
+// Old /orland-park/<slug> URLs 301 to these (see next.config.mjs).
+export const practiceAreaPath = (slug: string) => `/practice-areas/${slug}`;
 
 export const PRACTICE_AREAS: PracticeArea[] = [
   {
@@ -172,6 +174,10 @@ export const LOCATIONS: LocationPage[] = [
 ];
 
 export const ALL_LOCATION_SLUGS = LOCATIONS.map((l) => l.slug);
+
+// Town pages live under the Areas We Serve hub.
+// Old /<town>/real-estate-lawyer URLs 301 to these (see next.config.mjs).
+export const locationPath = (slug: string) => `/areas-we-serve/${slug}`;
 
 export type CaseType =
   | "Residential Closing"
