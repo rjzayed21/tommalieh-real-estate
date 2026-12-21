@@ -53,6 +53,7 @@ const HOME_FAQS = [
 ];
 
 const WHY_CHOOSE_US = [
+  "Attorneys with years of real estate experience at other firms",
   "Flat-fee pricing for most residential closings",
   "Direct access to your attorney, not a paralegal pipeline",
   "Deep familiarity with Cook, Will, and DuPage County courts and recorders",
@@ -107,7 +108,8 @@ export default function HomePage() {
               of a high-volume closing mill.
             </p>
             <p className="mb-6 leading-relaxed text-charcoal-600">
-              Our legal experts personally review contracts,
+              Our legal experts bring years of real estate experience from
+              other firms. They personally review contracts,
               negotiate on your behalf, and stay available throughout your
               transaction or dispute so you always know where things stand.
             </p>

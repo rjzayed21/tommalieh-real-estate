@@ -51,7 +51,7 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagoland Real Estate Law Offices for a Trust Agreement",
-      html: `<p>Our legal experts prepare land trust agreements and the deeds needed to fund them, helping property owners and investors throughout the Chicago suburbs use this Illinois-specific tool correctly. We explain clearly what a land trust does and does not accomplish, coordinate with your accountant or estate planning attorney where appropriate, and make sure the trustee, trust agreement, and recorded deed all work together as intended.</p>`,
+      html: `<p>Our legal experts, who bring years of real estate experience, prepare land trust agreements and the deeds needed to fund them, helping property owners and investors throughout the Chicago suburbs use this Illinois-specific tool correctly. We explain clearly what a land trust does and does not accomplish, coordinate with your accountant or estate planning attorney where appropriate, and make sure the trustee, trust agreement, and recorded deed all work together as intended.</p>`,
     },
     {
       id: "service-area",

@@ -56,7 +56,7 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagoland Real Estate Law Offices for a Quitclaim Deed",
-      html: `<p>Our legal experts prepare quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/practice-areas/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
+      html: `<p>Drawing on years of real estate experience, our legal experts prepare quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/practice-areas/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
     },
     {
       id: "service-area",

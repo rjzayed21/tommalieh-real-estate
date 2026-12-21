@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "why-choose-chicagolandrealestate-law",
       heading: "Why Naperville Clients Choose Chicagoland Real Estate Law Offices",
-      html: `<p>Naperville buyers and sellers deserve an attorney who moves at the pace this market demands without cutting corners on legal protection. Our legal experts provide direct, responsive representation and transparent fees, and treat a premium-market transaction with the same care whether it is your first Naperville home or your fifth. Visit our <a href="/">home page</a>, read more about our approach on our <a href="/our-firm">firm page</a>, or call (708) 232-0017 to get started.</p>`,
+      html: `<p>Naperville buyers and sellers deserve an attorney who moves at the pace this market demands without cutting corners on legal protection. Our attorneys bring years of real estate experience, built at other firms before joining ours. They provide direct, responsive representation and transparent fees, and treat a premium-market transaction with the same care whether it is your first Naperville home or your fifth. Visit our <a href="/">home page</a>, read more about our approach on our <a href="/our-firm">firm page</a>, or call (708) 232-0017 to get started.</p>`,
     },
   ],
   faqs: [

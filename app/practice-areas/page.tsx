@@ -19,7 +19,7 @@ export default function PracticeAreasPage() {
       <Hero
         eyebrow="Practice Areas"
         title="Comprehensive Real Estate Legal Services"
-        subtitle="From routine closings to complex litigation, Chicagoland Real Estate Law Offices provides dedicated representation across every stage of a real estate transaction or dispute."
+        subtitle="From routine closings to complex litigation, Chicagoland Real Estate Law Offices brings years of real estate experience to every stage of a transaction or dispute."
         compact
       />
       <Breadcrumbs items={[{ name: "Practice Areas", path: "/practice-areas" }]} />

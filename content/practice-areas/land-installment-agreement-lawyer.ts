@@ -51,7 +51,7 @@ export const data: ArticlePageData = {
     {
       id: "why-chicagolandrealestate-law",
       heading: "Why Choose Chicagoland Real Estate Law Offices for a Land Installment Agreement",
-      html: `<p>Land installment agreements put more legal weight on the contract itself than a conventional purchase does, since there's no lender or title company standardizing the process. Our legal experts draft and review these agreements to protect our client's position, whether that means a buyer building equity toward eventual ownership or a seller financing a sale on terms that protect their remaining interest in the property until it's paid in full.</p>`,
+      html: `<p>Land installment agreements put more legal weight on the contract itself than a conventional purchase does, since there's no lender or title company standardizing the process. With years of real estate experience behind them, our legal experts draft and review these agreements to protect our client's position, whether that means a buyer building equity toward eventual ownership or a seller financing a sale on terms that protect their remaining interest in the property until it's paid in full.</p>`,
     },
     {
       id: "service-area",

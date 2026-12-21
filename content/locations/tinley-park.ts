@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "why-choose-chicagolandrealestate-law",
       heading: "Why Tinley Park Clients Choose Chicagoland Real Estate Law Offices",
-      html: `<p>Tinley Park buyers and sellers deserve an attorney who treats their closing as a priority, not a file number. Our legal experts personally handle client communication from the first phone call through the closing table, with transparent, flat-fee pricing for most residential matters. Our proximity in Orland Hills means we can often turn around a contract review the same day it is signed, and clients can always reach a real attorney rather than being routed to a call center. Call (708) 232-0017 or visit our <a href="/contact">contact page</a> to schedule a consultation.</p>`,
+      html: `<p>Tinley Park buyers and sellers deserve an attorney who treats their closing as a priority, not a file number. Each of our attorneys brings years of real estate experience, and our legal experts personally handle client communication from the first phone call through the closing table, with transparent, flat-fee pricing for most residential matters. Our proximity in Orland Hills means we can often turn around a contract review the same day it is signed, and clients can always reach a real attorney rather than being routed to a call center. Call (708) 232-0017 or visit our <a href="/contact">contact page</a> to schedule a consultation.</p>`,
     },
   ],
   faqs: [

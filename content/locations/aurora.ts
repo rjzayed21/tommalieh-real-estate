@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "why-choose-chicagolandrealestate-law",
       heading: "Why Aurora Clients Choose Chicagoland Real Estate Law Offices",
-      html: `<p>Aurora's multi-county complexity is exactly the kind of detail that gets missed by attorneys who don't handle transactions here regularly. Our legal experts at Chicagoland Real Estate Law Offices bring that local knowledge to every Aurora file, along with transparent fees and direct, responsive communication, so you never have to wonder which office is handling your recording, which court would hear a dispute, or which set of local ordinances applies to your property. Call (708) 232-0017 or visit our <a href="/contact">contact page</a> to get started on your Aurora real estate matter today.</p>`,
+      html: `<p>Aurora's multi-county complexity is exactly the kind of detail that gets missed by attorneys who don't handle transactions here regularly. Our legal experts at Chicagoland Real Estate Law Offices bring that local knowledge to every Aurora file, along with transparent fees and direct, responsive communication, so you never have to wonder which office is handling your recording, which court would hear a dispute, or which set of local ordinances applies to your property. Our attorneys bring years of real estate experience from other firms to that work. Call (708) 232-0017 or visit our <a href="/contact">contact page</a> to get started on your Aurora real estate matter today.</p>`,
     },
   ],
   faqs: [
