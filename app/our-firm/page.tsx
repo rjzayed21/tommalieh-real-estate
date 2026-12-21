@@ -61,10 +61,9 @@ export default function OurFirmPage() {
               Today, Chicagoland Real Estate Law Offices represents clients throughout Cook, Will,
               and DuPage Counties in residential and commercial real estate
               transactions, landlord-tenant matters, title and deed
-              matters, and real estate litigation. Our attorneys spent years
-              handling real estate matters at other firms before joining
-              Chicagoland Real Estate Law Offices, so clients get experienced
-              counsel from the first call.
+              matters, and real estate litigation. Our attorneys bring 20+ years
+              of real estate experience, so clients get experienced counsel
+              from the first call.
             </p>
           </div>
           <div>
