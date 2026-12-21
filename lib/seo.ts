@@ -7,6 +7,8 @@ type BuildMetadataArgs = {
   path: string;
   image?: string;
   noIndex?: boolean;
+  /** Firm name to show in the title and as site name. Defaults to FIRM.name. */
+  brand?: string;
 };
 
 export function buildMetadata({
@@ -15,14 +17,18 @@ export function buildMetadata({
   path,
   image = "/images/og-default.jpg",
   noIndex = false,
+  brand,
 }: BuildMetadataArgs): Metadata {
   const url = `${SITE_URL}${path}`;
-  const fullTitle = title.includes(FIRM.name)
+  const siteName = brand ?? FIRM.name;
+  const fullTitle = title.includes(siteName)
     ? title
-    : `${title} | ${FIRM.name}`;
+    : `${title} | ${siteName}`;
 
   return {
-    title: fullTitle,
+    // With a custom brand, skip the layout's "%s | FIRM.name" template so the
+    // page title names the firm once, with the brand given.
+    title: brand ? { absolute: fullTitle } : fullTitle,
     description,
     alternates: {
       canonical: url,
@@ -34,7 +40,7 @@ export function buildMetadata({
       title: fullTitle,
       description,
       url,
-      siteName: FIRM.name,
+      siteName,
       images: [{ url: image, width: 1200, height: 630, alt: fullTitle }],
       locale: "en_US",
       type: "website",

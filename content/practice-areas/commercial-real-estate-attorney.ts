@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Commercial Real Estate Attorney in the Chicago Suburbs",
   metaTitle: "Commercial Real Estate Attorney | Chicago Suburbs",
   metaDescription:
-    "Chicagolandrealestate Law counsels investors, business owners, and developers on commercial real estate deals across Illinois. Call (708) 232-0017.",
-  introHtml: `<p>Commercial real estate transactions carry a different level of complexity and risk than a residential home sale. Purchase price is often only the starting point; zoning, financing structures, environmental questions, and lease obligations can all make or break a deal. <strong>Chicagolandrealestate Law</strong> represents investors, business owners, landlords, and developers throughout Orland Park and the greater Chicago suburbs in the acquisition, leasing, and sale of office, retail, industrial, and multi-family properties.</p><p>Because commercial deals often move on tight timelines with sophisticated counterparties, having an attorney who understands both the legal and business sides of the transaction is essential. Many commercial matters also touch on zoning and land use questions, which our office handles as part of a coordinated transaction strategy.</p>`,
+    "Chicagoland Real Estate Law Offices counsels investors, business owners, and developers on commercial real estate deals across Illinois. Call (708) 232-0017.",
+  introHtml: `<p>Commercial real estate transactions carry a different level of complexity and risk than a residential home sale. Purchase price is often only the starting point; zoning, financing structures, environmental questions, and lease obligations can all make or break a deal. <strong>Chicagoland Real Estate Law Offices</strong> represents investors, business owners, landlords, and developers throughout Orland Park and the greater Chicago suburbs in the acquisition, leasing, and sale of office, retail, industrial, and multi-family properties.</p><p>Because commercial deals often move on tight timelines with sophisticated counterparties, having an attorney who understands both the legal and business sides of the transaction is essential. Many commercial matters also touch on zoning and land use questions, which our office handles as part of a coordinated transaction strategy.</p>`,
   sections: [
     {
       id: "what-commercial-real-estate-law-covers",
@@ -50,13 +50,13 @@ export const data: ArticlePageData = {
     },
     {
       id: "why-chicagolandrealestate-law",
-      heading: "Why Businesses and Investors Choose Chicagolandrealestate Law",
+      heading: "Why Businesses and Investors Choose Chicagoland Real Estate Law Offices",
       html: `<p>Attorney Tamir Tommalieh brings a practical, deal-focused approach to commercial real estate representation, translating complex legal terms into clear guidance so clients can make informed business decisions quickly. We understand that commercial deals often operate on compressed timelines and work to keep transactions moving without sacrificing the diligence that protects your investment. If your commercial matter also involves reviewing a <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement</a> or resolving a <a href="/practice-areas/title-search-attorney">title issue</a>, we handle those aspects as part of a single coordinated representation.</p><p>Many of our commercial clients are repeat customers, business owners and investors who come back to us for every new acquisition, lease renewal, or disposition because they already trust how we handle the details. We aim to be the kind of outside counsel a growing business or investor can call before signing anything, not just after a problem has already developed.</p>`,
     },
     {
       id: "service-area",
       heading: "Serving Commercial Clients Across the Chicago Suburbs",
-      html: `<p>From our office in Orland Hills, Chicagolandrealestate Law represents commercial real estate clients throughout Orland Park, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/naperville">Naperville</a>, <a href="/areas-we-serve/chicago">Chicago</a>, and <a href="/areas-we-serve/aurora">Aurora</a>, as well as throughout Cook, Will, and DuPage Counties.</p>`,
+      html: `<p>From our office in Orland Hills, Chicagoland Real Estate Law Offices represents commercial real estate clients throughout Orland Park, <a href="/areas-we-serve/joliet">Joliet</a>, <a href="/areas-we-serve/naperville">Naperville</a>, <a href="/areas-we-serve/chicago">Chicago</a>, and <a href="/areas-we-serve/aurora">Aurora</a>, as well as throughout Cook, Will, and DuPage Counties.</p>`,
     },
   ],
   faqs: [

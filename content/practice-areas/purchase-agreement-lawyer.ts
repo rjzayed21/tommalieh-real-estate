@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Purchase Agreement Lawyer in the Chicago Suburbs",
   metaTitle: "Purchase Agreement Lawyer | Chicago Suburbs",
   metaDescription:
-    "Chicagolandrealestate Law reviews and negotiates Illinois real estate purchase agreements to protect your rights and contingencies. Call (708) 232-0017.",
-  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Chicagolandrealestate Law</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/practice-areas/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/practice-areas/title-search-attorney">title issues practice</a> to keep the deal moving.</p>`,
+    "Chicagoland Real Estate Law Offices reviews and negotiates Illinois real estate purchase agreements to protect your rights and contingencies. Call (708) 232-0017.",
+  introHtml: `<p>The purchase agreement is the single most important document in a real estate transaction. Every deadline, contingency, and obligation that governs the deal, from inspection rights to what happens if financing falls through, is set by the language in that contract. <strong>Chicagoland Real Estate Law Offices</strong> reviews and negotiates purchase agreements for buyers and sellers throughout Orland Park and the Chicago suburbs, working during the attorney review period to make sure the contract actually protects you.</p><p>Contract review is often the first step in a larger transaction that ultimately leads to <a href="/practice-areas/real-estate-closing-attorney">closing</a>, and issues identified during this stage, such as an unclear disclosure or a missing contingency, are far easier to fix before you sign than after they have already become binding obligations. If a title concern comes up during review, we also coordinate with our <a href="/practice-areas/title-search-attorney">title issues practice</a> to keep the deal moving.</p>`,
   sections: [
     {
       id: "why-contract-review-matters",
@@ -55,7 +55,7 @@ export const data: ArticlePageData = {
     },
     {
       id: "why-chicagolandrealestate-law",
-      heading: "Why Choose Chicagolandrealestate Law for Contract Review",
+      heading: "Why Choose Chicagoland Real Estate Law Offices for Contract Review",
       html: `<p>Attorney Tamir Tommalieh has reviewed and negotiated purchase agreements for buyers and sellers throughout the Chicago suburbs, and understands which provisions tend to cause disputes later if left unaddressed. We respond quickly once a contract is signed, since the attorney review clock starts running immediately, and we explain proposed changes in plain language so you understand exactly what is being negotiated on your behalf. Once the contract is finalized, we continue representing you through <a href="/practice-areas/real-estate-closing-attorney">closing</a> so the same attorney who negotiated your deal is the one making sure it closes correctly.</p><p>Clients often reach out to us the same day they sign a contract, aware that the attorney review clock is already running, and we prioritize a prompt initial review so no time is wasted on a short deadline. Call (708) 232-0017 as soon as you have a signed contract in hand.</p>`,
     },
     {
@@ -86,7 +86,7 @@ export const data: ArticlePageData = {
         "If a seller breaches a binding contract without a valid contractual basis, the buyer may be entitled to the return of earnest money, damages, or in some cases a court order compelling the sale to proceed. The available remedy depends on the specific contract language and circumstances.",
     },
     {
-      question: "Does Chicagolandrealestate Law charge separately for contract review and closing?",
+      question: "Does Chicagoland Real Estate Law Offices charge separately for contract review and closing?",
       answer:
         "We typically represent clients through the full transaction, from attorney review through closing, for a single flat fee discussed upfront. Call (708) 232-0017 for a quote specific to your transaction.",
     },

@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Quitclaim Deed Attorney in the Chicago Suburbs",
   metaTitle: "Quitclaim Deed Attorney | Chicago Suburbs",
   metaDescription:
-    "Chicagolandrealestate Law prepares and reviews quitclaim deeds for family transfers, divorces, and trust funding across Illinois. Call (708) 232-0017.",
-  introHtml: `<p>A quitclaim deed (often searched for and misspelled as a "quick claim deed") is one of the fastest ways to move property between family members, into a trust, or off a divorcing spouse's name, but it is also one of the easiest documents to get wrong. Because a quitclaim deed transfers whatever interest the person signing it actually has, with no promises about what that interest is, an improperly drafted or recorded quitclaim deed can leave a title problem for years after the transfer. <strong>Chicagolandrealestate Law</strong> prepares, reviews, and records quitclaim deeds for clients throughout Orland Park and the greater Chicago suburbs so the transfer actually accomplishes what the parties intended.</p><p>Quitclaim deeds come up constantly outside of a traditional purchase and sale, in estate planning, divorce settlements, and family property transfers alike. If your situation instead involves buying or selling property for value, our <a href="/practice-areas/residential-real-estate-lawyer">residential real estate</a> and <a href="/practice-areas/real-estate-closing-attorney">closing</a> pages cover that process in more detail.</p>`,
+    "Chicagoland Real Estate Law Offices prepares and reviews quitclaim deeds for family transfers, divorces, and trust funding across Illinois. Call (708) 232-0017.",
+  introHtml: `<p>A quitclaim deed (often searched for and misspelled as a "quick claim deed") is one of the fastest ways to move property between family members, into a trust, or off a divorcing spouse's name, but it is also one of the easiest documents to get wrong. Because a quitclaim deed transfers whatever interest the person signing it actually has, with no promises about what that interest is, an improperly drafted or recorded quitclaim deed can leave a title problem for years after the transfer. <strong>Chicagoland Real Estate Law Offices</strong> prepares, reviews, and records quitclaim deeds for clients throughout Orland Park and the greater Chicago suburbs so the transfer actually accomplishes what the parties intended.</p><p>Quitclaim deeds come up constantly outside of a traditional purchase and sale, in estate planning, divorce settlements, and family property transfers alike. If your situation instead involves buying or selling property for value, our <a href="/practice-areas/residential-real-estate-lawyer">residential real estate</a> and <a href="/practice-areas/real-estate-closing-attorney">closing</a> pages cover that process in more detail.</p>`,
   sections: [
     {
       id: "what-is-a-quitclaim-deed",
@@ -55,7 +55,7 @@ export const data: ArticlePageData = {
     },
     {
       id: "why-chicagolandrealestate-law",
-      heading: "Why Choose Chicagolandrealestate Law for a Quitclaim Deed",
+      heading: "Why Choose Chicagoland Real Estate Law Offices for a Quitclaim Deed",
       html: `<p>Attorney Tamir Tommalieh prepares quitclaim deeds correctly the first time, confirming the legal description, vesting language, exemptions, and recording requirements are all in order before the deed is signed. If a quitclaim deed reveals or intersects with a larger issue, an existing lien, a <a href="/practice-areas/title-search-attorney">title defect</a>, or a mortgage that needs to be addressed first, we identify that before you sign rather than after a problem surfaces.</p>`,
     },
     {

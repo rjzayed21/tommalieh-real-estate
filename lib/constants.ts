@@ -29,6 +29,12 @@ export const FIRM = {
   },
 };
 
+// Name shown on the Practice Areas and Areas We Serve sections (hub pages,
+// practice pages and town pages), per Refat 2026-12-21. The rest of the site,
+// the structured data and the form consent text still use FIRM.name until
+// he decides on a site-wide change.
+export const SECTION_FIRM_NAME = "Chicagoland Real Estate Law Offices";
+
 export type NavLink = {
   label: string;
   href: string;

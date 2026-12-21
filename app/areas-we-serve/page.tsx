@@ -5,13 +5,14 @@ import Hero from "@/components/Hero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { LOCATIONS, locationPath } from "@/lib/constants";
+import { LOCATIONS, SECTION_FIRM_NAME, locationPath } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Areas We Serve",
   description:
-    "Chicagolandrealestate Law represents real estate clients throughout Cook County, Will County, and DuPage County, including Orland Park, Tinley Park, Joliet, Naperville, Chicago, and Aurora.",
+    "Chicagoland Real Estate Law Offices represents real estate clients throughout Cook County, Will County, and DuPage County, including Orland Park, Tinley Park, Joliet, Naperville, Chicago, and Aurora.",
   path: "/areas-we-serve",
+  brand: SECTION_FIRM_NAME,
 });
 
 export default function AreasWeServePage() {
@@ -20,7 +21,7 @@ export default function AreasWeServePage() {
       <Hero
         eyebrow="Areas We Serve"
         title="Real Estate Attorneys Serving the Chicago Suburbs"
-        subtitle="Based in Orland Hills, Chicagolandrealestate Law represents clients throughout Cook County, Will County, and DuPage County."
+        subtitle="Based in Orland Hills, Chicagoland Real Estate Law Offices represents clients throughout Cook County, Will County, and DuPage County."
         compact
       />
       <Breadcrumbs items={[{ name: "Areas We Serve", path: "/areas-we-serve" }]} />
@@ -52,7 +53,7 @@ export default function AreasWeServePage() {
 
           <div className="overflow-hidden rounded-lg border border-charcoal-100">
             <iframe
-              title="Chicagolandrealestate Law service area map"
+              title="Chicagoland Real Estate Law Offices service area map"
               src="https://www.google.com/maps?q=Orland+Park,+IL&output=embed"
               className="h-full min-h-[400px] w-full border-0"
               loading="lazy"
@@ -62,7 +63,7 @@ export default function AreasWeServePage() {
         </div>
       </section>
 
-      <CTASection />
+      <CTASection subtitle={`Schedule a free case review with ${SECTION_FIRM_NAME}. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.`} />
     </>
   );
 }
