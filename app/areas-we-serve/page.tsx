@@ -5,14 +5,13 @@ import Hero from "@/components/Hero";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { LOCATIONS, SECTION_FIRM_NAME, locationPath } from "@/lib/constants";
+import { LOCATIONS, locationPath } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Areas We Serve",
   description:
     "Chicagoland Real Estate Law Offices represents real estate clients throughout Cook County, Will County, and DuPage County, including Orland Park, Tinley Park, Joliet, Naperville, Chicago, and Aurora.",
   path: "/areas-we-serve",
-  brand: SECTION_FIRM_NAME,
 });
 
 export default function AreasWeServePage() {
@@ -63,7 +62,7 @@ export default function AreasWeServePage() {
         </div>
       </section>
 
-      <CTASection subtitle={`Schedule a free case review with ${SECTION_FIRM_NAME}. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.`} />
+      <CTASection />
     </>
   );
 }

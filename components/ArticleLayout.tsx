@@ -6,7 +6,6 @@ import TableOfContents from "./TableOfContents";
 import Sidebar from "./Sidebar";
 import FAQAccordion from "./FAQAccordion";
 import CTASection from "./CTASection";
-import { SECTION_FIRM_NAME } from "@/lib/constants";
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 
@@ -87,7 +86,7 @@ export default function ArticleLayout({
         </div>
       </section>
 
-      <CTASection subtitle={`Schedule a free case review with ${SECTION_FIRM_NAME}. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.`} />
+      <CTASection />
     </>
   );
 }

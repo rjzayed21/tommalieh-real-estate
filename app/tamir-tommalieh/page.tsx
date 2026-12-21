@@ -12,7 +12,7 @@ import { FIRM } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Attorney Tamir Tommalieh",
   description:
-    "Meet Tamir Tommalieh, founding attorney of Chicagolandrealestate Law, representing real estate clients throughout Orland Park and the Chicago suburbs.",
+    "Meet Tamir Tommalieh, founding attorney of Chicagoland Real Estate Law Offices, representing real estate clients throughout Orland Park and the Chicago suburbs.",
   path: "/tamir-tommalieh",
 });
 
@@ -46,7 +46,7 @@ export default function AttorneyBioPage() {
       <Hero
         eyebrow="Attorney Profile"
         title="Tamir Tommalieh"
-        subtitle="Founding attorney of Chicagolandrealestate Law, dedicated to real estate legal representation across the Chicago suburbs."
+        subtitle="Founding attorney of Chicagoland Real Estate Law Offices, dedicated to real estate legal representation across the Chicago suburbs."
         compact
       />
       <Breadcrumbs items={[{ name: "Tamir Tommalieh", path: "/tamir-tommalieh" }]} />
@@ -81,7 +81,7 @@ export default function AttorneyBioPage() {
               Real Estate Counsel You Can Rely On
             </h2>
             <p className="mb-5 leading-relaxed text-charcoal-600">
-              Tamir Tommalieh founded Chicagolandrealestate Law to give clients across
+              Tamir Tommalieh founded Chicagoland Real Estate Law Offices to give clients across
               Orland Park and the Chicago suburbs an attorney who
               is personally invested in every transaction and dispute. He
               represents buyers, sellers, landlords, tenants, and investors

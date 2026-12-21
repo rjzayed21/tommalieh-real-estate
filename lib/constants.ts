@@ -1,9 +1,9 @@
 export const SITE_URL = "https://chicagolandrealestatelaw.com";
 
 export const FIRM = {
-  name: "Chicagolandrealestate Law",
-  // TODO(confirm with client): exact registered entity name (e.g. "Chicagolandrealestate Law, P.C." / "LLC").
-  legalName: "Chicagolandrealestate Law",
+  name: "Chicagoland Real Estate Law Offices",
+  // TODO(confirm with client): exact registered entity name (e.g. "Chicagoland Real Estate Law Offices, P.C." / "LLC").
+  legalName: "Chicagoland Real Estate Law Offices",
   attorney: "Tamir Tommalieh",
   tagline: "Real Estate Attorneys",
   shortTagline: "Real Estate Lawyers Serving the Chicago Suburbs",
@@ -28,12 +28,6 @@ export const FIRM = {
     longitude: -87.8598,
   },
 };
-
-// Name shown on the Practice Areas and Areas We Serve sections (hub pages,
-// practice pages and town pages), per Refat 2026-12-21. The rest of the site,
-// the structured data and the form consent text still use FIRM.name until
-// he decides on a site-wide change.
-export const SECTION_FIRM_NAME = "Chicagoland Real Estate Law Offices";
 
 export type NavLink = {
   label: string;

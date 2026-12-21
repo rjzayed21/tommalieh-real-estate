@@ -9,7 +9,7 @@ import ContactForm from "./ContactForm";
 export const metadata: Metadata = buildMetadata({
   title: "Contact Us",
   description:
-    "Contact Chicagolandrealestate Law for a free case review. Call (708) 232-0017 or send us a message online. Serving Orland Park and the Chicago suburbs.",
+    "Contact Chicagoland Real Estate Law Offices for a free case review. Call (708) 232-0017 or send us a message online. Serving Orland Park and the Chicago suburbs.",
   path: "/contact",
 });
 
@@ -18,7 +18,7 @@ export default function ContactPage() {
     <>
       <Hero
         eyebrow="Contact"
-        title="Get in Touch With Chicagolandrealestate Law"
+        title="Get in Touch With Chicagoland Real Estate Law Offices"
         subtitle="Schedule a free case review. We respond quickly and are ready to help with your real estate matter."
         compact
       />
@@ -85,7 +85,7 @@ export default function ContactPage() {
 
             <div className="overflow-hidden rounded-lg border border-charcoal-100">
               <iframe
-                title="Chicagolandrealestate Law office location"
+                title="Chicagoland Real Estate Law Offices office location"
                 src="https://www.google.com/maps?q=16061+South+94th+Avenue,+Orland+Hills,+IL+60487&output=embed"
                 className="h-64 w-full border-0"
                 loading="lazy"

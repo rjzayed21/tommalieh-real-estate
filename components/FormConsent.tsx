@@ -8,7 +8,7 @@ import Link from "next/link";
 export default function FormConsent({ id }: { id: string }) {
   return (
     <p id={id} className="text-xs leading-relaxed text-charcoal-500">
-      By submitting, you agree that Chicagolandrealestate Law may contact you by phone,
+      By submitting, you agree that Chicagoland Real Estate Law Offices may contact you by phone,
       text, or email about your request. Please don&apos;t include
       confidential details. Submitting this form does not create an
       attorney&ndash;client relationship. See our{" "}

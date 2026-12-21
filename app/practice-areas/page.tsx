@@ -4,14 +4,13 @@ import Breadcrumbs from "@/components/Breadcrumbs";
 import PracticeAreaCard from "@/components/PracticeAreaCard";
 import CTASection from "@/components/CTASection";
 import { buildMetadata } from "@/lib/seo";
-import { PRACTICE_AREAS, SECTION_FIRM_NAME } from "@/lib/constants";
+import { PRACTICE_AREAS } from "@/lib/constants";
 
 export const metadata: Metadata = buildMetadata({
   title: "Practice Areas",
   description:
     "Explore the real estate legal services of Chicagoland Real Estate Law Offices, including residential and commercial transactions, closings, landlord-tenant law, title search, deeds, trusts, and litigation.",
   path: "/practice-areas",
-  brand: SECTION_FIRM_NAME,
 });
 
 export default function PracticeAreasPage() {
@@ -33,7 +32,7 @@ export default function PracticeAreasPage() {
         </div>
       </section>
 
-      <CTASection subtitle={`Schedule a free case review with ${SECTION_FIRM_NAME}. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.`} />
+      <CTASection />
     </>
   );
 }
