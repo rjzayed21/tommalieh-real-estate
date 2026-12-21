@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     template: `%s | ${FIRM.name}`,
   },
   description:
-    "Chicagolandrealestate Law provides trusted real estate legal representation for buyers, sellers, landlords, and investors across Orland Park and the Chicago suburbs.",
+    "Chicagoland Real Estate Law Offices provides trusted real estate legal representation for buyers, sellers, landlords, and investors across Orland Park and the Chicago suburbs.",
   icons: {
     icon: [
       { url: "/favicon.ico", sizes: "any" },

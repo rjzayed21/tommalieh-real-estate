@@ -14,7 +14,7 @@ export default function Footer() {
       <div className="container-content grid grid-cols-1 gap-10 py-16 sm:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="mb-3 break-words text-lg font-bold text-white">
-            Chicagolandrealestate <span className="text-gold-500">Law</span>
+            Chicagoland Real Estate <span className="text-gold-500">Law Offices</span>
           </p>
           <p className="mb-4 text-sm leading-relaxed">
             Real estate attorneys serving Orland Park and the Chicago suburbs with dedicated counsel for buyers, sellers,
@@ -25,7 +25,7 @@ export default function Footer() {
               href={FIRM.social.facebook}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Chicagolandrealestate Law on Facebook (opens in a new tab)"
+              aria-label="Chicagoland Real Estate Law Offices on Facebook (opens in a new tab)"
               className="flex h-11 w-11 items-center justify-center rounded-full border border-white/20 hover:border-gold-500 hover:text-gold-500"
             >
               <Facebook className="h-4 w-4" aria-hidden="true" />
@@ -114,7 +114,7 @@ export default function Footer() {
 
       <div className="border-t border-white/10">
         <iframe
-          title="Chicagolandrealestate Law office map"
+          title="Chicagoland Real Estate Law Offices map"
           src="https://www.google.com/maps?q=16061+South+94th+Avenue,+Orland+Hills,+IL+60487&output=embed"
           className="h-64 w-full border-0"
           loading="lazy"

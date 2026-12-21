@@ -17,12 +17,15 @@ export function buildMetadata({
   noIndex = false,
 }: BuildMetadataArgs): Metadata {
   const url = `${SITE_URL}${path}`;
-  const fullTitle = title.includes(FIRM.name)
+  const siteName = FIRM.name;
+  const fullTitle = title.includes(siteName)
     ? title
-    : `${title} | ${FIRM.name}`;
+    : `${title} | ${siteName}`;
 
   return {
-    title: fullTitle,
+    // fullTitle already ends with the firm name, so skip the layout's
+    // "%s | FIRM.name" template; otherwise the tab shows the name twice.
+    title: { absolute: fullTitle },
     description,
     alternates: {
       canonical: url,
@@ -34,7 +37,7 @@ export function buildMetadata({
       title: fullTitle,
       description,
       url,
-      siteName: FIRM.name,
+      siteName,
       images: [{ url: image, width: 1200, height: 630, alt: fullTitle }],
       locale: "en_US",
       type: "website",

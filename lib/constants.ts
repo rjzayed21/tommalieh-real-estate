@@ -1,9 +1,9 @@
 export const SITE_URL = "https://chicagolandrealestatelaw.com";
 
 export const FIRM = {
-  name: "Chicagolandrealestate Law",
-  // TODO(confirm with client): exact registered entity name (e.g. "Chicagolandrealestate Law, P.C." / "LLC").
-  legalName: "Chicagolandrealestate Law",
+  name: "Chicagoland Real Estate Law Offices",
+  // TODO(confirm with client): exact registered entity name (e.g. "Chicagoland Real Estate Law Offices, P.C." / "LLC").
+  legalName: "Chicagoland Real Estate Law Offices",
   attorney: "Tamir Tommalieh",
   tagline: "Real Estate Attorneys",
   shortTagline: "Real Estate Lawyers Serving the Chicago Suburbs",

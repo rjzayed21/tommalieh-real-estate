@@ -6,7 +6,7 @@ import { useLeadForm } from "./LeadFormProvider";
 
 export default function CTASection({
   title = "Talk to a Real Estate Attorney Today",
-  subtitle = "Schedule a free case review with Chicagolandrealestate Law. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.",
+  subtitle = "Schedule a free case review with Chicagoland Real Estate Law Offices. We respond quickly and offer honest, straightforward guidance for your transaction or dispute.",
 }: {
   title?: string;
   subtitle?: string;

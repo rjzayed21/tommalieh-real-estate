@@ -10,7 +10,7 @@ import { TESTIMONIALS, TESTIMONIAL_DISCLAIMER } from "@/lib/testimonials";
 export const metadata: Metadata = buildMetadata({
   title: "Client Reviews",
   description:
-    "Read what clients across Orland Park and the Chicago suburbs say about their experience working with Chicagolandrealestate Law.",
+    "Read what clients across Orland Park and the Chicago suburbs say about their experience working with Chicagoland Real Estate Law Offices.",
   path: "/reviews",
 });
 
@@ -60,7 +60,7 @@ export default function ReviewsPage() {
 
       <CTASection
         title="Ready to Become Our Next Success Story?"
-        subtitle="Schedule a free case review and see why clients across the Chicago suburbs trust Chicagolandrealestate Law with their real estate matters."
+        subtitle="Schedule a free case review and see why clients across the Chicago suburbs trust Chicagoland Real Estate Law Offices with their real estate matters."
       />
     </>
   );

@@ -9,7 +9,7 @@ import { PRACTICE_AREAS } from "@/lib/constants";
 export const metadata: Metadata = buildMetadata({
   title: "Practice Areas",
   description:
-    "Explore Chicagolandrealestate Law's real estate legal services, including residential and commercial transactions, closings, landlord-tenant law, title search, deeds, trusts, and litigation.",
+    "Explore the real estate legal services of Chicagoland Real Estate Law Offices, including residential and commercial transactions, closings, landlord-tenant law, title search, deeds, trusts, and litigation.",
   path: "/practice-areas",
 });
 
@@ -19,7 +19,7 @@ export default function PracticeAreasPage() {
       <Hero
         eyebrow="Practice Areas"
         title="Comprehensive Real Estate Legal Services"
-        subtitle="From routine closings to complex litigation, Chicagolandrealestate Law provides dedicated representation across every stage of a real estate transaction or dispute."
+        subtitle="From routine closings to complex litigation, Chicagoland Real Estate Law Offices brings 20+ years of real estate experience to every stage of a transaction or dispute."
         compact
       />
       <Breadcrumbs items={[{ name: "Practice Areas", path: "/practice-areas" }]} />

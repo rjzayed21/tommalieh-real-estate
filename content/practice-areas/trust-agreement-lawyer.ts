@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Real Estate Trust Agreement Attorney in the Chicago Suburbs",
   metaTitle: "Real Estate Trust Agreement Lawyer | Chicago Suburbs",
   metaDescription:
-    "Chicagolandrealestate Law prepares Illinois land trusts and title-holding trust agreements for property owners and investors. Call (708) 232-0017.",
-  introHtml: `<p>Illinois is one of the few states with a long history of using land trusts to hold title to real estate, a tool that keeps an owner's name off the public record, simplifies transferring an interest in a property, and can make passing real estate to family members easier down the road. <strong>Chicagolandrealestate Law</strong> prepares trust agreements and the related deeds needed to place real estate into a trust for clients throughout Orland Park and the greater Chicago suburbs, whether the goal is privacy, simplified estate planning, or a cleaner structure for investment property.</p><p>A trust agreement is a real estate title-holding tool, not a substitute for a full estate plan, and we routinely coordinate with a client's estate planning attorney or accountant to make sure a trust fits properly into their broader plans. If your goal is instead transferring property directly to another person, our <a href="/practice-areas/quitclaim-deed-lawyer">quitclaim deed page</a> covers that process.</p>`,
+    "Chicagoland Real Estate Law Offices prepares Illinois land trusts and title-holding trust agreements for property owners and investors. Call (708) 232-0017.",
+  introHtml: `<p>Illinois is one of the few states with a long history of using land trusts to hold title to real estate, a tool that keeps an owner's name off the public record, simplifies transferring an interest in a property, and can make passing real estate to family members easier down the road. <strong>Chicagoland Real Estate Law Offices</strong> prepares trust agreements and the related deeds needed to place real estate into a trust for clients throughout Orland Park and the greater Chicago suburbs, whether the goal is privacy, simplified estate planning, or a cleaner structure for investment property.</p><p>A trust agreement is a real estate title-holding tool, not a substitute for a full estate plan, and we routinely coordinate with a client's estate planning attorney or accountant to make sure a trust fits properly into their broader plans. If your goal is instead transferring property directly to another person, our <a href="/practice-areas/quitclaim-deed-lawyer">quitclaim deed page</a> covers that process.</p>`,
   sections: [
     {
       id: "what-is-a-land-trust",
@@ -50,8 +50,8 @@ export const data: ArticlePageData = {
     },
     {
       id: "why-chicagolandrealestate-law",
-      heading: "Why Choose Chicagolandrealestate Law for a Trust Agreement",
-      html: `<p>Attorney Tamir Tommalieh prepares land trust agreements and the deeds needed to fund them, helping property owners and investors throughout the Chicago suburbs use this Illinois-specific tool correctly. We explain clearly what a land trust does and does not accomplish, coordinate with your accountant or estate planning attorney where appropriate, and make sure the trustee, trust agreement, and recorded deed all work together as intended.</p>`,
+      heading: "Why Choose Chicagoland Real Estate Law Offices for a Trust Agreement",
+      html: `<p>Our legal experts, who bring 20+ years of real estate experience, prepare land trust agreements and the deeds needed to fund them, helping property owners and investors throughout the Chicago suburbs use this Illinois-specific tool correctly. We explain clearly what a land trust does and does not accomplish, coordinate with your accountant or estate planning attorney where appropriate, and make sure the trustee, trust agreement, and recorded deed all work together as intended.</p>`,
     },
     {
       id: "service-area",

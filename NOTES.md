@@ -1,7 +1,9 @@
-# Chicagolandrealestate Law (formerly Tommalieh Law): notes
+# Chicagoland Real Estate Law Offices (formerly Chicagolandrealestate Law, before that Tommalieh Law): notes
 
 **Rebrand 2026-12-14:** the firm name is now **Chicagolandrealestate Law** (domain chicagolandrealestatelaw.com). Attorney Tamir Tommalieh's name, his bio page `/tamir-tommalieh` and his LinkedIn stay. All "Tommalieh Law" text across pages, metadata, schema, blog posts and the article-generator prompt was replaced. Logo: the owner-supplied CHICAGOLAND / REAL ESTATE LAW file (`public/images/chicagoland-law-logo.png`, transparent). `og-default.jpg` was rebuilt with it.
 
+
+**Name change 2026-12-21:** per Refat, the firm is now shown as **Chicagoland Real Estate Law Offices** everywhere (`FIRM.name` / `FIRM.legalName`, page text, footer, form consent, structured data, blog posts, article-generator prompt). Domain, email and URLs unchanged. `buildMetadata()` now returns an absolute title, so tab titles name the firm once instead of twice.
 
 **URL restructure 2026-12-20:** practice pages moved from `/orland-park/<slug>` to `/practice-areas/<slug>`, and town pages from `/<town>/real-estate-lawyer` to `/areas-we-serve/<town>`, so practice pages aren't tied to Orland Park (the office is in Orland Hills). Every old URL 301s to its new one (`next.config.mjs`). Build links with `practiceAreaPath()` / `locationPath()` from `lib/constants.ts`. Practice page H1s and meta titles now say "in the Chicago Suburbs" instead of "in Orland Park, IL". New town pages go in `app/areas-we-serve/<town>/page.tsx`, plus a `LOCATIONS` entry and a slug in the `LOCATION_SLUGS` redirect list only if the town had an old URL.
 
@@ -20,7 +22,7 @@
 - [x] `IMAGE-CREDITS.md` written.
 
 ### Needs the client (Tamir)
-- [ ] **Exact registered entity name**: is "Chicagolandrealestate Law" registered with the IL Secretary of State, and is it a P.C./LLC → `FIRM.legalName` in `lib/constants.ts`. Under IRPC 7.1 a firm trade name can't be misleading and must match how the firm actually practices, so confirm it's registered and that he's cleared it with the ARDC
+- [ ] **Exact registered entity name**: is "Chicagoland Real Estate Law Offices" registered with the IL Secretary of State, and is it a P.C./LLC → `FIRM.legalName` in `lib/constants.ts`. Under IRPC 7.1 a firm trade name can't be misleading and must match how the firm actually practices, so confirm it's registered and that he's cleared it with the ARDC
 - [ ] **Facebook page** is still facebook.com/tommaliehlaw (in `lib/constants.ts`). Rename the page or swap in the new URL
 - [ ] **Office hours.** "Monday–Sunday, 12:01 AM – 11:59 PM" reads as 24/7 availability, which is a claim we can't back up. Replace it with real hours (it's also in the schema `openingHoursSpecification`)
 - [ ] **Real reviews:** ask for permission to quote his Google/Avvo reviews word for word, then add them to `lib/testimonials.ts` and turn the nav link back on

@@ -5,8 +5,8 @@ export const data: ArticlePageData = {
   h1: "Real Estate Closing Attorney in the Chicago Suburbs",
   metaTitle: "Real Estate Closing Attorney | Chicago Suburbs",
   metaDescription:
-    "Chicagolandrealestate Law represents buyers and sellers at real estate closings across Illinois, protecting your interests to the last signature. Call (708) 232-0017.",
-  introHtml: `<p>Closing day is where months of negotiation, inspection, and paperwork finally come together, and it is also where small oversights can turn into expensive problems if no one is watching closely on your behalf. <strong>Chicagolandrealestate Law</strong> provides full-service closing representation for buyers, sellers, and lenders throughout Orland Park and the Chicago suburbs, reviewing every document before you sign and standing beside you at the closing table.</p><p>A closing is the final step of a much longer process that usually begins with a signed <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement</a> and includes resolving any <a href="/practice-areas/title-search-attorney">title issues</a> discovered along the way. Our office manages that entire arc, not just the final signing, so nothing falls through the cracks between contract and closing.</p>`,
+    "Chicagoland Real Estate Law Offices represents buyers and sellers at real estate closings across Illinois, protecting your interests to the last signature. Call (708) 232-0017.",
+  introHtml: `<p>Closing day is where months of negotiation, inspection, and paperwork finally come together, and it is also where small oversights can turn into expensive problems if no one is watching closely on your behalf. <strong>Chicagoland Real Estate Law Offices</strong> provides full-service closing representation for buyers, sellers, and lenders throughout Orland Park and the Chicago suburbs, reviewing every document before you sign and standing beside you at the closing table.</p><p>A closing is the final step of a much longer process that usually begins with a signed <a href="/practice-areas/purchase-agreement-lawyer">purchase agreement</a> and includes resolving any <a href="/practice-areas/title-search-attorney">title issues</a> discovered along the way. Our office manages that entire arc, not just the final signing, so nothing falls through the cracks between contract and closing.</p>`,
   sections: [
     {
       id: "what-happens-at-a-closing",
@@ -55,13 +55,13 @@ export const data: ArticlePageData = {
     },
     {
       id: "why-chicagolandrealestate-law",
-      heading: "Why Choose Chicagolandrealestate Law for Your Closing",
-      html: `<p>Attorney Tamir Tommalieh has guided hundreds of buyers and sellers through closings across Cook, Will, and DuPage Counties, and understands how to keep a transaction on schedule while still catching the details that protect your interests. We communicate clearly about what to expect, review documents well before closing day rather than rushing through them at the table, and are reachable when a question comes up. If your transaction also requires <a href="/practice-areas/purchase-agreement-lawyer">contract review</a> earlier in the process, we can represent you from the moment you sign a contract through the final closing. We also make ourselves available by phone and email in the days leading up to closing, since questions about wire instructions, final figures, or scheduling often come up outside of normal business hours as a closing date approaches.</p>`,
+      heading: "Why Choose Chicagoland Real Estate Law Offices for Your Closing",
+      html: `<p>Our legal experts have guided hundreds of buyers and sellers through closings across Cook, Will, and DuPage Counties, and understand how to keep a transaction on schedule while still catching the details that protect your interests. We communicate clearly about what to expect, review documents well before closing day rather than rushing through them at the table, and are reachable when a question comes up. If your transaction also requires <a href="/practice-areas/purchase-agreement-lawyer">contract review</a> earlier in the process, we can represent you from the moment you sign a contract through the final closing. We also make ourselves available by phone and email in the days leading up to closing, since questions about wire instructions, final figures, or scheduling often come up outside of normal business hours as a closing date approaches.</p>`,
     },
     {
       id: "service-area",
       heading: "Closings Throughout the Chicago Suburbs",
-      html: `<p>Chicagolandrealestate Law represents clients at closings throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/joliet">Joliet</a>, and surrounding communities in Cook, Will, and DuPage Counties, whether the closing takes place in person, remotely, or by mail-away signing.</p>`,
+      html: `<p>Chicagoland Real Estate Law Offices represents clients at closings throughout Orland Park, <a href="/areas-we-serve/tinley-park">Tinley Park</a>, <a href="/areas-we-serve/joliet">Joliet</a>, and surrounding communities in Cook, Will, and DuPage Counties, whether the closing takes place in person, remotely, or by mail-away signing.</p>`,
     },
   ],
   faqs: [

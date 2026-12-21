@@ -54,7 +54,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form onSubmit={handleSubmit} className="space-y-4" aria-label="Contact Chicagolandrealestate Law">
+    <form onSubmit={handleSubmit} className="space-y-4" aria-label="Contact Chicagoland Real Estate Law Offices">
       <p className="text-xs text-charcoal-500">All fields are required.</p>
       <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
         <div>

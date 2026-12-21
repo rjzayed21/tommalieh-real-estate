@@ -26,12 +26,12 @@ const HOME_FAQS = [
       "Illinois is one of the few states where attorney review is standard practice for real estate transactions. While not always legally required, having an attorney review your contract, handle attorney review negotiations, and represent you at closing protects you from costly mistakes and unfavorable contract terms.",
   },
   {
-    question: "How much does Chicagolandrealestate Law charge for a real estate closing?",
+    question: "How much does Chicagoland Real Estate Law Offices charge for a real estate closing?",
     answer:
       "Most residential closings are handled for a flat fee, so you know your legal costs upfront with no surprises. Commercial matters, litigation, and complex disputes are typically billed based on the scope of work. Contact us for a free case review and a clear quote.",
   },
   {
-    question: "What areas does Chicagolandrealestate Law serve?",
+    question: "What areas does Chicagoland Real Estate Law Offices serve?",
     answer:
       "We represent clients throughout the Chicago suburbs, including Orland Park, Tinley Park, Orland Hills, Joliet, Naperville, Aurora, Chicago, and surrounding communities in Cook County, Will County, and DuPage County.",
   },
@@ -43,7 +43,7 @@ const HOME_FAQS = [
   {
     question: "Do you represent both buyers and sellers?",
     answer:
-      "Yes. Chicagolandrealestate Law represents buyers, sellers, landlords, tenants, and investors. We tailor our approach to your side of the transaction to make sure your interests are protected.",
+      "Yes. Chicagoland Real Estate Law Offices represents buyers, sellers, landlords, tenants, and investors. We tailor our approach to your side of the transaction to make sure your interests are protected.",
   },
   {
     question: "Can you help if I'm already in a real estate dispute or lawsuit?",
@@ -53,6 +53,7 @@ const HOME_FAQS = [
 ];
 
 const WHY_CHOOSE_US = [
+  "Experts with 20+ years of experience",
   "Flat-fee pricing for most residential closings",
   "Direct access to your attorney, not a paralegal pipeline",
   "Deep familiarity with Cook, Will, and DuPage County courts and recorders",
@@ -66,9 +67,9 @@ export default function HomePage() {
   return (
     <>
       <Hero
-        eyebrow="Chicagolandrealestate Law"
+        eyebrow="Chicagoland Real Estate Law Offices"
         title="Real Estate Attorneys Protecting Your Transaction, Every Step of the Way"
-        subtitle="From contract to closing, Tamir Tommalieh provides dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
+        subtitle="From contract to closing, our legal experts provide dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
         backgroundImage="/images/hero-cover.jpg"
       />
 
@@ -94,21 +95,22 @@ export default function HomePage() {
         <div className="container-content flex flex-col items-center text-center">
           <div className="max-w-2xl">
             <p className="mb-2 text-sm font-semibold uppercase tracking-wide text-gold-700">
-              About Chicagolandrealestate Law
+              About Chicagoland Real Estate Law Offices
             </p>
             <h2 className="mb-5 text-3xl font-bold text-charcoal-800 sm:text-4xl">
               Straightforward Legal Guidance for Your Biggest Investment
             </h2>
             <p className="mb-5 leading-relaxed text-charcoal-600">
               Buying, selling, or managing real estate is one of the largest
-              financial decisions most people make. Chicagolandrealestate Law was built
+              financial decisions most people make. Chicagoland Real Estate Law Offices was built
               to give clients across the Chicago suburbs
               dependable, attorney-led representation, without the runaround
               of a high-volume closing mill.
             </p>
             <p className="mb-6 leading-relaxed text-charcoal-600">
-              Attorney Tamir Tommalieh personally reviews contracts,
-              negotiates on your behalf, and stays available throughout your
+              Our legal experts bring 20+ years of real estate experience.
+              They personally review contracts,
+              negotiate on your behalf, and stay available throughout your
               transaction or dispute so you always know where things stand.
             </p>
             <ul className="mb-8 inline-flex flex-col items-start space-y-3 text-left">
