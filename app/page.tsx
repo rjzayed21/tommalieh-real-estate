@@ -68,7 +68,7 @@ export default function HomePage() {
       <Hero
         eyebrow="Chicagoland Real Estate Law Offices"
         title="Real Estate Attorneys Protecting Your Transaction, Every Step of the Way"
-        subtitle="From contract to closing, Tamir Tommalieh provides dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
+        subtitle="From contract to closing, our legal experts provide dedicated legal representation for buyers, sellers, landlords, and investors across the Chicagoland Area"
         backgroundImage="/images/hero-cover.jpg"
       />
 
@@ -107,8 +107,8 @@ export default function HomePage() {
               of a high-volume closing mill.
             </p>
             <p className="mb-6 leading-relaxed text-charcoal-600">
-              Attorney Tamir Tommalieh personally reviews contracts,
-              negotiates on your behalf, and stays available throughout your
+              Our legal experts personally review contracts,
+              negotiate on your behalf, and stay available throughout your
               transaction or dispute so you always know where things stand.
             </p>
             <ul className="mb-8 inline-flex flex-col items-start space-y-3 text-left">

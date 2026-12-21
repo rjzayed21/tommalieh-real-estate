@@ -46,7 +46,7 @@ export const data: ArticlePageData = {
     {
       id: "why-choose-chicagolandrealestate-law",
       heading: "Why Chicago Clients Choose Chicagoland Real Estate Law Offices",
-      html: `<p>Chicago transactions demand an attorney who understands both the extra layer of city requirements and the fundamentals of Cook County closings. Attorney Tamir Tommalieh brings that experience to every Chicago file, with the same transparent fees and direct communication we provide throughout the region, whether you live in the city or are a suburban client purchasing a Chicago investment property, and whether this is your first closing or your fifth. Visit our <a href="/">home page</a> or call (708) 232-0017 to discuss your transaction.</p>`,
+      html: `<p>Chicago transactions demand an attorney who understands both the extra layer of city requirements and the fundamentals of Cook County closings. Our legal experts bring that experience to every Chicago file, with the same transparent fees and direct communication we provide throughout the region, whether you live in the city or are a suburban client purchasing a Chicago investment property, and whether this is your first closing or your fifth. Visit our <a href="/">home page</a> or call (708) 232-0017 to discuss your transaction.</p>`,
     },
   ],
   faqs: [

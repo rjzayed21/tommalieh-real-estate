@@ -15,7 +15,7 @@ export const metadata: Metadata = buildMetadata({
 const VALUES = [
   {
     title: "Direct Attorney Access",
-    body: "You work directly with Tamir Tommalieh, not a rotating cast of paralegals. Every client gets attorney-level attention from intake to closing.",
+    body: "You work directly with our legal experts, not a rotating cast of paralegals. Every client gets attorney-level attention from intake to closing.",
   },
   {
     title: "Transparent, Flat-Fee Pricing",

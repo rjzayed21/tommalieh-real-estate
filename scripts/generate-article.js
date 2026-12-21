@@ -123,7 +123,7 @@ Output format — match this exactly, it will be parsed by gray-matter and rende
 ${relatedList}
    - End with a concluding paragraph that summarizes the topic and includes a sentence like: "Contact Chicagoland Real Estate Law Offices at ${PHONE} to schedule a free consultation."
 
-Write in a professional, plain-English tone for Illinois homeowners and buyers, not other lawyers. Do not invent statutes, case citations, or specific dollar figures/statistics you cannot support generally — keep legal claims accurate at a general, informational level (this is not legal advice).
+Write in a professional, plain-English tone for Illinois homeowners and buyers, not other lawyers. When describing what the firm does for clients, say "our legal experts" rather than naming the attorney, and make no promises about who personally handles a matter. Do not invent statutes, case citations, or specific dollar figures/statistics you cannot support generally — keep legal claims accurate at a general, informational level (this is not legal advice).
 
 Output ONLY the raw MDX file content, starting with the opening "---" of the frontmatter. Do not wrap it in code fences. Do not include any explanation before or after.`;
 }
